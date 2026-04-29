@@ -1,0 +1,1745 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.70.0"
+  },
+  "ReportID": "019dd7d2-a64d-7bad-bfed-c5891bff27f3",
+  "CreatedAt": "2026-04-29T01:59:59.821766705-04:00",
+  "ArtifactID": "sha256:09a226c12f3560798173f387b1695143f13fc9b7293916f5adce97f31e2fbb6e",
+  "ArtifactName": "/home/francisco/Documentos/practica_prueba/cloned_repos/terraform-provider-ory",
+  "ArtifactType": "repository",
+  "Metadata": {
+    "RepoURL": "https://github.com/ory/terraform-provider-ory.git",
+    "Branch": "main",
+    "Commit": "e9b65de67c688f9dc2c9183b607a0a30adade5ab",
+    "CommitMsg": "chore(deps): update github actions (#197)",
+    "Author": "ory-bot \u003c60093411+ory-bot@users.noreply.github.com\u003e",
+    "Committer": "GitHub \u003cnoreply@github.com\u003e"
+  },
+  "Results": [
+    {
+      "Target": "go.mod",
+      "Class": "lang-pkgs",
+      "Type": "gomod",
+      "Packages": [
+        {
+          "ID": "github.com/ory/terraform-provider-ory",
+          "Name": "github.com/ory/terraform-provider-ory",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/ory/terraform-provider-ory",
+            "UID": "74872251bd372dcc"
+          },
+          "Relationship": "root",
+          "DependsOn": [
+            "github.com/hashicorp/terraform-plugin-framework-validators@v0.19.0",
+            "github.com/hashicorp/terraform-plugin-framework@v1.19.0",
+            "github.com/hashicorp/terraform-plugin-go@v0.31.0",
+            "github.com/hashicorp/terraform-plugin-log@v0.10.0",
+            "github.com/hashicorp/terraform-plugin-testing@v1.16.0",
+            "github.com/ory/client-go@v1.22.36",
+            "github.com/ory/x@v0.0.729",
+            "gopkg.in/yaml.v3@v3.0.1",
+            "google.golang.org/appengine@v1.6.8"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/terraform-plugin-framework@v1.19.0",
+          "Name": "github.com/hashicorp/terraform-plugin-framework",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/terraform-plugin-framework@v1.19.0",
+            "UID": "6ac01e68ebdf84d6"
+          },
+          "Version": "v1.19.0",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/hashicorp/go-uuid@v1.0.3",
+            "github.com/hashicorp/terraform-plugin-go@v0.31.0",
+            "github.com/hashicorp/terraform-plugin-log@v0.10.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/terraform-plugin-framework-validators@v0.19.0",
+          "Name": "github.com/hashicorp/terraform-plugin-framework-validators",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/terraform-plugin-framework-validators@v0.19.0",
+            "UID": "b6a75bd94d4a6921"
+          },
+          "Version": "v0.19.0",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/hashicorp/terraform-plugin-framework@v1.19.0",
+            "github.com/hashicorp/terraform-plugin-go@v0.31.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/terraform-plugin-go@v0.31.0",
+          "Name": "github.com/hashicorp/terraform-plugin-go",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/terraform-plugin-go@v0.31.0",
+            "UID": "be49c08bde7cd9c4"
+          },
+          "Version": "v0.31.0",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/hashicorp/go-hclog@v1.6.3",
+            "github.com/hashicorp/go-plugin@v1.7.0",
+            "github.com/hashicorp/go-uuid@v1.0.3",
+            "github.com/hashicorp/terraform-plugin-log@v0.10.0",
+            "github.com/hashicorp/terraform-registry-address@v0.4.0",
+            "github.com/mitchellh/go-testing-interface@v1.14.1",
+            "github.com/vmihailenco/msgpack/v5@v5.4.1",
+            "google.golang.org/grpc@v1.79.3",
+            "google.golang.org/protobuf@v1.36.11"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/terraform-plugin-log@v0.10.0",
+          "Name": "github.com/hashicorp/terraform-plugin-log",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/terraform-plugin-log@v0.10.0",
+            "UID": "e0f561d105f0927e"
+          },
+          "Version": "v0.10.0",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/hashicorp/go-hclog@v1.6.3",
+            "github.com/mitchellh/go-testing-interface@v1.14.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/terraform-plugin-testing@v1.16.0",
+          "Name": "github.com/hashicorp/terraform-plugin-testing",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/terraform-plugin-testing@v1.16.0",
+            "UID": "4b49448ef6712694"
+          },
+          "Version": "v1.16.0",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/hashicorp/go-cty@v1.5.0",
+            "github.com/hashicorp/go-hclog@v1.6.3",
+            "github.com/hashicorp/go-uuid@v1.0.3",
+            "github.com/hashicorp/go-version@v1.9.0",
+            "github.com/hashicorp/hc-install@v0.9.4",
+            "github.com/hashicorp/hcl/v2@v2.24.0",
+            "github.com/hashicorp/logutils@v1.0.0",
+            "github.com/hashicorp/terraform-exec@v0.25.1",
+            "github.com/hashicorp/terraform-json@v0.27.2",
+            "github.com/hashicorp/terraform-plugin-go@v0.31.0",
+            "github.com/hashicorp/terraform-plugin-log@v0.10.0",
+            "github.com/hashicorp/terraform-plugin-sdk/v2@v2.40.0",
+            "github.com/mitchellh/go-testing-interface@v1.14.1",
+            "github.com/zclconf/go-cty@v1.18.1",
+            "golang.org/x/crypto@v0.50.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/ory/client-go@v1.22.36",
+          "Name": "github.com/ory/client-go",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/ory/client-go@v1.22.36",
+            "UID": "9c67da89429cc66d"
+          },
+          "Version": "v1.22.36",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/stretchr/testify@v1.11.1",
+            "golang.org/x/oauth2@v0.36.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/ory/x@v0.0.729",
+          "Name": "github.com/ory/x",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/ory/x@v0.0.729",
+            "UID": "d0eb73532982dd1f"
+          },
+          "Version": "v0.0.729",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "code.dny.dev/ssrf@v0.2.0",
+            "github.com/avast/retry-go/v4@v4.6.1",
+            "github.com/go-openapi/jsonpointer@v0.21.1",
+            "github.com/gobwas/glob@v0.2.3",
+            "github.com/goccy/go-yaml@v1.16.0",
+            "github.com/hashicorp/go-retryablehttp@v0.7.8",
+            "github.com/ory/pop/v6@v6.3.0",
+            "github.com/pkg/errors@v0.9.1",
+            "github.com/seatgeek/logrus-gelf-formatter@v0.0.0-20210414080842-5b05eb8ff761",
+            "github.com/sirupsen/logrus@v1.9.3",
+            "github.com/spf13/cobra@v1.9.1",
+            "github.com/spf13/pflag@v1.0.6",
+            "github.com/stretchr/testify@v1.11.1",
+            "github.com/tidwall/gjson@v1.18.0",
+            "github.com/tidwall/pretty@v1.2.1",
+            "github.com/urfave/negroni@v1.0.0",
+            "go.opentelemetry.io/contrib/instrumentation/net/http/httptrace/otelhttptrace@v0.60.0",
+            "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp@v0.60.0",
+            "go.opentelemetry.io/otel@v1.41.0",
+            "go.opentelemetry.io/otel/trace@v1.41.0",
+            "golang.org/x/crypto@v0.50.0",
+            "golang.org/x/mod@v0.35.0",
+            "golang.org/x/net@v0.52.0",
+            "golang.org/x/oauth2@v0.36.0",
+            "golang.org/x/sync@v0.20.0",
+            "google.golang.org/grpc@v1.79.3",
+            "google.golang.org/protobuf@v1.36.11"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "gopkg.in/yaml.v3@v3.0.1",
+          "Name": "gopkg.in/yaml.v3",
+          "Identifier": {
+            "PURL": "pkg:golang/gopkg.in/yaml.v3@v3.0.1",
+            "UID": "ccaf474fd2f28f8"
+          },
+          "Version": "v3.0.1",
+          "Licenses": [
+            "Apache-2.0",
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "code.dny.dev/ssrf@v0.2.0",
+          "Name": "code.dny.dev/ssrf",
+          "Identifier": {
+            "PURL": "pkg:golang/code.dny.dev/ssrf@v0.2.0",
+            "UID": "7320e51fd2647f26"
+          },
+          "Version": "v0.2.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/google/go-cmp@v0.7.0",
+            "golang.org/x/exp@v0.0.0-20250305212735-054e65f0b394"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/ProtonMail/go-crypto@v1.4.1",
+          "Name": "github.com/ProtonMail/go-crypto",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/protonmail/go-crypto@v1.4.1",
+            "UID": "d9cb8def43ac7588"
+          },
+          "Version": "v1.4.1",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/cloudflare/circl@v1.6.3",
+            "golang.org/x/crypto@v0.50.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/agext/levenshtein@v1.2.3",
+          "Name": "github.com/agext/levenshtein",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/agext/levenshtein@v1.2.3",
+            "UID": "6af97b94a197608a"
+          },
+          "Version": "v1.2.3",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/apparentlymart/go-textseg/v15@v15.0.0",
+          "Name": "github.com/apparentlymart/go-textseg/v15",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/apparentlymart/go-textseg/v15@v15.0.0",
+            "UID": "16df55566f63574"
+          },
+          "Version": "v15.0.0",
+          "Licenses": [
+            "Apache-2.0",
+            "MIT",
+            "Unicode-DFS-2016"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/avast/retry-go/v4@v4.6.1",
+          "Name": "github.com/avast/retry-go/v4",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/avast/retry-go/v4@v4.6.1",
+            "UID": "8a5ed70923f4e4c"
+          },
+          "Version": "v4.6.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/stretchr/testify@v1.11.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/cespare/xxhash/v2@v2.3.0",
+          "Name": "github.com/cespare/xxhash/v2",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/cespare/xxhash/v2@v2.3.0",
+            "UID": "b287f03338baa760"
+          },
+          "Version": "v2.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/cloudflare/circl@v1.6.3",
+          "Name": "github.com/cloudflare/circl",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/cloudflare/circl@v1.6.3",
+            "UID": "923757012b65f538"
+          },
+          "Version": "v1.6.3",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "golang.org/x/crypto@v0.50.0",
+            "golang.org/x/sys@v0.43.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/davecgh/go-spew@v1.1.2-0.20180830191138-d8f796af33cc",
+          "Name": "github.com/davecgh/go-spew",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/davecgh/go-spew@v1.1.2-0.20180830191138-d8f796af33cc",
+            "UID": "8eb6df3e7e49a128"
+          },
+          "Version": "v1.1.2-0.20180830191138-d8f796af33cc",
+          "Licenses": [
+            "ISC"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/fatih/color@v1.18.0",
+          "Name": "github.com/fatih/color",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/fatih/color@v1.18.0",
+            "UID": "8cf7eaf9c9185727"
+          },
+          "Version": "v1.18.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/mattn/go-colorable@v0.1.14",
+            "github.com/mattn/go-isatty@v0.0.20",
+            "golang.org/x/sys@v0.43.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/felixge/httpsnoop@v1.0.4",
+          "Name": "github.com/felixge/httpsnoop",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/felixge/httpsnoop@v1.0.4",
+            "UID": "528a394d975ab751"
+          },
+          "Version": "v1.0.4",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/go-logr/logr@v1.4.3",
+          "Name": "github.com/go-logr/logr",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/go-logr/logr@v1.4.3",
+            "UID": "21a3e71d1ca2693e"
+          },
+          "Version": "v1.4.3",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/go-logr/stdr@v1.2.2",
+          "Name": "github.com/go-logr/stdr",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/go-logr/stdr@v1.2.2",
+            "UID": "aa9774e3ad939835"
+          },
+          "Version": "v1.2.2",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/go-logr/logr@v1.4.3"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/go-openapi/jsonpointer@v0.21.1",
+          "Name": "github.com/go-openapi/jsonpointer",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/go-openapi/jsonpointer@v0.21.1",
+            "UID": "6ce5b489e8e4d956"
+          },
+          "Version": "v0.21.1",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/go-openapi/swag@v0.23.1",
+            "github.com/stretchr/testify@v1.11.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/go-openapi/swag@v0.23.1",
+          "Name": "github.com/go-openapi/swag",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/go-openapi/swag@v0.23.1",
+            "UID": "e05d8c7ca831d467"
+          },
+          "Version": "v0.23.1",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/mailru/easyjson@v0.9.0",
+            "github.com/stretchr/testify@v1.11.1",
+            "gopkg.in/yaml.v3@v3.0.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/gobwas/glob@v0.2.3",
+          "Name": "github.com/gobwas/glob",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/gobwas/glob@v0.2.3",
+            "UID": "e0256496f8845a00"
+          },
+          "Version": "v0.2.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/goccy/go-yaml@v1.16.0",
+          "Name": "github.com/goccy/go-yaml",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/goccy/go-yaml@v1.16.0",
+            "UID": "361cbcae1dfa7c84"
+          },
+          "Version": "v1.16.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/golang/protobuf@v1.5.4",
+          "Name": "github.com/golang/protobuf",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/golang/protobuf@v1.5.4",
+            "UID": "dfcc1a82dada7e05"
+          },
+          "Version": "v1.5.4",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/google/go-cmp@v0.7.0",
+            "google.golang.org/protobuf@v1.36.11"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/google/go-cmp@v0.7.0",
+          "Name": "github.com/google/go-cmp",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/google/go-cmp@v0.7.0",
+            "UID": "936536b8181407d0"
+          },
+          "Version": "v0.7.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/errwrap@v1.1.0",
+          "Name": "github.com/hashicorp/errwrap",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/errwrap@v1.1.0",
+            "UID": "4d625b6d848129dc"
+          },
+          "Version": "v1.1.0",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/go-checkpoint@v0.5.0",
+          "Name": "github.com/hashicorp/go-checkpoint",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/go-checkpoint@v0.5.0",
+            "UID": "710491bde7c6fb20"
+          },
+          "Version": "v0.5.0",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/hashicorp/go-cleanhttp@v0.5.2",
+            "github.com/hashicorp/go-uuid@v1.0.3"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/go-cleanhttp@v0.5.2",
+          "Name": "github.com/hashicorp/go-cleanhttp",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/go-cleanhttp@v0.5.2",
+            "UID": "23f10c34b8ffba4f"
+          },
+          "Version": "v0.5.2",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/go-cty@v1.5.0",
+          "Name": "github.com/hashicorp/go-cty",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/go-cty@v1.5.0",
+            "UID": "7b4a4cca15feca26"
+          },
+          "Version": "v1.5.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/vmihailenco/msgpack@v4.0.4+incompatible",
+            "golang.org/x/text@v0.36.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/go-hclog@v1.6.3",
+          "Name": "github.com/hashicorp/go-hclog",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/go-hclog@v1.6.3",
+            "UID": "cf050a3a35d09764"
+          },
+          "Version": "v1.6.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/fatih/color@v1.18.0",
+            "github.com/mattn/go-colorable@v0.1.14",
+            "github.com/mattn/go-isatty@v0.0.20",
+            "github.com/stretchr/testify@v1.11.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/go-multierror@v1.1.1",
+          "Name": "github.com/hashicorp/go-multierror",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/go-multierror@v1.1.1",
+            "UID": "4173d7c6eb705f9a"
+          },
+          "Version": "v1.1.1",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/hashicorp/errwrap@v1.1.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/go-plugin@v1.7.0",
+          "Name": "github.com/hashicorp/go-plugin",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/go-plugin@v1.7.0",
+            "UID": "dd4647cb7ccf68c4"
+          },
+          "Version": "v1.7.0",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/golang/protobuf@v1.5.4",
+            "github.com/hashicorp/go-hclog@v1.6.3",
+            "github.com/hashicorp/yamux@v0.1.2",
+            "github.com/oklog/run@v1.2.0",
+            "google.golang.org/grpc@v1.79.3",
+            "google.golang.org/protobuf@v1.36.11"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/go-retryablehttp@v0.7.8",
+          "Name": "github.com/hashicorp/go-retryablehttp",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/go-retryablehttp@v0.7.8",
+            "UID": "6b8aca563d30533c"
+          },
+          "Version": "v0.7.8",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/hashicorp/go-cleanhttp@v0.5.2",
+            "github.com/hashicorp/go-hclog@v1.6.3"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/go-uuid@v1.0.3",
+          "Name": "github.com/hashicorp/go-uuid",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/go-uuid@v1.0.3",
+            "UID": "5ef5923084050779"
+          },
+          "Version": "v1.0.3",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/go-version@v1.9.0",
+          "Name": "github.com/hashicorp/go-version",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/go-version@v1.9.0",
+            "UID": "40a843d471388da0"
+          },
+          "Version": "v1.9.0",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/hc-install@v0.9.4",
+          "Name": "github.com/hashicorp/hc-install",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/hc-install@v0.9.4",
+            "UID": "d88966ee5c913124"
+          },
+          "Version": "v0.9.4",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/ProtonMail/go-crypto@v1.4.1",
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/hashicorp/go-checkpoint@v0.5.0",
+            "github.com/hashicorp/go-multierror@v1.1.1",
+            "github.com/hashicorp/go-retryablehttp@v0.7.8",
+            "github.com/hashicorp/go-version@v1.9.0",
+            "github.com/hashicorp/logutils@v1.0.0",
+            "golang.org/x/mod@v0.35.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/hcl/v2@v2.24.0",
+          "Name": "github.com/hashicorp/hcl/v2",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/hcl/v2@v2.24.0",
+            "UID": "53d70772cd5e8f58"
+          },
+          "Version": "v2.24.0",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/agext/levenshtein@v1.2.3",
+            "github.com/apparentlymart/go-textseg/v15@v15.0.0",
+            "github.com/davecgh/go-spew@v1.1.2-0.20180830191138-d8f796af33cc",
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/mitchellh/go-wordwrap@v1.0.1",
+            "github.com/spf13/pflag@v1.0.6",
+            "github.com/zclconf/go-cty@v1.18.1",
+            "golang.org/x/crypto@v0.50.0",
+            "golang.org/x/tools@v0.43.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/logutils@v1.0.0",
+          "Name": "github.com/hashicorp/logutils",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/logutils@v1.0.0",
+            "UID": "4f2164c793db3154"
+          },
+          "Version": "v1.0.0",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/terraform-exec@v0.25.1",
+          "Name": "github.com/hashicorp/terraform-exec",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/terraform-exec@v0.25.1",
+            "UID": "5e3781f27f7af67a"
+          },
+          "Version": "v0.25.1",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/hashicorp/go-version@v1.9.0",
+            "github.com/hashicorp/hc-install@v0.9.4",
+            "github.com/hashicorp/terraform-json@v0.27.2",
+            "github.com/zclconf/go-cty@v1.18.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/terraform-json@v0.27.2",
+          "Name": "github.com/hashicorp/terraform-json",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/terraform-json@v0.27.2",
+            "UID": "d627b416d8324881"
+          },
+          "Version": "v0.27.2",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/davecgh/go-spew@v1.1.2-0.20180830191138-d8f796af33cc",
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/hashicorp/go-version@v1.9.0",
+            "github.com/mitchellh/copystructure@v1.2.0",
+            "github.com/zclconf/go-cty@v1.18.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/terraform-plugin-sdk/v2@v2.40.0",
+          "Name": "github.com/hashicorp/terraform-plugin-sdk/v2",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/terraform-plugin-sdk/v2@v2.40.0",
+            "UID": "ad71926194dde552"
+          },
+          "Version": "v2.40.0",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/hashicorp/go-cty@v1.5.0",
+            "github.com/hashicorp/go-hclog@v1.6.3",
+            "github.com/hashicorp/go-plugin@v1.7.0",
+            "github.com/hashicorp/go-uuid@v1.0.3",
+            "github.com/hashicorp/go-version@v1.9.0",
+            "github.com/hashicorp/hc-install@v0.9.4",
+            "github.com/hashicorp/hcl/v2@v2.24.0",
+            "github.com/hashicorp/logutils@v1.0.0",
+            "github.com/hashicorp/terraform-exec@v0.25.1",
+            "github.com/hashicorp/terraform-json@v0.27.2",
+            "github.com/hashicorp/terraform-plugin-go@v0.31.0",
+            "github.com/hashicorp/terraform-plugin-log@v0.10.0",
+            "github.com/mitchellh/copystructure@v1.2.0",
+            "github.com/mitchellh/go-testing-interface@v1.14.1",
+            "github.com/mitchellh/mapstructure@v1.5.0",
+            "github.com/mitchellh/reflectwalk@v1.0.2",
+            "github.com/zclconf/go-cty@v1.18.1",
+            "golang.org/x/crypto@v0.50.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/terraform-registry-address@v0.4.0",
+          "Name": "github.com/hashicorp/terraform-registry-address",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/terraform-registry-address@v0.4.0",
+            "UID": "8b5354f4789a4d13"
+          },
+          "Version": "v0.4.0",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/hashicorp/terraform-svchost@v0.2.1",
+            "golang.org/x/net@v0.52.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/terraform-svchost@v0.2.1",
+          "Name": "github.com/hashicorp/terraform-svchost",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/terraform-svchost@v0.2.1",
+            "UID": "62c3c5c8e3219ce7"
+          },
+          "Version": "v0.2.1",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/hashicorp/go-cleanhttp@v0.5.2",
+            "github.com/hashicorp/go-retryablehttp@v0.7.8",
+            "github.com/hashicorp/go-version@v1.9.0",
+            "github.com/zclconf/go-cty@v1.18.1",
+            "golang.org/x/net@v0.52.0",
+            "golang.org/x/oauth2@v0.36.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/hashicorp/yamux@v0.1.2",
+          "Name": "github.com/hashicorp/yamux",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/hashicorp/yamux@v0.1.2",
+            "UID": "d3d798115a1fa083"
+          },
+          "Version": "v0.1.2",
+          "Licenses": [
+            "MPL-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/inconshreveable/mousetrap@v1.1.0",
+          "Name": "github.com/inconshreveable/mousetrap",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/inconshreveable/mousetrap@v1.1.0",
+            "UID": "2311535f04cabe1c"
+          },
+          "Version": "v1.1.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/josharian/intern@v1.0.0",
+          "Name": "github.com/josharian/intern",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/josharian/intern@v1.0.0",
+            "UID": "76884710cb904ef9"
+          },
+          "Version": "v1.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/mailru/easyjson@v0.9.0",
+          "Name": "github.com/mailru/easyjson",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/mailru/easyjson@v0.9.0",
+            "UID": "4dcd052e541e005d"
+          },
+          "Version": "v0.9.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/josharian/intern@v1.0.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/mattn/go-colorable@v0.1.14",
+          "Name": "github.com/mattn/go-colorable",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/mattn/go-colorable@v0.1.14",
+            "UID": "910344ecf85fc94a"
+          },
+          "Version": "v0.1.14",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/mattn/go-isatty@v0.0.20",
+            "golang.org/x/sys@v0.43.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/mattn/go-isatty@v0.0.20",
+          "Name": "github.com/mattn/go-isatty",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/mattn/go-isatty@v0.0.20",
+            "UID": "cf3c59be92421451"
+          },
+          "Version": "v0.0.20",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "golang.org/x/sys@v0.43.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/mitchellh/copystructure@v1.2.0",
+          "Name": "github.com/mitchellh/copystructure",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/mitchellh/copystructure@v1.2.0",
+            "UID": "62719f9c27a8a118"
+          },
+          "Version": "v1.2.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/mitchellh/reflectwalk@v1.0.2"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/mitchellh/go-testing-interface@v1.14.1",
+          "Name": "github.com/mitchellh/go-testing-interface",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/mitchellh/go-testing-interface@v1.14.1",
+            "UID": "f6b8630fbb1bd47c"
+          },
+          "Version": "v1.14.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/mitchellh/go-wordwrap@v1.0.1",
+          "Name": "github.com/mitchellh/go-wordwrap",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/mitchellh/go-wordwrap@v1.0.1",
+            "UID": "799a1ba776faff27"
+          },
+          "Version": "v1.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/mitchellh/mapstructure@v1.5.0",
+          "Name": "github.com/mitchellh/mapstructure",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/mitchellh/mapstructure@v1.5.0",
+            "UID": "e48e9d690d1345a9"
+          },
+          "Version": "v1.5.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/mitchellh/reflectwalk@v1.0.2",
+          "Name": "github.com/mitchellh/reflectwalk",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/mitchellh/reflectwalk@v1.0.2",
+            "UID": "d4546d6978490d57"
+          },
+          "Version": "v1.0.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/oklog/run@v1.2.0",
+          "Name": "github.com/oklog/run",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/oklog/run@v1.2.0",
+            "UID": "42208bd8bf31c738"
+          },
+          "Version": "v1.2.0",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/ory/pop/v6@v6.3.0",
+          "Name": "github.com/ory/pop/v6",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/ory/pop/v6@v6.3.0",
+            "UID": "ede799ab295461c"
+          },
+          "Version": "v6.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/fatih/color@v1.18.0",
+            "github.com/spf13/cobra@v1.9.1",
+            "github.com/stretchr/testify@v1.11.1",
+            "golang.org/x/sync@v0.20.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/pkg/errors@v0.9.1",
+          "Name": "github.com/pkg/errors",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/pkg/errors@v0.9.1",
+            "UID": "2486f689e7caa0f8"
+          },
+          "Version": "v0.9.1",
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/pmezard/go-difflib@v1.0.1-0.20181226105442-5d4384ee4fb2",
+          "Name": "github.com/pmezard/go-difflib",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/pmezard/go-difflib@v1.0.1-0.20181226105442-5d4384ee4fb2",
+            "UID": "50a4b02ed51c54a3"
+          },
+          "Version": "v1.0.1-0.20181226105442-5d4384ee4fb2",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/seatgeek/logrus-gelf-formatter@v0.0.0-20210414080842-5b05eb8ff761",
+          "Name": "github.com/seatgeek/logrus-gelf-formatter",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/seatgeek/logrus-gelf-formatter@v0.0.0-20210414080842-5b05eb8ff761",
+            "UID": "26ac952fb6eaa315"
+          },
+          "Version": "v0.0.0-20210414080842-5b05eb8ff761",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/sirupsen/logrus@v1.9.3",
+          "Name": "github.com/sirupsen/logrus",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/sirupsen/logrus@v1.9.3",
+            "UID": "5b8d4e58a6099b0e"
+          },
+          "Version": "v1.9.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/stretchr/testify@v1.11.1",
+            "golang.org/x/sys@v0.43.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/spf13/cobra@v1.9.1",
+          "Name": "github.com/spf13/cobra",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/spf13/cobra@v1.9.1",
+            "UID": "b72f9fb53673df23"
+          },
+          "Version": "v1.9.1",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/inconshreveable/mousetrap@v1.1.0",
+            "github.com/spf13/pflag@v1.0.6",
+            "gopkg.in/yaml.v3@v3.0.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/spf13/pflag@v1.0.6",
+          "Name": "github.com/spf13/pflag",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/spf13/pflag@v1.0.6",
+            "UID": "dbb27df4af4fab64"
+          },
+          "Version": "v1.0.6",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/stretchr/testify@v1.11.1",
+          "Name": "github.com/stretchr/testify",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/stretchr/testify@v1.11.1",
+            "UID": "caabb194e84b2b14"
+          },
+          "Version": "v1.11.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/davecgh/go-spew@v1.1.2-0.20180830191138-d8f796af33cc",
+            "github.com/pmezard/go-difflib@v1.0.1-0.20181226105442-5d4384ee4fb2",
+            "gopkg.in/yaml.v3@v3.0.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/tidwall/gjson@v1.18.0",
+          "Name": "github.com/tidwall/gjson",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/tidwall/gjson@v1.18.0",
+            "UID": "d11309a6660b62f1"
+          },
+          "Version": "v1.18.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/tidwall/match@v1.1.1",
+            "github.com/tidwall/pretty@v1.2.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/tidwall/match@v1.1.1",
+          "Name": "github.com/tidwall/match",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/tidwall/match@v1.1.1",
+            "UID": "849e677227d4d284"
+          },
+          "Version": "v1.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/tidwall/pretty@v1.2.1",
+          "Name": "github.com/tidwall/pretty",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/tidwall/pretty@v1.2.1",
+            "UID": "ab14ced47ebb1976"
+          },
+          "Version": "v1.2.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/urfave/negroni@v1.0.0",
+          "Name": "github.com/urfave/negroni",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/urfave/negroni@v1.0.0",
+            "UID": "539d74ca5bf82a98"
+          },
+          "Version": "v1.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/vmihailenco/msgpack@v4.0.4+incompatible",
+          "Name": "github.com/vmihailenco/msgpack",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/vmihailenco/msgpack@v4.0.4%2Bincompatible",
+            "UID": "aa6bfdfd70bca729"
+          },
+          "Version": "v4.0.4+incompatible",
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/vmihailenco/msgpack/v5@v5.4.1",
+          "Name": "github.com/vmihailenco/msgpack/v5",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/vmihailenco/msgpack/v5@v5.4.1",
+            "UID": "408a12b92f76f2df"
+          },
+          "Version": "v5.4.1",
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/stretchr/testify@v1.11.1",
+            "github.com/vmihailenco/tagparser/v2@v2.0.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/vmihailenco/tagparser/v2@v2.0.0",
+          "Name": "github.com/vmihailenco/tagparser/v2",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/vmihailenco/tagparser/v2@v2.0.0",
+            "UID": "bde772785c2e0acb"
+          },
+          "Version": "v2.0.0",
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/zclconf/go-cty@v1.18.1",
+          "Name": "github.com/zclconf/go-cty",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/zclconf/go-cty@v1.18.1",
+            "UID": "41522982ab8f668e"
+          },
+          "Version": "v1.18.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/apparentlymart/go-textseg/v15@v15.0.0",
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/vmihailenco/msgpack/v5@v5.4.1",
+            "golang.org/x/text@v0.36.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "go.opentelemetry.io/auto/sdk@v1.2.1",
+          "Name": "go.opentelemetry.io/auto/sdk",
+          "Identifier": {
+            "PURL": "pkg:golang/go.opentelemetry.io/auto/sdk@v1.2.1",
+            "UID": "4341be0445b028d6"
+          },
+          "Version": "v1.2.1",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/stretchr/testify@v1.11.1",
+            "go.opentelemetry.io/otel@v1.41.0",
+            "go.opentelemetry.io/otel/trace@v1.41.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "go.opentelemetry.io/contrib/instrumentation/net/http/httptrace/otelhttptrace@v0.60.0",
+          "Name": "go.opentelemetry.io/contrib/instrumentation/net/http/httptrace/otelhttptrace",
+          "Identifier": {
+            "PURL": "pkg:golang/go.opentelemetry.io/contrib/instrumentation/net/http/httptrace/otelhttptrace@v0.60.0",
+            "UID": "b6c212dc03ae3680"
+          },
+          "Version": "v0.60.0",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/stretchr/testify@v1.11.1",
+            "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp@v0.60.0",
+            "go.opentelemetry.io/otel@v1.41.0",
+            "go.opentelemetry.io/otel/metric@v1.41.0",
+            "go.opentelemetry.io/otel/trace@v1.41.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp@v0.60.0",
+          "Name": "go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp",
+          "Identifier": {
+            "PURL": "pkg:golang/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp@v0.60.0",
+            "UID": "3e4a46dda5bd6344"
+          },
+          "Version": "v0.60.0",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/felixge/httpsnoop@v1.0.4",
+            "github.com/stretchr/testify@v1.11.1",
+            "go.opentelemetry.io/otel@v1.41.0",
+            "go.opentelemetry.io/otel/metric@v1.41.0",
+            "go.opentelemetry.io/otel/trace@v1.41.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "go.opentelemetry.io/otel@v1.41.0",
+          "Name": "go.opentelemetry.io/otel",
+          "Identifier": {
+            "PURL": "pkg:golang/go.opentelemetry.io/otel@v1.41.0",
+            "UID": "f41242965a14ff48"
+          },
+          "Version": "v1.41.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/cespare/xxhash/v2@v2.3.0",
+            "github.com/go-logr/logr@v1.4.3",
+            "github.com/go-logr/stdr@v1.2.2",
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/stretchr/testify@v1.11.1",
+            "go.opentelemetry.io/auto/sdk@v1.2.1",
+            "go.opentelemetry.io/otel/metric@v1.41.0",
+            "go.opentelemetry.io/otel/trace@v1.41.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "go.opentelemetry.io/otel/metric@v1.41.0",
+          "Name": "go.opentelemetry.io/otel/metric",
+          "Identifier": {
+            "PURL": "pkg:golang/go.opentelemetry.io/otel/metric@v1.41.0",
+            "UID": "3c9cc566078b42b2"
+          },
+          "Version": "v1.41.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/stretchr/testify@v1.11.1",
+            "go.opentelemetry.io/otel@v1.41.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "go.opentelemetry.io/otel/trace@v1.41.0",
+          "Name": "go.opentelemetry.io/otel/trace",
+          "Identifier": {
+            "PURL": "pkg:golang/go.opentelemetry.io/otel/trace@v1.41.0",
+            "UID": "cebc2e9dbfa76cb3"
+          },
+          "Version": "v1.41.0",
+          "Licenses": [
+            "Apache-2.0",
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/google/go-cmp@v0.7.0",
+            "github.com/stretchr/testify@v1.11.1",
+            "go.opentelemetry.io/otel@v1.41.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/crypto@v0.50.0",
+          "Name": "golang.org/x/crypto",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/crypto@v0.50.0",
+            "UID": "cc32649f4543e882"
+          },
+          "Version": "v0.50.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "golang.org/x/net@v0.52.0",
+            "golang.org/x/sys@v0.43.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/exp@v0.0.0-20250305212735-054e65f0b394",
+          "Name": "golang.org/x/exp",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/exp@v0.0.0-20250305212735-054e65f0b394",
+            "UID": "4868b2531070da04"
+          },
+          "Version": "v0.0.0-20250305212735-054e65f0b394",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/google/go-cmp@v0.7.0",
+            "golang.org/x/mod@v0.35.0",
+            "golang.org/x/tools@v0.43.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/mod@v0.35.0",
+          "Name": "golang.org/x/mod",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/mod@v0.35.0",
+            "UID": "a92bd72d9b2916ce"
+          },
+          "Version": "v0.35.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "golang.org/x/tools@v0.43.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/net@v0.52.0",
+          "Name": "golang.org/x/net",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/net@v0.52.0",
+            "UID": "9b4fef3ebee67a9d"
+          },
+          "Version": "v0.52.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "golang.org/x/crypto@v0.50.0",
+            "golang.org/x/sys@v0.43.0",
+            "golang.org/x/text@v0.36.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/oauth2@v0.36.0",
+          "Name": "golang.org/x/oauth2",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/oauth2@v0.36.0",
+            "UID": "eddd2b19ae80dbb5"
+          },
+          "Version": "v0.36.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/sync@v0.20.0",
+          "Name": "golang.org/x/sync",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/sync@v0.20.0",
+            "UID": "3dfdb88d633bff3f"
+          },
+          "Version": "v0.20.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/sys@v0.43.0",
+          "Name": "golang.org/x/sys",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/sys@v0.43.0",
+            "UID": "8f42c9dd90decaab"
+          },
+          "Version": "v0.43.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/text@v0.36.0",
+          "Name": "golang.org/x/text",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/text@v0.36.0",
+            "UID": "75b7684742e714a5"
+          },
+          "Version": "v0.36.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "golang.org/x/tools@v0.43.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/tools@v0.43.0",
+          "Name": "golang.org/x/tools",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/tools@v0.43.0",
+            "UID": "36936252b3583798"
+          },
+          "Version": "v0.43.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "google.golang.org/appengine@v1.6.8",
+          "Name": "google.golang.org/appengine",
+          "Identifier": {
+            "PURL": "pkg:golang/google.golang.org/appengine@v1.6.8",
+            "UID": "3c583cd18600d115"
+          },
+          "Version": "v1.6.8",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "google.golang.org/genproto/googleapis/rpc@v0.0.0-20251202230838-ff82c1b0f217",
+          "Name": "google.golang.org/genproto/googleapis/rpc",
+          "Identifier": {
+            "PURL": "pkg:golang/google.golang.org/genproto/googleapis/rpc@v0.0.0-20251202230838-ff82c1b0f217",
+            "UID": "a1c2ca5e70519ab1"
+          },
+          "Version": "v0.0.0-20251202230838-ff82c1b0f217",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "google.golang.org/protobuf@v1.36.11"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "google.golang.org/grpc@v1.79.3",
+          "Name": "google.golang.org/grpc",
+          "Identifier": {
+            "PURL": "pkg:golang/google.golang.org/grpc@v1.79.3",
+            "UID": "4f2d845c056b6427"
+          },
+          "Version": "v1.79.3",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/cespare/xxhash/v2@v2.3.0",
+            "github.com/golang/protobuf@v1.5.4",
+            "github.com/google/go-cmp@v0.7.0",
+            "go.opentelemetry.io/otel@v1.41.0",
+            "go.opentelemetry.io/otel/metric@v1.41.0",
+            "go.opentelemetry.io/otel/trace@v1.41.0",
+            "golang.org/x/net@v0.52.0",
+            "golang.org/x/oauth2@v0.36.0",
+            "golang.org/x/sync@v0.20.0",
+            "golang.org/x/sys@v0.43.0",
+            "google.golang.org/genproto/googleapis/rpc@v0.0.0-20251202230838-ff82c1b0f217",
+            "google.golang.org/protobuf@v1.36.11"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "google.golang.org/protobuf@v1.36.11",
+          "Name": "google.golang.org/protobuf",
+          "Identifier": {
+            "PURL": "pkg:golang/google.golang.org/protobuf@v1.36.11",
+            "UID": "fa720aa37c165e3f"
+          },
+          "Version": "v1.36.11",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/golang/protobuf@v1.5.4",
+            "github.com/google/go-cmp@v0.7.0"
+          ],
+          "AnalyzedBy": "gomod"
+        }
+      ]
+    }
+  ]
+}

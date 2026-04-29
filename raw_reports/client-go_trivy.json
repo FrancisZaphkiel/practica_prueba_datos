@@ -1,0 +1,121 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.70.0"
+  },
+  "ReportID": "019dd7d2-9e60-7ba6-a538-dec15f86f352",
+  "CreatedAt": "2026-04-29T01:59:57.792764358-04:00",
+  "ArtifactID": "sha256:eda49845261f116df9d3522ec6e7bae3de93b15fe3ee2eca0fa3998feebcbe15",
+  "ArtifactName": "/home/francisco/Documentos/practica_prueba/cloned_repos/client-go",
+  "ArtifactType": "repository",
+  "Metadata": {
+    "RepoURL": "https://github.com/ory/client-go.git",
+    "Branch": "master",
+    "Commit": "b1b57f8c9ecdc332a09f2428b6456c5a710d457d",
+    "CommitMsg": "autogen: regenerate OpenAPI client for v1.22.37\n\nVersion: v1.22.37",
+    "Author": "aeneasr \u003c3372410+aeneasr@users.noreply.github.com\u003e",
+    "Committer": "aeneasr \u003c3372410+aeneasr@users.noreply.github.com\u003e"
+  },
+  "Results": [
+    {
+      "Target": "go.mod",
+      "Class": "lang-pkgs",
+      "Type": "gomod",
+      "Packages": [
+        {
+          "ID": "github.com/ory/client-go",
+          "Name": "github.com/ory/client-go",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/ory/client-go",
+            "UID": "9cd3796e5c2b0c0"
+          },
+          "Relationship": "root",
+          "DependsOn": [
+            "github.com/stretchr/testify@v1.11.1",
+            "golang.org/x/oauth2@v0.36.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/stretchr/testify@v1.11.1",
+          "Name": "github.com/stretchr/testify",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/stretchr/testify@v1.11.1",
+            "UID": "a1b1cc2d6effa894"
+          },
+          "Version": "v1.11.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/davecgh/go-spew@v1.1.1",
+            "github.com/pmezard/go-difflib@v1.0.0",
+            "gopkg.in/yaml.v3@v3.0.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/oauth2@v0.36.0",
+          "Name": "golang.org/x/oauth2",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/oauth2@v0.36.0",
+            "UID": "edac59c12a7d856e"
+          },
+          "Version": "v0.36.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Relationship": "direct",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/davecgh/go-spew@v1.1.1",
+          "Name": "github.com/davecgh/go-spew",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/davecgh/go-spew@v1.1.1",
+            "UID": "6c9c0153ac303c60"
+          },
+          "Version": "v1.1.1",
+          "Licenses": [
+            "ISC"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/pmezard/go-difflib@v1.0.0",
+          "Name": "github.com/pmezard/go-difflib",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/pmezard/go-difflib@v1.0.0",
+            "UID": "c263706b9c7c390a"
+          },
+          "Version": "v1.0.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "gopkg.in/yaml.v3@v3.0.1",
+          "Name": "gopkg.in/yaml.v3",
+          "Identifier": {
+            "PURL": "pkg:golang/gopkg.in/yaml.v3@v3.0.1",
+            "UID": "33651968bc1307db"
+          },
+          "Version": "v3.0.1",
+          "Licenses": [
+            "Apache-2.0",
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.70.0"
+  },
+  "ReportID": "019dd7d2-c761-7ce8-b7cf-787f773fdaa1",
+  "CreatedAt": "2026-04-29T02:00:08.28984753-04:00",
+  "ArtifactID": "sha256:4dbdf1c32d15069adf5d5a684c549678204f2f35333a756d34f63caf452c6e8c",
+  "ArtifactName": "/home/francisco/Documentos/practica_prueba/cloned_repos/client-js",
+  "ArtifactType": "repository",
+  "Metadata": {
+    "RepoURL": "https://github.com/ory/client-js.git",
+    "Branch": "master",
+    "Commit": "fc57d16ea69f01cdad8077ed031293480c43b08b",
+    "CommitMsg": "autogen: regenerate OpenAPI client for v1.22.32\n\nVersion: v1.22.32",
+    "Author": "aeneasr \u003c3372410+aeneasr@users.noreply.github.com\u003e",
+    "Committer": "aeneasr \u003c3372410+aeneasr@users.noreply.github.com\u003e"
+  }
+}

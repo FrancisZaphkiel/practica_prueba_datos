@@ -1,0 +1,1213 @@
+Repo,Herramienta,ID_Vulnerabilidad,Severidad,Score_CVSS,CWE_ID,Paquete_Afectado,Version_Instalada,Version_Corregida
+hydra,Grype,GHSA-92xj-mqp7-vmcj,High,9.8,"{'cve': 'CVE-2020-7720', 'cwe': 'CWE-1321', 'source': 'nvd@nist.gov', 'type': 'Primary'}",node-forge,0.8.5,0.10.0
+hydra,Grype,GHSA-c429-5p7v-vgjp,High,8.1,"{'cve': 'CVE-2020-36604', 'cwe': 'CWE-1321', 'source': 'nvd@nist.gov', 'type': 'Primary'}",hoek,6.1.3,N/A
+hydra,Grype,GHSA-pfrx-2q88-qq97,Medium,5.3,N/A,got,8.3.2,11.8.5
+hydra,Grype,GHSA-5h4j-qrvg-9xhw,High,7.5,"{'cve': 'CVE-2023-25653', 'cwe': 'CWE-835', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",node-jose,1.1.4,2.2.0
+hydra,Grype,GHSA-rc47-6667-2j5j,High,7.5,"{'cve': 'CVE-2022-25881', 'cwe': 'CWE-1333', 'source': 'report@snyk.io', 'type': 'Secondary'}",http-cache-semantics,3.8.1,4.1.1
+hydra,Grype,GHSA-x4jg-mjrx-434g,High,7.5,"{'cve': 'CVE-2022-24772', 'cwe': 'CWE-347', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",node-forge,0.8.5,1.3.0
+hydra,Grype,GHSA-cfm4-qjh2-4765,High,7.5,"{'cve': 'CVE-2022-24771', 'cwe': 'CWE-347', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",node-forge,0.8.5,1.3.0
+hydra,Grype,GHSA-8fr3-hfg3-gpgp,Medium,6.1,"{'cve': 'CVE-2022-0122', 'cwe': 'CWE-601', 'source': 'security@huntr.dev', 'type': 'Secondary'}",node-forge,0.8.5,1.0.0
+hydra,Grype,GHSA-2r2c-g63r-vccr,Medium,5.3,"{'cve': 'CVE-2022-24773', 'cwe': 'CWE-347', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",node-forge,0.8.5,1.3.0
+hydra,Grype,GHSA-pxg6-pf52-xh8x,Low,N/A,"{'cve': 'CVE-2024-47764', 'cwe': 'CWE-74', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",cookie,0.4.0,0.7.0
+hydra,Grype,GHSA-8cf7-32gw-wr33,High,8.1,"{'cve': 'CVE-2022-23539', 'cwe': 'CWE-327', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",jsonwebtoken,8.5.1,9.0.0
+hydra,Grype,GHSA-5gfm-wpxj-wjgq,High,8.6,"{'cve': 'CVE-2025-12816', 'cwe': 'CWE-436', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",node-forge,0.8.5,1.3.2
+hydra,Grype,GHSA-j3q9-mxjg-w52f,High,7.5,"{'cve': 'CVE-2026-4926', 'cwe': 'CWE-400', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",path-to-regexp,8.3.0,8.4.0
+hydra,Grype,GHSA-37ch-88jc-xwx2,High,7.5,"{'cve': 'CVE-2026-4867', 'cwe': 'CWE-1333', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",path-to-regexp,0.1.12,0.1.13
+hydra,Grype,GHSA-5m6q-g25r-mvwx,High,7.5,"{'cve': 'CVE-2026-33891', 'cwe': 'CWE-835', 'source': 'security-advisories@github.com', 'type': 'Primary'}",node-forge,0.8.5,1.4.0
+hydra,Grype,GHSA-554w-wpv2-vw27,High,8.7,"{'cve': 'CVE-2025-66031', 'cwe': 'CWE-674', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",node-forge,0.8.5,1.3.2
+hydra,Grype,GHSA-j47w-4g3g-c36v,Medium,5.3,"{'cve': 'CVE-2026-32630', 'cwe': 'CWE-409', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",file-type,21.3.0,21.3.2
+hydra,Grype,GHSA-r5fr-rjxr-66jc,High,8.1,"{'cve': 'CVE-2026-4800', 'cwe': 'CWE-94', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",lodash,4.17.23,4.18.0
+hydra,Grype,GHSA-65ch-62r8-g69g,Medium,6.3,"{'cve': 'CVE-2025-66030', 'cwe': 'CWE-190', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",node-forge,0.8.5,1.3.2
+hydra,Grype,GHSA-27v5-c462-wpq7,Medium,5.9,"{'cve': 'CVE-2026-4923', 'cwe': 'CWE-1333', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",path-to-regexp,8.3.0,8.4.0
+hydra,Grype,GHSA-ppp5-5v6c-4jwp,High,7.5,"{'cve': 'CVE-2026-33894', 'cwe': 'CWE-20', 'source': 'security-advisories@github.com', 'type': 'Primary'}",node-forge,0.8.5,1.4.0
+hydra,Grype,GHSA-rp42-5vxx-qpwr,High,7.5,"{'cve': 'CVE-2026-41324', 'cwe': 'CWE-400', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",basic-ftp,5.2.2,5.3.0
+hydra,Grype,GHSA-hjrf-2m68-5959,Medium,5,"{'cve': 'CVE-2022-23541', 'cwe': 'CWE-287', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",jsonwebtoken,8.5.1,9.0.0
+hydra,Grype,GHSA-q67f-28xg-22rw,High,7.5,"{'cve': 'CVE-2026-33895', 'cwe': 'CWE-347', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",node-forge,0.8.5,1.4.0
+hydra,Grype,GHSA-w7fw-mjwx-w883,Low,3.7,"{'cve': 'CVE-2026-2391', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.14.1,6.14.2
+hydra,Grype,GHSA-2328-f5f3-gj25,High,7.4,"{'cve': 'CVE-2026-33896', 'cwe': 'CWE-295', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",node-forge,0.8.5,1.4.0
+hydra,Grype,GHSA-5v7r-6r5c-r473,Medium,5.3,"{'cve': 'CVE-2026-31808', 'cwe': 'CWE-835', 'source': 'security-advisories@github.com', 'type': 'Primary'}",file-type,21.3.0,21.3.1
+hydra,Grype,GHSA-f23m-r3pf-42rh,Medium,6.5,"{'cve': 'CVE-2026-2950', 'cwe': 'CWE-1321', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",lodash,4.17.23,4.18.0
+hydra,Grype,GHSA-qwph-4952-7xr6,Medium,6.4,"{'cve': 'CVE-2022-23540', 'cwe': 'CWE-287', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",jsonwebtoken,8.5.1,9.0.0
+hydra,Grype,GHSA-pxq6-2prw-chj9,Medium,6.8,"{'cve': 'CVE-2026-33997', 'cwe': 'CWE-193', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.3.3+incompatible,N/A
+hydra,Grype,GHSA-pxq6-2prw-chj9,Medium,6.8,"{'cve': 'CVE-2026-33997', 'cwe': 'CWE-193', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.3.3+incompatible,N/A
+hydra,Grype,GHSA-36xv-jgw5-4q75,Medium,6.1,"{'cve': 'CVE-2026-35515', 'cwe': 'CWE-74', 'source': 'security-advisories@github.com', 'type': 'Primary'}",@nestjs/core,11.1.16,11.1.18
+hydra,Grype,GHSA-x744-4wpc-v9h2,High,8.8,"{'cve': 'CVE-2026-34040', 'cwe': 'CWE-288', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.3.3+incompatible,N/A
+hydra,Grype,GHSA-x744-4wpc-v9h2,High,8.8,"{'cve': 'CVE-2026-34040', 'cwe': 'CWE-288', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.3.3+incompatible,N/A
+hydra,Grype,GHSA-44p7-9xx4-hf2g,Medium,5.3,"{'cve': 'CVE-2026-33809', 'cwe': 'CWE-434', 'source': 'nvd@nist.gov', 'type': 'Primary'}",golang.org/x/image,v0.30.0,0.38.0
+hydra,Grype,GHSA-w8rr-5gcm-pp58,Medium,5.3,"{'cve': 'CVE-2026-39882', 'cwe': 'CWE-789', 'source': 'security-advisories@github.com', 'type': 'Primary'}",go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.37.0,1.43.0
+hydra,Grype,GHSA-w8rr-5gcm-pp58,Medium,5.3,"{'cve': 'CVE-2026-39882', 'cwe': 'CWE-789', 'source': 'security-advisories@github.com', 'type': 'Primary'}",go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.37.0,1.43.0
+hydra,Grype,GHSA-cjrp-3p4h-7vc6,Critical,N/A,N/A,ory-hydra-mock-oauth2-client,0.0.0,N/A
+hydra,Grype,GHSA-r4q5-vmmm-2653,Medium,6.9,N/A,follow-redirects,1.15.11,1.16.0
+hydra,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,3.4.0,14.0.0
+hydra,Grype,GHSA-j88v-2chj-qfwx,Low,2.3,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+hydra,Grype,GHSA-j88v-2chj-qfwx,Low,2.3,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+hydra,Grype,GHSA-5rrq-pxf6-6jx5,Low,N/A,N/A,node-forge,0.8.5,1.0.0
+hydra,Grype,GHSA-gf8q-jrpm-jvxq,Low,N/A,N/A,node-forge,0.8.5,1.0.0
+hydra,Grype,GHSA-wxgw-qj99-44c2,Low,N/A,N/A,node-forge,0.8.5,0.10.0
+hydra,Trivy,CVE-2026-34040,HIGH,8.8,CWE-288,github.com/docker/docker,v28.3.3+incompatible,29.3.1
+hydra,Trivy,CVE-2026-33997,MEDIUM,6.8,CWE-193,github.com/docker/docker,v28.3.3+incompatible,29.3.1
+hydra,Trivy,GHSA-j88v-2chj-qfwx,LOW,N/A,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+hydra,Trivy,CVE-2026-39882,MEDIUM,5.3,CWE-789,go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.37.0,1.43.0
+hydra,Trivy,CVE-2026-34040,HIGH,8.8,CWE-288,github.com/docker/docker,v28.3.3+incompatible,29.3.1
+hydra,Trivy,CVE-2026-33997,MEDIUM,6.8,CWE-193,github.com/docker/docker,v28.3.3+incompatible,29.3.1
+hydra,Trivy,GHSA-j88v-2chj-qfwx,LOW,N/A,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+hydra,Trivy,CVE-2026-39882,MEDIUM,5.3,CWE-789,go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.37.0,1.43.0
+hydra,Trivy,CVE-2026-33809,MEDIUM,5.3,CWE-434,golang.org/x/image,v0.30.0,0.38.0
+hydra,Trivy,CVE-2026-35515,MEDIUM,6.1,CWE-74,@nestjs/core,11.1.16,11.1.18
+hydra,Trivy,GHSA-rp42-5vxx-qpwr,HIGH,7.5,N/A,basic-ftp,5.2.2,5.3.0
+hydra,Trivy,CVE-2026-31808,MEDIUM,5.3,CWE-835,file-type,21.3.0,21.3.1
+hydra,Trivy,CVE-2026-32630,MEDIUM,5.3,CWE-409,file-type,21.3.0,21.3.2
+hydra,Trivy,GHSA-r4q5-vmmm-2653,MEDIUM,N/A,N/A,follow-redirects,1.15.11,1.16.0
+hydra,Trivy,CVE-2026-4926,HIGH,7.5,CWE-400,path-to-regexp,8.3.0,8.4.0
+hydra,Trivy,CVE-2026-4923,MEDIUM,5.9,CWE-1333,path-to-regexp,8.3.0,8.4.0
+hydra,Trivy,CVE-2024-47764,LOW,3.7,CWE-74,cookie,0.4.0,0.7.0
+hydra,Trivy,CVE-2022-33987,MEDIUM,5.3,N/A,got,8.3.2,"12.1.0, 11.8.5"
+hydra,Trivy,CVE-2020-36604,HIGH,8.1,CWE-1321,hoek,6.1.3,N/A
+hydra,Trivy,CVE-2022-25881,HIGH,7.5,CWE-1333,http-cache-semantics,3.8.1,4.1.1
+hydra,Trivy,CVE-2022-23539,HIGH,8.1,CWE-327,jsonwebtoken,8.5.1,9.0.0
+hydra,Trivy,CVE-2022-23540,MEDIUM,6.4,CWE-287,jsonwebtoken,8.5.1,9.0.0
+hydra,Trivy,CVE-2022-23541,MEDIUM,5,CWE-287,jsonwebtoken,8.5.1,9.0.0
+hydra,Trivy,CVE-2026-4800,HIGH,8.1,CWE-94,lodash,4.17.23,4.18.0
+hydra,Trivy,CVE-2026-2950,MEDIUM,6.5,CWE-1321,lodash,4.17.23,4.18.0
+hydra,Trivy,CVE-2020-7720,HIGH,8.8,CWE-1321,node-forge,0.8.5,0.10.0
+hydra,Trivy,CVE-2022-24771,HIGH,7.5,CWE-347,node-forge,0.8.5,1.3.0
+hydra,Trivy,CVE-2022-24772,HIGH,7.5,CWE-347,node-forge,0.8.5,1.3.0
+hydra,Trivy,CVE-2025-12816,HIGH,8.6,CWE-436,node-forge,0.8.5,1.3.2
+hydra,Trivy,CVE-2025-66031,HIGH,7.5,CWE-674,node-forge,0.8.5,1.3.2
+hydra,Trivy,CVE-2026-33891,HIGH,7.5,CWE-835,node-forge,0.8.5,1.4.0
+hydra,Trivy,CVE-2026-33894,HIGH,7.5,CWE-20,node-forge,0.8.5,1.4.0
+hydra,Trivy,CVE-2026-33895,HIGH,7.5,CWE-347,node-forge,0.8.5,1.4.0
+hydra,Trivy,CVE-2026-33896,HIGH,7.4,CWE-295,node-forge,0.8.5,1.4.0
+hydra,Trivy,CVE-2022-0122,MEDIUM,6.1,CWE-601,node-forge,0.8.5,1.0.0
+hydra,Trivy,CVE-2022-24773,MEDIUM,5.3,CWE-347,node-forge,0.8.5,1.3.0
+hydra,Trivy,CVE-2025-66030,MEDIUM,5.3,CWE-190,node-forge,0.8.5,1.3.2
+hydra,Trivy,GHSA-5rrq-pxf6-6jx5,LOW,N/A,N/A,node-forge,0.8.5,1.0.0
+hydra,Trivy,GHSA-gf8q-jrpm-jvxq,LOW,N/A,N/A,node-forge,0.8.5,1.0.0
+hydra,Trivy,GHSA-wxgw-qj99-44c2,LOW,N/A,N/A,node-forge,0.8.5,0.10.0
+hydra,Trivy,CVE-2023-25653,HIGH,7.5,CWE-835,node-jose,1.1.4,2.2.0
+hydra,Trivy,CVE-2026-4867,HIGH,7.5,CWE-1333,path-to-regexp,0.1.12,0.1.13
+hydra,Trivy,CVE-2026-2391,LOW,3.7,CWE-20,qs,6.14.1,6.14.2
+hydra,Trivy,GHSA-w5hq-g745-h8pq,MEDIUM,N/A,N/A,uuid,3.4.0,14.0.0
+kratos,Grype,GHSA-hp87-p4gw-j4gq,High,7.5,"{'cve': 'CVE-2022-28948', 'cwe': 'CWE-502', 'source': 'nvd@nist.gov', 'type': 'Primary'}",gopkg.in/yaml.v3,v3.0.0-20200313102051-9f266ea9e77c,3.0.1
+kratos,Grype,GHSA-fjxv-7rqg-78g4,Critical,9.4,"{'cve': 'CVE-2025-7783', 'cwe': 'CWE-330', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",form-data,2.3.3,2.5.4
+kratos,Grype,GHSA-p8p7-x288-28g6,Medium,6.1,"{'cve': 'CVE-2023-28155', 'cwe': 'CWE-918', 'source': 'nvd@nist.gov', 'type': 'Primary'}",request,2.88.2,N/A
+kratos,Grype,GHSA-6rw7-vpxm-498p,Medium,3.7,"{'cve': 'CVE-2025-15284', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.13.0,6.14.1
+kratos,Grype,GHSA-6rw7-vpxm-498p,Medium,3.7,"{'cve': 'CVE-2025-15284', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.5.3,6.14.1
+kratos,Grype,GHSA-3v7f-55p6-f55p,Medium,5.3,"{'cve': 'CVE-2026-33672', 'cwe': 'CWE-1321', 'source': 'security-advisories@github.com', 'type': 'Primary'}",picomatch,2.3.1,2.3.2
+kratos,Grype,GHSA-7r86-cg39-jmmj,High,7.5,"{'cve': 'CVE-2026-27903', 'cwe': 'CWE-407', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,3.1.2,3.1.3
+kratos,Grype,GHSA-3ppc-4f35-3m26,High,8.7,"{'cve': 'CVE-2026-26996', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,3.1.2,3.1.3
+kratos,Grype,GHSA-23c5-xmqv-rm74,High,7.5,"{'cve': 'CVE-2026-27904', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,3.1.2,3.1.4
+kratos,Grype,GHSA-w7fw-mjwx-w883,Low,3.7,"{'cve': 'CVE-2026-2391', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.13.0,6.14.2
+kratos,Grype,GHSA-c2c7-rcm5-vvqj,High,7.5,"{'cve': 'CVE-2026-33671', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",picomatch,2.3.1,2.3.2
+kratos,Grype,GHSA-f886-m6hf-6m8v,Medium,6.5,"{'cve': 'CVE-2026-33750', 'cwe': 'CWE-400', 'source': 'security-advisories@github.com', 'type': 'Primary'}",brace-expansion,1.1.12,1.1.13
+kratos,Grype,GHSA-pxq6-2prw-chj9,Medium,6.8,"{'cve': 'CVE-2026-33997', 'cwe': 'CWE-193', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.3.3+incompatible,N/A
+kratos,Grype,GHSA-pxq6-2prw-chj9,Medium,6.8,"{'cve': 'CVE-2026-33997', 'cwe': 'CWE-193', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.3.3+incompatible,N/A
+kratos,Grype,GHSA-2g4f-4pwh-qvx6,Medium,5.5,"{'cve': 'CVE-2025-69873', 'cwe': 'CWE-1333', 'source': 'cve@mitre.org', 'type': 'Secondary'}",ajv,6.12.4,6.14.0
+kratos,Grype,GHSA-x744-4wpc-v9h2,High,8.8,"{'cve': 'CVE-2026-34040', 'cwe': 'CWE-288', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.3.3+incompatible,N/A
+kratos,Grype,GHSA-x744-4wpc-v9h2,High,8.8,"{'cve': 'CVE-2026-34040', 'cwe': 'CWE-288', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.3.3+incompatible,N/A
+kratos,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,3.4.0,14.0.0
+kratos,Grype,GHSA-j88v-2chj-qfwx,Low,2.3,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+kratos,Grype,GHSA-j88v-2chj-qfwx,Low,2.3,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+kratos,Trivy,CVE-2026-34040,HIGH,8.8,CWE-288,github.com/docker/docker,v28.3.3+incompatible,29.3.1
+kratos,Trivy,CVE-2026-33997,MEDIUM,6.8,CWE-193,github.com/docker/docker,v28.3.3+incompatible,29.3.1
+kratos,Trivy,GHSA-j88v-2chj-qfwx,LOW,N/A,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+kratos,Trivy,CVE-2026-34040,HIGH,8.8,CWE-288,github.com/docker/docker,v28.3.3+incompatible,29.3.1
+kratos,Trivy,CVE-2026-33997,MEDIUM,6.8,CWE-193,github.com/docker/docker,v28.3.3+incompatible,29.3.1
+kratos,Trivy,GHSA-j88v-2chj-qfwx,LOW,N/A,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+kratos,Trivy,CVE-2025-69873,MEDIUM,7.5,CWE-1333,ajv,6.12.4,"8.18.0, 6.14.0"
+kratos,Trivy,CVE-2026-33750,MEDIUM,6.5,CWE-400,brace-expansion,1.1.12,"5.0.5, 3.0.2, 2.0.3, 1.1.13"
+kratos,Trivy,CVE-2025-7783,CRITICAL,5.4,CWE-330,form-data,2.3.3,"2.5.4, 3.0.4, 4.0.4"
+kratos,Trivy,CVE-2026-26996,HIGH,7.5,CWE-1333,minimatch,3.1.2,"10.2.1, 9.0.6, 8.0.5, 7.4.7, 6.2.1, 5.1.7, 4.2.4, 3.1.3"
+kratos,Trivy,CVE-2026-27903,HIGH,7.5,CWE-407,minimatch,3.1.2,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.3"
+kratos,Trivy,CVE-2026-27904,HIGH,7.5,CWE-1333,minimatch,3.1.2,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.4"
+kratos,Trivy,CVE-2026-33671,HIGH,7.5,CWE-1333,picomatch,2.3.1,"4.0.4, 3.0.2, 2.3.2"
+kratos,Trivy,CVE-2026-33672,MEDIUM,5.3,CWE-1321,picomatch,2.3.1,"4.0.4, 3.0.2, 2.3.2"
+kratos,Trivy,CVE-2025-15284,MEDIUM,3.7,CWE-20,qs,6.13.0,6.14.1
+kratos,Trivy,CVE-2026-2391,LOW,3.7,CWE-20,qs,6.13.0,6.14.2
+kratos,Trivy,CVE-2025-15284,MEDIUM,3.7,CWE-20,qs,6.5.3,6.14.1
+kratos,Trivy,CVE-2023-28155,MEDIUM,6.1,CWE-918,request,2.88.2,N/A
+kratos,Trivy,GHSA-w5hq-g745-h8pq,MEDIUM,N/A,N/A,uuid,3.4.0,14.0.0
+keto,Grype,GHSA-xq3m-2v4x-88gg,Critical,9.8,"{'cve': 'CVE-2026-41242', 'cwe': 'CWE-94', 'source': 'security-advisories@github.com', 'type': 'Primary'}",protobufjs,7.5.4,7.5.5
+keto,Grype,GHSA-mh2q-q3fh-2475,High,7.5,"{'cve': 'CVE-2026-29181', 'cwe': 'CWE-770', 'source': 'security-advisories@github.com', 'type': 'Primary'}",go.opentelemetry.io/otel,v1.39.0,1.41.0
+keto,Grype,GHSA-pxq6-2prw-chj9,Medium,6.8,"{'cve': 'CVE-2026-33997', 'cwe': 'CWE-193', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.3.3+incompatible,N/A
+keto,Grype,GHSA-pxq6-2prw-chj9,Medium,6.8,"{'cve': 'CVE-2026-33997', 'cwe': 'CWE-193', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.5.1+incompatible,N/A
+keto,Grype,GHSA-9h8m-3fm2-qjrq,High,7,"{'cve': 'CVE-2026-24051', 'cwe': 'CWE-426', 'source': 'security-advisories@github.com', 'type': 'Primary'}",go.opentelemetry.io/otel/sdk,v1.39.0,1.40.0
+keto,Grype,GHSA-x744-4wpc-v9h2,High,8.8,"{'cve': 'CVE-2026-34040', 'cwe': 'CWE-288', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.3.3+incompatible,N/A
+keto,Grype,GHSA-x744-4wpc-v9h2,High,8.8,"{'cve': 'CVE-2026-34040', 'cwe': 'CWE-288', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.5.1+incompatible,N/A
+keto,Grype,GHSA-hfvc-g4fc-pqhx,High,7.3,"{'cve': 'CVE-2026-39883', 'cwe': 'CWE-426', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",go.opentelemetry.io/otel/sdk,v1.39.0,1.43.0
+keto,Grype,GHSA-j88v-2chj-qfwx,Low,2.3,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+keto,Grype,GHSA-j88v-2chj-qfwx,Low,2.3,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+keto,Trivy,CVE-2026-41242,CRITICAL,9.8,CWE-94,protobufjs,7.5.4,"8.0.1, 7.5.5"
+keto,Trivy,CVE-2026-34040,HIGH,8.8,CWE-288,github.com/docker/docker,v28.5.1+incompatible,29.3.1
+keto,Trivy,CVE-2026-33997,MEDIUM,6.8,CWE-193,github.com/docker/docker,v28.5.1+incompatible,29.3.1
+keto,Trivy,GHSA-j88v-2chj-qfwx,LOW,N/A,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+keto,Trivy,CVE-2026-34040,HIGH,8.8,CWE-288,github.com/docker/docker,v28.3.3+incompatible,29.3.1
+keto,Trivy,CVE-2026-33997,MEDIUM,6.8,CWE-193,github.com/docker/docker,v28.3.3+incompatible,29.3.1
+keto,Trivy,GHSA-j88v-2chj-qfwx,LOW,N/A,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+dockertest,Grype,GHSA-92cp-5422-2mw7,Low,3.7,"{'cve': 'CVE-2025-29923', 'cwe': 'CWE-20', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",github.com/redis/go-redis/v9,v9.7.0,9.7.3
+dockertest,Grype,GHSA-9h8m-3fm2-qjrq,High,7,"{'cve': 'CVE-2026-24051', 'cwe': 'CWE-426', 'source': 'security-advisories@github.com', 'type': 'Primary'}",go.opentelemetry.io/otel/sdk,v1.35.0,1.40.0
+dockertest,Grype,GHSA-hfvc-g4fc-pqhx,High,7.3,"{'cve': 'CVE-2026-39883', 'cwe': 'CWE-426', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",go.opentelemetry.io/otel/sdk,v1.35.0,1.43.0
+dockertest,Grype,GHSA-fw7p-63qq-7hpr,Low,1.7,"{'cve': 'CVE-2026-26958', 'cwe': 'CWE-665', 'source': 'security-advisories@github.com', 'type': 'Primary'}",filippo.io/edwards25519,v1.1.0,1.1.1
+dockertest,Trivy,CVE-2026-26958,LOW,3.7,CWE-665,filippo.io/edwards25519,v1.1.0,1.1.1
+dockertest,Trivy,CVE-2025-29923,LOW,3.7,CWE-20,github.com/redis/go-redis/v9,v9.7.0,"9.7.3, 9.6.3, 9.5.5"
+oathkeeper,Grype,GHSA-pxq6-2prw-chj9,Medium,6.8,"{'cve': 'CVE-2026-33997', 'cwe': 'CWE-193', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.3.3+incompatible,N/A
+oathkeeper,Grype,GHSA-x744-4wpc-v9h2,High,8.8,"{'cve': 'CVE-2026-34040', 'cwe': 'CWE-288', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.3.3+incompatible,N/A
+oathkeeper,Grype,GHSA-j88v-2chj-qfwx,Low,2.3,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+oathkeeper,Trivy,CVE-2026-34040,HIGH,8.8,CWE-288,github.com/docker/docker,v28.3.3+incompatible,29.3.1
+oathkeeper,Trivy,CVE-2026-33997,MEDIUM,6.8,CWE-193,github.com/docker/docker,v28.3.3+incompatible,29.3.1
+oathkeeper,Trivy,GHSA-j88v-2chj-qfwx,LOW,N/A,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+polis,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.4.31,8.5.10
+polis,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.4.31,8.5.10
+polis,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.5.9,8.5.10
+polis,Grype,GHSA-8847-338w-5hcj,High,8.2,N/A,i18next-fs-backend,2.6.1,2.6.4
+polis,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,11.1.0,14.0.0
+polis,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,11.1.0,14.0.0
+polis,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,8.3.2,14.0.0
+polis,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,8.3.2,14.0.0
+polis,Trivy,GHSA-8847-338w-5hcj,HIGH,8.2,N/A,i18next-fs-backend,2.6.1,2.6.4
+polis,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,8.4.31,8.5.10
+polis,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,8.5.9,8.5.10
+polis,Trivy,GHSA-w5hq-g745-h8pq,MEDIUM,N/A,N/A,uuid,11.1.0,14.0.0
+polis,Trivy,GHSA-w5hq-g745-h8pq,MEDIUM,N/A,N/A,uuid,8.3.2,14.0.0
+polis,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,8.4.31,8.5.10
+polis,Trivy,GHSA-w5hq-g745-h8pq,MEDIUM,N/A,N/A,uuid,11.1.0,14.0.0
+polis,Trivy,GHSA-w5hq-g745-h8pq,MEDIUM,N/A,N/A,uuid,8.3.2,14.0.0
+hydra-login-consent-node,Grype,GHSA-pxg6-pf52-xh8x,Low,N/A,"{'cve': 'CVE-2024-47764', 'cwe': 'CWE-74', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",cookie,0.4.0,0.7.0
+hydra-login-consent-node,Grype,GHSA-37ch-88jc-xwx2,High,7.5,"{'cve': 'CVE-2026-4867', 'cwe': 'CWE-1333', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",path-to-regexp,0.1.12,0.1.13
+hydra-login-consent-node,Grype,GHSA-6rw7-vpxm-498p,Medium,3.7,"{'cve': 'CVE-2025-15284', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.13.0,6.14.1
+hydra-login-consent-node,Grype,GHSA-w7fw-mjwx-w883,Low,3.7,"{'cve': 'CVE-2026-2391', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.13.0,6.14.2
+hydra-login-consent-node,Grype,GHSA-76c9-3jph-rj3q,Low,3.4,"{'cve': 'CVE-2025-7339', 'cwe': 'CWE-241', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",on-headers,1.0.2,1.1.0
+hydra-login-consent-node,Trivy,CVE-2024-47764,LOW,3.7,CWE-74,cookie,0.4.0,0.7.0
+hydra-login-consent-node,Trivy,CVE-2025-7339,LOW,3.4,CWE-241,on-headers,1.0.2,1.1.0
+hydra-login-consent-node,Trivy,CVE-2026-4867,HIGH,7.5,CWE-1333,path-to-regexp,0.1.12,0.1.13
+hydra-login-consent-node,Trivy,CVE-2025-15284,MEDIUM,3.7,CWE-20,qs,6.13.0,6.14.1
+hydra-login-consent-node,Trivy,CVE-2026-2391,LOW,3.7,CWE-20,qs,6.13.0,6.14.2
+sdk,Grype,GHSA-43fc-jf86-j433,High,7.5,"{'cve': 'CVE-2026-25639', 'cwe': 'CWE-754', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.13.2,1.13.5
+sdk,Grype,GHSA-43fc-jf86-j433,High,7.5,"{'cve': 'CVE-2026-25639', 'cwe': 'CWE-754', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.13.2,1.13.5
+sdk,Grype,GHSA-43fc-jf86-j433,High,7.5,"{'cve': 'CVE-2026-25639', 'cwe': 'CWE-754', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.13.2,1.13.5
+sdk,Grype,GHSA-j288-q9x7-2f5v,Medium,6.5,"{'cve': 'CVE-2025-48924', 'cwe': 'CWE-674', 'source': 'security@apache.org', 'type': 'Secondary'}",commons-lang3,3.14.0,3.18.0
+sdk,Grype,GHSA-3p68-rc4w-qgx5,Medium,4.8,"{'cve': 'CVE-2025-62718', 'cwe': 'CWE-441', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.13.2,1.15.0
+sdk,Grype,GHSA-3p68-rc4w-qgx5,Medium,4.8,"{'cve': 'CVE-2025-62718', 'cwe': 'CWE-441', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.13.2,1.15.0
+sdk,Grype,GHSA-3p68-rc4w-qgx5,Medium,4.8,"{'cve': 'CVE-2025-62718', 'cwe': 'CWE-441', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.13.2,1.15.0
+sdk,Grype,GHSA-fvcv-3m26-pcqx,Medium,4.8,"{'cve': 'CVE-2026-40175', 'cwe': 'CWE-113', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.13.2,1.15.0
+sdk,Grype,GHSA-fvcv-3m26-pcqx,Medium,4.8,"{'cve': 'CVE-2026-40175', 'cwe': 'CWE-113', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.13.2,1.15.0
+sdk,Grype,GHSA-fvcv-3m26-pcqx,Medium,4.8,"{'cve': 'CVE-2026-40175', 'cwe': 'CWE-113', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.13.2,1.15.0
+sdk,Grype,GHSA-r4q5-vmmm-2653,Medium,6.9,N/A,follow-redirects,1.15.11,1.16.0
+sdk,Grype,GHSA-r4q5-vmmm-2653,Medium,6.9,N/A,follow-redirects,1.15.11,1.16.0
+sdk,Grype,GHSA-r4q5-vmmm-2653,Medium,6.9,N/A,follow-redirects,1.15.11,1.16.0
+sdk,Trivy,CVE-2025-52999,HIGH,7.5,CWE-121,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,2.15.0
+sdk,Trivy,GHSA-72hv-8253-57qq,MEDIUM,N/A,N/A,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,"2.21.1, 2.18.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio,3.2.0,"3.4.0, 1.17.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio-jvm,3.2.0,3.4.0
+sdk,Trivy,CVE-2025-48924,MEDIUM,6.5,CWE-674,org.apache.commons:commons-lang3,3.14.0,3.18.0
+sdk,Trivy,CVE-2022-45688,HIGH,7.5,CWE-787,org.json:json,20140107,20230227
+sdk,Trivy,CVE-2023-5072,HIGH,7.5,CWE-770,org.json:json,20140107,20231013
+sdk,Trivy,CVE-2025-52999,HIGH,7.5,CWE-121,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,2.15.0
+sdk,Trivy,GHSA-72hv-8253-57qq,MEDIUM,N/A,N/A,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,"2.21.1, 2.18.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio,3.2.0,"3.4.0, 1.17.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio-jvm,3.2.0,3.4.0
+sdk,Trivy,CVE-2025-48924,MEDIUM,6.5,CWE-674,org.apache.commons:commons-lang3,3.14.0,3.18.0
+sdk,Trivy,CVE-2022-45688,HIGH,7.5,CWE-787,org.json:json,20140107,20230227
+sdk,Trivy,CVE-2023-5072,HIGH,7.5,CWE-770,org.json:json,20140107,20231013
+sdk,Trivy,CVE-2026-25639,HIGH,7.5,CWE-754,axios,1.13.2,"1.13.5, 0.30.3"
+sdk,Trivy,CVE-2025-62718,MEDIUM,4.8,CWE-441,axios,1.13.2,"1.15.0, 0.31.0"
+sdk,Trivy,CVE-2026-40175,MEDIUM,4.8,CWE-113,axios,1.13.2,"1.15.0, 0.31.0"
+sdk,Trivy,GHSA-r4q5-vmmm-2653,MEDIUM,N/A,N/A,follow-redirects,1.15.11,1.16.0
+sdk,Trivy,CVE-2025-52999,HIGH,7.5,CWE-121,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,2.15.0
+sdk,Trivy,GHSA-72hv-8253-57qq,MEDIUM,N/A,N/A,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,"2.21.1, 2.18.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio,3.2.0,"3.4.0, 1.17.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio-jvm,3.2.0,3.4.0
+sdk,Trivy,CVE-2025-48924,MEDIUM,6.5,CWE-674,org.apache.commons:commons-lang3,3.14.0,3.18.0
+sdk,Trivy,CVE-2022-45688,HIGH,7.5,CWE-787,org.json:json,20140107,20230227
+sdk,Trivy,CVE-2023-5072,HIGH,7.5,CWE-770,org.json:json,20140107,20231013
+sdk,Trivy,CVE-2026-25639,HIGH,7.5,CWE-754,axios,1.13.2,"1.13.5, 0.30.3"
+sdk,Trivy,CVE-2025-62718,MEDIUM,4.8,CWE-441,axios,1.13.2,"1.15.0, 0.31.0"
+sdk,Trivy,CVE-2026-40175,MEDIUM,4.8,CWE-113,axios,1.13.2,"1.15.0, 0.31.0"
+sdk,Trivy,GHSA-r4q5-vmmm-2653,MEDIUM,N/A,N/A,follow-redirects,1.15.11,1.16.0
+sdk,Trivy,CVE-2025-52999,HIGH,7.5,CWE-121,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,2.15.0
+sdk,Trivy,GHSA-72hv-8253-57qq,MEDIUM,N/A,N/A,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,"2.21.1, 2.18.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio,3.2.0,"3.4.0, 1.17.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio-jvm,3.2.0,3.4.0
+sdk,Trivy,CVE-2025-48924,MEDIUM,6.5,CWE-674,org.apache.commons:commons-lang3,3.14.0,3.18.0
+sdk,Trivy,CVE-2022-45688,HIGH,7.5,CWE-787,org.json:json,20140107,20230227
+sdk,Trivy,CVE-2023-5072,HIGH,7.5,CWE-770,org.json:json,20140107,20231013
+sdk,Trivy,CVE-2026-25639,HIGH,7.5,CWE-754,axios,1.13.2,"1.13.5, 0.30.3"
+sdk,Trivy,CVE-2025-62718,MEDIUM,4.8,CWE-441,axios,1.13.2,"1.15.0, 0.31.0"
+sdk,Trivy,CVE-2026-40175,MEDIUM,4.8,CWE-113,axios,1.13.2,"1.15.0, 0.31.0"
+sdk,Trivy,GHSA-r4q5-vmmm-2653,MEDIUM,N/A,N/A,follow-redirects,1.15.11,1.16.0
+sdk,Trivy,CVE-2025-52999,HIGH,7.5,CWE-121,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,2.15.0
+sdk,Trivy,GHSA-72hv-8253-57qq,MEDIUM,N/A,N/A,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,"2.21.1, 2.18.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio,3.2.0,"3.4.0, 1.17.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio-jvm,3.2.0,3.4.0
+sdk,Trivy,CVE-2025-48924,MEDIUM,6.5,CWE-674,org.apache.commons:commons-lang3,3.14.0,3.18.0
+sdk,Trivy,CVE-2022-45688,HIGH,7.5,CWE-787,org.json:json,20140107,20230227
+sdk,Trivy,CVE-2023-5072,HIGH,7.5,CWE-770,org.json:json,20140107,20231013
+sdk,Trivy,CVE-2025-52999,HIGH,7.5,CWE-121,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,2.15.0
+sdk,Trivy,GHSA-72hv-8253-57qq,MEDIUM,N/A,N/A,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,"2.21.1, 2.18.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio,3.2.0,"3.4.0, 1.17.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio-jvm,3.2.0,3.4.0
+sdk,Trivy,CVE-2025-48924,MEDIUM,6.5,CWE-674,org.apache.commons:commons-lang3,3.14.0,3.18.0
+sdk,Trivy,CVE-2022-45688,HIGH,7.5,CWE-787,org.json:json,20140107,20230227
+sdk,Trivy,CVE-2023-5072,HIGH,7.5,CWE-770,org.json:json,20140107,20231013
+sdk,Trivy,CVE-2025-52999,HIGH,7.5,CWE-121,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,2.15.0
+sdk,Trivy,GHSA-72hv-8253-57qq,MEDIUM,N/A,N/A,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,"2.21.1, 2.18.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio,3.2.0,"3.4.0, 1.17.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio-jvm,3.2.0,3.4.0
+sdk,Trivy,CVE-2025-48924,MEDIUM,6.5,CWE-674,org.apache.commons:commons-lang3,3.14.0,3.18.0
+sdk,Trivy,CVE-2022-45688,HIGH,7.5,CWE-787,org.json:json,20140107,20230227
+sdk,Trivy,CVE-2023-5072,HIGH,7.5,CWE-770,org.json:json,20140107,20231013
+sdk,Trivy,CVE-2025-52999,HIGH,7.5,CWE-121,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,2.15.0
+sdk,Trivy,GHSA-72hv-8253-57qq,MEDIUM,N/A,N/A,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,"2.21.1, 2.18.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio,3.2.0,"3.4.0, 1.17.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio-jvm,3.2.0,3.4.0
+sdk,Trivy,CVE-2025-48924,MEDIUM,6.5,CWE-674,org.apache.commons:commons-lang3,3.14.0,3.18.0
+sdk,Trivy,CVE-2022-45688,HIGH,7.5,CWE-787,org.json:json,20140107,20230227
+sdk,Trivy,CVE-2023-5072,HIGH,7.5,CWE-770,org.json:json,20140107,20231013
+sdk,Trivy,CVE-2025-52999,HIGH,7.5,CWE-121,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,2.15.0
+sdk,Trivy,GHSA-72hv-8253-57qq,MEDIUM,N/A,N/A,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,"2.21.1, 2.18.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio,3.2.0,"3.4.0, 1.17.6"
+sdk,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio-jvm,3.2.0,3.4.0
+sdk,Trivy,CVE-2025-48924,MEDIUM,6.5,CWE-674,org.apache.commons:commons-lang3,3.14.0,3.18.0
+sdk,Trivy,CVE-2022-45688,HIGH,7.5,CWE-787,org.json:json,20140107,20230227
+sdk,Trivy,CVE-2023-5072,HIGH,7.5,CWE-770,org.json:json,20140107,20231013
+elements,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.4.31,8.5.10
+elements,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,8.4.31,8.5.10
+lumen,Grype,GHSA-xw59-hvm2-8pj6,High,8.1,"{'cve': 'CVE-2026-34742', 'cwe': 'CWE-1188', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/modelcontextprotocol/go-sdk,v1.3.1,1.4.0
+lumen,Grype,GHSA-89xv-2j6f-qhc8,High,7.1,"{'cve': 'CVE-2026-33252', 'cwe': 'CWE-352', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/modelcontextprotocol/go-sdk,v1.3.1,1.4.1
+lumen,Grype,GHSA-q382-vc8q-7jhj,High,8.2,N/A,github.com/modelcontextprotocol/go-sdk,v1.3.1,1.4.1
+lumen,Trivy,CVE-2026-33252,HIGH,7.1,CWE-352,github.com/modelcontextprotocol/go-sdk,v1.3.1,1.4.1
+lumen,Trivy,CVE-2026-34742,HIGH,8.1,CWE-1188,github.com/modelcontextprotocol/go-sdk,v1.3.1,1.4.0
+lumen,Trivy,GHSA-q382-vc8q-7jhj,HIGH,N/A,N/A,github.com/modelcontextprotocol/go-sdk,v1.3.1,1.4.1
+docs,Grype,GHSA-f82v-jwr5-mffw,Critical,9.1,"{'cve': 'CVE-2025-29927', 'cwe': 'CWE-285', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,12.3.4,12.3.5
+docs,Grype,GHSA-f82v-jwr5-mffw,Critical,9.1,"{'cve': 'CVE-2025-29927', 'cwe': 'CWE-285', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,13.5.4,13.5.9
+docs,Grype,GHSA-fr5h-rqp8-mj6g,High,7.5,"{'cve': 'CVE-2024-34351', 'cwe': 'CWE-918', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,13.5.4,14.1.1
+docs,Grype,GHSA-7gfc-8cq8-jh5f,High,7.5,"{'cve': 'CVE-2024-51479', 'cwe': 'CWE-285', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,12.3.4,14.2.15
+docs,Grype,GHSA-7gfc-8cq8-jh5f,High,7.5,"{'cve': 'CVE-2024-51479', 'cwe': 'CWE-285', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,13.5.4,14.2.15
+docs,Grype,GHSA-gp8f-8m3g-qvj9,High,7.5,"{'cve': 'CVE-2024-46982', 'cwe': 'CWE-639', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,13.5.4,13.5.7
+docs,Grype,GHSA-v778-237x-gjrc,Critical,9.1,N/A,golang.org/x/crypto,v0.21.0,0.31.0
+docs,Grype,GHSA-v778-237x-gjrc,Critical,9.1,N/A,golang.org/x/crypto,v0.21.0,0.31.0
+docs,Grype,GHSA-v778-237x-gjrc,Critical,9.1,N/A,golang.org/x/crypto,v0.28.0,0.31.0
+docs,Grype,GHSA-72xf-g2v4-qvf3,Medium,6.5,"{'cve': 'CVE-2023-26136', 'cwe': 'CWE-1321', 'source': 'report@snyk.io', 'type': 'Secondary'}",tough-cookie,2.5.0,4.1.3
+docs,Grype,GHSA-72xf-g2v4-qvf3,Medium,6.5,"{'cve': 'CVE-2023-26136', 'cwe': 'CWE-1321', 'source': 'report@snyk.io', 'type': 'Secondary'}",tough-cookie,2.5.0,4.1.3
+docs,Grype,GHSA-4342-x723-ch2f,Medium,6.5,"{'cve': 'CVE-2025-57822', 'cwe': 'CWE-918', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,12.3.4,14.2.32
+docs,Grype,GHSA-4342-x723-ch2f,Medium,6.5,"{'cve': 'CVE-2025-57822', 'cwe': 'CWE-918', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,13.5.4,14.2.32
+docs,Grype,GHSA-4342-x723-ch2f,Medium,6.5,"{'cve': 'CVE-2025-57822', 'cwe': 'CWE-918', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,15.2.4,15.4.7
+docs,Grype,GHSA-8hc4-vh64-cxmj,High,N/A,"{'cve': 'CVE-2024-39338', 'cwe': 'CWE-918', 'source': 'nvd@nist.gov', 'type': 'Primary'}",axios,1.6.7,1.7.4
+docs,Grype,GHSA-qwcr-r2fm-qrc7,High,7.5,"{'cve': 'CVE-2024-45590', 'cwe': 'CWE-405', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",body-parser,1.20.2,1.20.3
+docs,Grype,GHSA-qwcr-r2fm-qrc7,High,7.5,"{'cve': 'CVE-2024-45590', 'cwe': 'CWE-405', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",body-parser,1.20.2,1.20.3
+docs,Grype,GHSA-fhg7-m89q-25r3,High,7.5,"{'cve': 'CVE-2022-25927', 'cwe': 'CWE-1333', 'source': 'report@snyk.io', 'type': 'Secondary'}",ua-parser-js,0.7.32,0.7.33
+docs,Grype,GHSA-g77x-44xx-532m,Medium,5.9,"{'cve': 'CVE-2024-47831', 'cwe': 'CWE-674', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,12.3.4,14.2.7
+docs,Grype,GHSA-g77x-44xx-532m,Medium,5.9,"{'cve': 'CVE-2024-47831', 'cwe': 'CWE-674', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,13.5.4,14.2.7
+docs,Grype,GHSA-hcg3-q754-cr77,High,7.5,"{'cve': 'CVE-2025-22869', 'cwe': 'CWE-770', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/crypto,v0.21.0,0.35.0
+docs,Grype,GHSA-hcg3-q754-cr77,High,7.5,"{'cve': 'CVE-2025-22869', 'cwe': 'CWE-770', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/crypto,v0.21.0,0.35.0
+docs,Grype,GHSA-hcg3-q754-cr77,High,7.5,"{'cve': 'CVE-2025-22869', 'cwe': 'CWE-770', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/crypto,v0.28.0,0.35.0
+docs,Grype,GHSA-c2qf-rxjj-qqgw,High,7.5,"{'cve': 'CVE-2022-25883', 'cwe': 'CWE-1333', 'source': 'report@snyk.io', 'type': 'Secondary'}",semver,7.3.2,7.5.2
+docs,Grype,GHSA-fjxv-7rqg-78g4,Critical,9.4,"{'cve': 'CVE-2025-7783', 'cwe': 'CWE-330', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",form-data,2.3.3,2.5.4
+docs,Grype,GHSA-fjxv-7rqg-78g4,Critical,9.4,"{'cve': 'CVE-2025-7783', 'cwe': 'CWE-330', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",form-data,2.3.3,2.5.4
+docs,Grype,GHSA-fjxv-7rqg-78g4,Critical,9.4,"{'cve': 'CVE-2025-7783', 'cwe': 'CWE-330', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",form-data,3.0.1,3.0.4
+docs,Grype,GHSA-fjxv-7rqg-78g4,Critical,9.4,"{'cve': 'CVE-2025-7783', 'cwe': 'CWE-330', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",form-data,4.0.0,4.0.4
+docs,Grype,GHSA-fjxv-7rqg-78g4,Critical,9.4,"{'cve': 'CVE-2025-7783', 'cwe': 'CWE-330', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",form-data,4.0.1,4.0.4
+docs,Grype,GHSA-fjxv-7rqg-78g4,Critical,9.4,"{'cve': 'CVE-2025-7783', 'cwe': 'CWE-330', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",form-data,4.0.2,4.0.4
+docs,Grype,GHSA-p8p7-x288-28g6,Medium,6.1,"{'cve': 'CVE-2023-28155', 'cwe': 'CWE-918', 'source': 'nvd@nist.gov', 'type': 'Primary'}",request,2.88.2,N/A
+docs,Grype,GHSA-p8p7-x288-28g6,Medium,6.1,"{'cve': 'CVE-2023-28155', 'cwe': 'CWE-918', 'source': 'nvd@nist.gov', 'type': 'Primary'}",request,2.88.2,N/A
+docs,Grype,GHSA-cm22-4g7w-348p,Low,5,"{'cve': 'CVE-2024-43800', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",serve-static,1.15.0,1.16.0
+docs,Grype,GHSA-cm22-4g7w-348p,Low,5,"{'cve': 'CVE-2024-43800', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",serve-static,1.15.0,1.16.0
+docs,Grype,GHSA-rhx6-c78j-4q9w,High,7.5,"{'cve': 'CVE-2024-52798', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",path-to-regexp,0.1.10,0.1.12
+docs,Grype,GHSA-rhx6-c78j-4q9w,High,7.5,"{'cve': 'CVE-2024-52798', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",path-to-regexp,0.1.10,0.1.12
+docs,Grype,GHSA-rhx6-c78j-4q9w,High,7.5,"{'cve': 'CVE-2024-52798', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",path-to-regexp,0.1.7,0.1.12
+docs,Grype,GHSA-rhx6-c78j-4q9w,High,7.5,"{'cve': 'CVE-2024-52798', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",path-to-regexp,0.1.7,0.1.12
+docs,Grype,GHSA-7m27-7ghc-44w9,Medium,5.3,"{'cve': 'CVE-2024-56332', 'cwe': 'CWE-770', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,13.5.4,13.5.8
+docs,Grype,GHSA-jr5f-v2jv-69x6,High,7.7,"{'cve': 'CVE-2025-27152', 'cwe': 'CWE-918', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.6.7,1.8.2
+docs,Grype,GHSA-jr5f-v2jv-69x6,High,7.7,"{'cve': 'CVE-2025-27152', 'cwe': 'CWE-918', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.7.9,1.8.2
+docs,Grype,GHSA-2w6w-674q-4c4q,Critical,9.8,"{'cve': 'CVE-2026-33937', 'cwe': 'CWE-94', 'source': 'security-advisories@github.com', 'type': 'Primary'}",handlebars,4.7.7,4.7.9
+docs,Grype,GHSA-c59h-r6p8-q9wc,Low,N/A,N/A,next,12.3.4,13.4.20-canary.13
+docs,Grype,GHSA-qpjv-v59x-3qc4,Low,3.7,"{'cve': 'CVE-2025-32421', 'cwe': 'CWE-362', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,12.3.4,14.2.24
+docs,Grype,GHSA-qpjv-v59x-3qc4,Low,3.7,"{'cve': 'CVE-2025-32421', 'cwe': 'CWE-362', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,13.5.4,14.2.24
+docs,Grype,GHSA-6v2p-p543-phr9,High,7.5,"{'cve': 'CVE-2025-22868', 'cwe': 'CWE-1286', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/oauth2,v0.2.0,0.27.0
+docs,Grype,GHSA-6v2p-p543-phr9,High,7.5,"{'cve': 'CVE-2025-22868', 'cwe': 'CWE-1286', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/oauth2,v0.2.0,0.27.0
+docs,Grype,GHSA-6v2p-p543-phr9,High,7.5,"{'cve': 'CVE-2025-22868', 'cwe': 'CWE-1286', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/oauth2,v0.24.0,0.27.0
+docs,Grype,GHSA-7fh5-64p2-3v2j,Medium,5.3,"{'cve': 'CVE-2023-44270', 'cwe': 'CWE-74', 'source': 'nvd@nist.gov', 'type': 'Primary'}",postcss,8.4.14,8.4.31
+docs,Grype,GHSA-4hjh-wcwx-xvwj,High,7.5,"{'cve': 'CVE-2025-58754', 'cwe': 'CWE-770', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.6.7,1.12.0
+docs,Grype,GHSA-4hjh-wcwx-xvwj,High,7.5,"{'cve': 'CVE-2025-58754', 'cwe': 'CWE-770', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.7.9,1.12.0
+docs,Grype,GHSA-4hjh-wcwx-xvwj,High,7.5,"{'cve': 'CVE-2025-58754', 'cwe': 'CWE-770', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.8.2,1.12.0
+docs,Grype,GHSA-xv57-4mr9-wg8v,Medium,4.3,"{'cve': 'CVE-2025-55173', 'cwe': 'CWE-20', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,12.3.4,14.2.31
+docs,Grype,GHSA-xv57-4mr9-wg8v,Medium,4.3,"{'cve': 'CVE-2025-55173', 'cwe': 'CWE-20', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,13.5.4,14.2.31
+docs,Grype,GHSA-xv57-4mr9-wg8v,Medium,4.3,"{'cve': 'CVE-2025-55173', 'cwe': 'CWE-20', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,15.2.4,15.4.5
+docs,Grype,GHSA-wq9g-9vfc-cfq9,High,7.5,"{'cve': 'CVE-2025-30153', 'cwe': 'CWE-409', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",github.com/getkin/kin-openapi,v0.128.0,0.131.0
+docs,Grype,GHSA-mh63-6h87-95cp,High,7.5,"{'cve': 'CVE-2025-30204', 'cwe': 'CWE-405', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",github.com/golang-jwt/jwt/v4,v4.5.1,4.5.2
+docs,Grype,GHSA-mh63-6h87-95cp,High,7.5,"{'cve': 'CVE-2025-30204', 'cwe': 'CWE-405', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",github.com/golang-jwt/jwt/v5,v5.2.1,5.2.2
+docs,Grype,GHSA-952p-6rrq-rcjv,Medium,5.3,"{'cve': 'CVE-2024-4067', 'cwe': 'CWE-1333', 'source': '596c5446-0ce5-4ba2-aa66-48b3b757a647', 'type': 'Secondary'}",micromatch,4.0.5,4.0.8
+docs,Grype,GHSA-c6gw-w398-hv78,Medium,6.9,"{'cve': 'CVE-2025-27144', 'cwe': 'CWE-770', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",github.com/go-jose/go-jose/v3,v3.0.3,3.0.4
+docs,Grype,GHSA-c6gw-w398-hv78,Medium,6.9,"{'cve': 'CVE-2025-27144', 'cwe': 'CWE-770', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",github.com/go-jose/go-jose/v4,v4.0.2,4.0.5
+docs,Grype,GHSA-pxg6-pf52-xh8x,Low,N/A,"{'cve': 'CVE-2024-47764', 'cwe': 'CWE-74', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",cookie,0.5.0,0.7.0
+docs,Grype,GHSA-pxg6-pf52-xh8x,Low,N/A,"{'cve': 'CVE-2024-47764', 'cwe': 'CWE-74', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",cookie,0.6.0,0.7.0
+docs,Grype,GHSA-pxg6-pf52-xh8x,Low,N/A,"{'cve': 'CVE-2024-47764', 'cwe': 'CWE-74', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",cookie,0.6.0,0.7.0
+docs,Grype,GHSA-pxg6-pf52-xh8x,Low,N/A,"{'cve': 'CVE-2024-47764', 'cwe': 'CWE-74', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",cookie,0.6.0,0.7.0
+docs,Grype,GHSA-vvgc-356p-c3xw,Medium,5.3,N/A,golang.org/x/net,v0.23.0,0.38.0
+docs,Grype,GHSA-vvgc-356p-c3xw,Medium,5.3,N/A,golang.org/x/net,v0.23.0,0.38.0
+docs,Grype,GHSA-vvgc-356p-c3xw,Medium,5.3,N/A,golang.org/x/net,v0.23.0,0.38.0
+docs,Grype,GHSA-vvgc-356p-c3xw,Medium,5.3,N/A,golang.org/x/net,v0.30.0,0.38.0
+docs,Grype,GHSA-m6fv-jmcg-4jfg,Low,5,"{'cve': 'CVE-2024-43799', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",send,0.18.0,0.19.0
+docs,Grype,GHSA-m6fv-jmcg-4jfg,Low,5,"{'cve': 'CVE-2024-43799', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",send,0.18.0,0.19.0
+docs,Grype,GHSA-9jj7-4m8r-rfcm,Critical,9.8,N/A,github.com/jackc/pgx/v5,v5.6.0,5.9.0
+docs,Grype,GHSA-3xgq-45jj-v275,High,7.5,"{'cve': 'CVE-2024-21538', 'cwe': 'CWE-1333', 'source': 'report@snyk.io', 'type': 'Secondary'}",cross-spawn,6.0.5,6.0.6
+docs,Grype,GHSA-3xgq-45jj-v275,High,7.5,"{'cve': 'CVE-2024-21538', 'cwe': 'CWE-1333', 'source': 'report@snyk.io', 'type': 'Secondary'}",cross-spawn,7.0.3,7.0.5
+docs,Grype,GHSA-mwcw-c2x4-8c55,Medium,4.3,"{'cve': 'CVE-2024-55565', 'cwe': 'CWE-835', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",nanoid,3.3.6,3.3.8
+docs,Grype,GHSA-mwcw-c2x4-8c55,Medium,4.3,"{'cve': 'CVE-2024-55565', 'cwe': 'CWE-835', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",nanoid,3.3.6,3.3.8
+docs,Grype,GHSA-5gfm-wpxj-wjgq,High,8.6,"{'cve': 'CVE-2025-12816', 'cwe': 'CWE-436', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",node-forge,1.3.1,1.3.2
+docs,Grype,GHSA-9wv6-86v2-598j,High,7.5,"{'cve': 'CVE-2024-45296', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",path-to-regexp,0.1.7,0.1.10
+docs,Grype,GHSA-9wv6-86v2-598j,High,7.5,"{'cve': 'CVE-2024-45296', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",path-to-regexp,0.1.7,0.1.10
+docs,Grype,GHSA-jqcq-xjh3-6g23,High,7.5,N/A,github.com/jackc/pgproto3/v2,v2.3.3,N/A
+docs,Grype,GHSA-968p-4wvh-cqc8,Medium,6.2,"{'cve': 'CVE-2025-27789', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",@babel/helpers,7.20.1,7.26.10
+docs,Grype,GHSA-968p-4wvh-cqc8,Medium,6.2,"{'cve': 'CVE-2025-27789', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",@babel/helpers,7.22.6,7.26.10
+docs,Grype,GHSA-968p-4wvh-cqc8,Medium,6.2,"{'cve': 'CVE-2025-27789', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",@babel/runtime,7.22.6,7.26.10
+docs,Grype,GHSA-qw6h-vgh9-j6wx,Low,5,"{'cve': 'CVE-2024-43796', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",express,4.19.2,4.20.0
+docs,Grype,GHSA-qw6h-vgh9-j6wx,Low,5,"{'cve': 'CVE-2024-43796', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",express,4.19.2,4.20.0
+docs,Grype,GHSA-37ch-88jc-xwx2,High,7.5,"{'cve': 'CVE-2026-4867', 'cwe': 'CWE-1333', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",path-to-regexp,0.1.10,0.1.13
+docs,Grype,GHSA-37ch-88jc-xwx2,High,7.5,"{'cve': 'CVE-2026-4867', 'cwe': 'CWE-1333', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",path-to-regexp,0.1.10,0.1.13
+docs,Grype,GHSA-37ch-88jc-xwx2,High,7.5,"{'cve': 'CVE-2026-4867', 'cwe': 'CWE-1333', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",path-to-regexp,0.1.12,0.1.13
+docs,Grype,GHSA-37ch-88jc-xwx2,High,7.5,"{'cve': 'CVE-2026-4867', 'cwe': 'CWE-1333', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",path-to-regexp,0.1.12,0.1.13
+docs,Grype,GHSA-37ch-88jc-xwx2,High,7.5,"{'cve': 'CVE-2026-4867', 'cwe': 'CWE-1333', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",path-to-regexp,0.1.7,0.1.13
+docs,Grype,GHSA-37ch-88jc-xwx2,High,7.5,"{'cve': 'CVE-2026-4867', 'cwe': 'CWE-1333', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",path-to-regexp,0.1.7,0.1.13
+docs,Grype,GHSA-wh4c-j3r5-mjhp,High,7.5,"{'cve': 'CVE-2026-34601', 'cwe': 'CWE-91', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",@xmldom/xmldom,0.7.12,0.8.12
+docs,Grype,GHSA-wh4c-j3r5-mjhp,High,7.5,"{'cve': 'CVE-2026-34601', 'cwe': 'CWE-91', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",@xmldom/xmldom,0.8.9,0.8.12
+docs,Grype,GHSA-5m6q-g25r-mvwx,High,7.5,"{'cve': 'CVE-2026-33891', 'cwe': 'CWE-835', 'source': 'security-advisories@github.com', 'type': 'Primary'}",node-forge,1.3.1,1.4.0
+docs,Grype,GHSA-554w-wpv2-vw27,High,8.7,"{'cve': 'CVE-2025-66031', 'cwe': 'CWE-674', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",node-forge,1.3.1,1.3.2
+docs,Grype,GHSA-43fc-jf86-j433,High,7.5,"{'cve': 'CVE-2026-25639', 'cwe': 'CWE-754', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.6.7,1.13.5
+docs,Grype,GHSA-43fc-jf86-j433,High,7.5,"{'cve': 'CVE-2026-25639', 'cwe': 'CWE-754', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.7.9,1.13.5
+docs,Grype,GHSA-43fc-jf86-j433,High,7.5,"{'cve': 'CVE-2026-25639', 'cwe': 'CWE-754', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.8.2,1.13.5
+docs,Grype,GHSA-52f5-9888-hmc6,Low,2.5,"{'cve': 'CVE-2025-54798', 'cwe': 'CWE-59', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",tmp,0.0.33,0.2.4
+docs,Grype,GHSA-77fj-vx54-gvh7,High,7.5,"{'cve': 'CVE-2026-40890', 'cwe': 'CWE-125', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",github.com/gomarkdown/markdown,v0.0.0-20240730141124-034f12af3bf6,0.0.0-20260411013819-759bbc3e3207
+docs,Grype,GHSA-9cx6-37pm-9jff,High,7.5,"{'cve': 'CVE-2026-33939', 'cwe': 'CWE-754', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",handlebars,4.7.7,4.7.9
+docs,Grype,GHSA-r5fr-rjxr-66jc,High,8.1,"{'cve': 'CVE-2026-4800', 'cwe': 'CWE-94', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",lodash,4.17.21,4.18.0
+docs,Grype,GHSA-r5fr-rjxr-66jc,High,8.1,"{'cve': 'CVE-2026-4800', 'cwe': 'CWE-94', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",lodash-es,4.17.21,4.18.0
+docs,Grype,GHSA-g5qg-72qw-gw5v,Medium,6.2,"{'cve': 'CVE-2025-57752', 'cwe': 'CWE-524', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,12.3.4,14.2.31
+docs,Grype,GHSA-g5qg-72qw-gw5v,Medium,6.2,"{'cve': 'CVE-2025-57752', 'cwe': 'CWE-524', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,13.5.4,14.2.31
+docs,Grype,GHSA-g5qg-72qw-gw5v,Medium,6.2,"{'cve': 'CVE-2025-57752', 'cwe': 'CWE-524', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,15.2.4,15.4.5
+docs,Grype,GHSA-65ch-62r8-g69g,Medium,6.3,"{'cve': 'CVE-2025-66030', 'cwe': 'CWE-190', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",node-forge,1.3.1,1.3.2
+docs,Grype,GHSA-ppp5-5v6c-4jwp,High,7.5,"{'cve': 'CVE-2026-33894', 'cwe': 'CWE-20', 'source': 'security-advisories@github.com', 'type': 'Primary'}",node-forge,1.3.1,1.4.0
+docs,Grype,GHSA-6rw7-vpxm-498p,Medium,3.7,"{'cve': 'CVE-2025-15284', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.11.0,6.14.1
+docs,Grype,GHSA-6rw7-vpxm-498p,Medium,3.7,"{'cve': 'CVE-2025-15284', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.11.0,6.14.1
+docs,Grype,GHSA-6rw7-vpxm-498p,Medium,3.7,"{'cve': 'CVE-2025-15284', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.13.0,6.14.1
+docs,Grype,GHSA-6rw7-vpxm-498p,Medium,3.7,"{'cve': 'CVE-2025-15284', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.13.0,6.14.1
+docs,Grype,GHSA-6rw7-vpxm-498p,Medium,3.7,"{'cve': 'CVE-2025-15284', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.13.0,6.14.1
+docs,Grype,GHSA-6rw7-vpxm-498p,Medium,3.7,"{'cve': 'CVE-2025-15284', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.14.0,6.14.1
+docs,Grype,GHSA-6rw7-vpxm-498p,Medium,3.7,"{'cve': 'CVE-2025-15284', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.5.3,6.14.1
+docs,Grype,GHSA-6rw7-vpxm-498p,Medium,3.7,"{'cve': 'CVE-2025-15284', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.5.3,6.14.1
+docs,Grype,GHSA-r9w3-57w2-gch2,High,7.2,"{'cve': 'CVE-2026-33504', 'cwe': 'CWE-89', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/ory/hydra/v2,v2.2.1-0.20241114124644-68aa16725f52,2.3.1-0.20260320110106-0b84568fffcc
+docs,Grype,GHSA-3v7f-55p6-f55p,Medium,5.3,"{'cve': 'CVE-2026-33672', 'cwe': 'CWE-1321', 'source': 'security-advisories@github.com', 'type': 'Primary'}",picomatch,2.3.1,2.3.2
+docs,Grype,GHSA-3v7f-55p6-f55p,Medium,5.3,"{'cve': 'CVE-2026-33672', 'cwe': 'CWE-1321', 'source': 'security-advisories@github.com', 'type': 'Primary'}",picomatch,2.3.1,2.3.2
+docs,Grype,GHSA-crv5-9vww-q3g8,Medium,6.8,"{'cve': 'CVE-2026-41239', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Primary'}",dompurify,3.3.3,3.4.0
+docs,Grype,GHSA-q67f-28xg-22rw,High,7.5,"{'cve': 'CVE-2026-33895', 'cwe': 'CWE-347', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",node-forge,1.3.1,1.4.0
+docs,Grype,GHSA-3h52-269p-cp9r,Low,2.3,"{'cve': 'CVE-2025-48068', 'cwe': 'CWE-1385', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,13.5.4,14.2.30
+docs,Grype,GHSA-h7mw-gpvr-xq4m,Medium,6,"{'cve': 'CVE-2026-41240', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",dompurify,3.3.3,3.4.0
+docs,Grype,GHSA-3mfm-83xf-c92r,High,8.1,"{'cve': 'CVE-2026-33938', 'cwe': 'CWE-94', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",handlebars,4.7.7,4.7.9
+docs,Grype,GHSA-v6h2-p8h4-qcjw,Low,3.1,"{'cve': 'CVE-2025-5889', 'cwe': 'CWE-400', 'source': 'cna@vuldb.com', 'type': 'Secondary'}",brace-expansion,1.1.11,1.1.12
+docs,Grype,GHSA-v6h2-p8h4-qcjw,Low,3.1,"{'cve': 'CVE-2025-5889', 'cwe': 'CWE-400', 'source': 'cna@vuldb.com', 'type': 'Secondary'}",brace-expansion,1.1.11,1.1.12
+docs,Grype,GHSA-v6h2-p8h4-qcjw,Low,3.1,"{'cve': 'CVE-2025-5889', 'cwe': 'CWE-400', 'source': 'cna@vuldb.com', 'type': 'Secondary'}",brace-expansion,2.0.1,2.0.2
+docs,Grype,GHSA-v6h2-p8h4-qcjw,Low,3.1,"{'cve': 'CVE-2025-5889', 'cwe': 'CWE-400', 'source': 'cna@vuldb.com', 'type': 'Secondary'}",brace-expansion,2.0.1,2.0.2
+docs,Grype,GHSA-9jcx-v3wj-wh4m,Medium,6.5,"{'cve': 'CVE-2025-68470', 'cwe': 'CWE-601', 'source': 'security-advisories@github.com', 'type': 'Primary'}",react-router,6.7.0,6.30.2
+docs,Grype,GHSA-2qvq-rjwj-gvw9,Medium,4.7,"{'cve': 'CVE-2026-33916', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Primary'}",handlebars,4.7.7,4.7.9
+docs,Grype,GHSA-7r86-cg39-jmmj,High,7.5,"{'cve': 'CVE-2026-27903', 'cwe': 'CWE-407', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,3.1.2,3.1.3
+docs,Grype,GHSA-7r86-cg39-jmmj,High,7.5,"{'cve': 'CVE-2026-27903', 'cwe': 'CWE-407', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,3.1.2,3.1.3
+docs,Grype,GHSA-7r86-cg39-jmmj,High,7.5,"{'cve': 'CVE-2026-27903', 'cwe': 'CWE-407', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,5.1.6,5.1.8
+docs,Grype,GHSA-7r86-cg39-jmmj,High,7.5,"{'cve': 'CVE-2026-27903', 'cwe': 'CWE-407', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,5.1.6,5.1.8
+docs,Grype,GHSA-3ppc-4f35-3m26,High,8.7,"{'cve': 'CVE-2026-26996', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,3.1.2,3.1.3
+docs,Grype,GHSA-3ppc-4f35-3m26,High,8.7,"{'cve': 'CVE-2026-26996', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,3.1.2,3.1.3
+docs,Grype,GHSA-3ppc-4f35-3m26,High,8.7,"{'cve': 'CVE-2026-26996', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,5.1.6,5.1.7
+docs,Grype,GHSA-3ppc-4f35-3m26,High,8.7,"{'cve': 'CVE-2026-26996', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,5.1.6,5.1.7
+docs,Grype,GHSA-v9jr-rg53-9pgp,Medium,6.9,"{'cve': 'CVE-2026-41238', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",dompurify,3.3.3,3.4.0
+docs,Grype,GHSA-j5w8-q4qc-rx2x,Medium,5.3,"{'cve': 'CVE-2025-58181', 'cwe': 'CWE-770', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/crypto,v0.21.0,0.45.0
+docs,Grype,GHSA-j5w8-q4qc-rx2x,Medium,5.3,"{'cve': 'CVE-2025-58181', 'cwe': 'CWE-770', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/crypto,v0.21.0,0.45.0
+docs,Grype,GHSA-j5w8-q4qc-rx2x,Medium,5.3,"{'cve': 'CVE-2025-58181', 'cwe': 'CWE-770', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/crypto,v0.28.0,0.45.0
+docs,Grype,GHSA-23c5-xmqv-rm74,High,7.5,"{'cve': 'CVE-2026-27904', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,3.1.2,3.1.4
+docs,Grype,GHSA-23c5-xmqv-rm74,High,7.5,"{'cve': 'CVE-2026-27904', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,3.1.2,3.1.4
+docs,Grype,GHSA-23c5-xmqv-rm74,High,7.5,"{'cve': 'CVE-2026-27904', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,5.1.6,5.1.8
+docs,Grype,GHSA-23c5-xmqv-rm74,High,7.5,"{'cve': 'CVE-2026-27904', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,5.1.6,5.1.8
+docs,Grype,GHSA-3p68-rc4w-qgx5,Medium,4.8,"{'cve': 'CVE-2025-62718', 'cwe': 'CWE-441', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.6.7,1.15.0
+docs,Grype,GHSA-3p68-rc4w-qgx5,Medium,4.8,"{'cve': 'CVE-2025-62718', 'cwe': 'CWE-441', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.7.9,1.15.0
+docs,Grype,GHSA-3p68-rc4w-qgx5,Medium,4.8,"{'cve': 'CVE-2025-62718', 'cwe': 'CWE-441', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.8.2,1.15.0
+docs,Grype,GHSA-p77j-4mvh-x3m3,Critical,9.1,"{'cve': 'CVE-2026-33186', 'cwe': 'CWE-285', 'source': 'security-advisories@github.com', 'type': 'Primary'}",google.golang.org/grpc,v1.67.1,1.79.3
+docs,Grype,GHSA-ggv3-7p47-pfv8,Medium,6.3,"{'cve': 'CVE-2026-29057', 'cwe': 'CWE-444', 'source': 'security-advisories@github.com', 'type': 'Primary'}",next,12.3.4,15.5.13
+docs,Grype,GHSA-ggv3-7p47-pfv8,Medium,6.3,"{'cve': 'CVE-2026-29057', 'cwe': 'CWE-444', 'source': 'security-advisories@github.com', 'type': 'Primary'}",next,13.5.4,15.5.13
+docs,Grype,GHSA-ggv3-7p47-pfv8,Medium,6.3,"{'cve': 'CVE-2026-29057', 'cwe': 'CWE-444', 'source': 'security-advisories@github.com', 'type': 'Primary'}",next,15.2.4,15.5.13
+docs,Grype,GHSA-mh29-5h37-fv8m,Medium,5.3,"{'cve': 'CVE-2025-64718', 'cwe': 'CWE-1321', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",js-yaml,3.14.1,3.14.2
+docs,Grype,GHSA-mh29-5h37-fv8m,Medium,5.3,"{'cve': 'CVE-2025-64718', 'cwe': 'CWE-1321', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",js-yaml,3.14.1,3.14.2
+docs,Grype,GHSA-mh29-5h37-fv8m,Medium,5.3,"{'cve': 'CVE-2025-64718', 'cwe': 'CWE-1321', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",js-yaml,4.1.0,4.1.1
+docs,Grype,GHSA-xxjr-mmjv-4gpg,Medium,6.5,"{'cve': 'CVE-2025-13465', 'cwe': 'CWE-1321', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",lodash,4.17.21,4.17.23
+docs,Grype,GHSA-xxjr-mmjv-4gpg,Medium,6.5,"{'cve': 'CVE-2025-13465', 'cwe': 'CWE-1321', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",lodash-es,4.17.21,4.17.23
+docs,Grype,GHSA-w7fw-mjwx-w883,Low,3.7,"{'cve': 'CVE-2026-2391', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.11.0,6.14.2
+docs,Grype,GHSA-w7fw-mjwx-w883,Low,3.7,"{'cve': 'CVE-2026-2391', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.11.0,6.14.2
+docs,Grype,GHSA-w7fw-mjwx-w883,Low,3.7,"{'cve': 'CVE-2026-2391', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.13.0,6.14.2
+docs,Grype,GHSA-w7fw-mjwx-w883,Low,3.7,"{'cve': 'CVE-2026-2391', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.13.0,6.14.2
+docs,Grype,GHSA-w7fw-mjwx-w883,Low,3.7,"{'cve': 'CVE-2026-2391', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.13.0,6.14.2
+docs,Grype,GHSA-w7fw-mjwx-w883,Low,3.7,"{'cve': 'CVE-2026-2391', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.14.0,6.14.2
+docs,Grype,GHSA-p436-gjf2-799p,High,7,"{'cve': 'CVE-2025-15558', 'cwe': 'CWE-427', 'source': 'security@docker.com', 'type': 'Secondary'}",github.com/docker/cli,v27.1.1+incompatible,29.2.0
+docs,Grype,GHSA-34x7-hfp2-rc4v,High,8.2,"{'cve': 'CVE-2026-24842', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.7
+docs,Grype,GHSA-34x7-hfp2-rc4v,High,8.2,"{'cve': 'CVE-2026-24842', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.7
+docs,Grype,GHSA-34x7-hfp2-rc4v,High,8.2,"{'cve': 'CVE-2026-24842', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.7
+docs,Grype,GHSA-2328-f5f3-gj25,High,7.4,"{'cve': 'CVE-2026-33896', 'cwe': 'CWE-295', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",node-forge,1.3.1,1.4.0
+docs,Grype,GHSA-xhpv-hc6g-r9c6,High,8.1,"{'cve': 'CVE-2026-33940', 'cwe': 'CWE-94', 'source': 'security-advisories@github.com', 'type': 'Primary'}",handlebars,4.7.7,4.7.9
+docs,Grype,GHSA-qw9x-cqr3-wc7r,High,7.3,"{'cve': 'CVE-2025-52565', 'cwe': 'CWE-61', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",github.com/opencontainers/runc,v1.1.14,1.2.8
+docs,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.4.14,8.5.10
+docs,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.4.31,8.5.10
+docs,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.4.31,8.5.10
+docs,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.4.31,8.5.10
+docs,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.4.49,8.5.10
+docs,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.5.4,8.5.10
+docs,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.5.6,8.5.10
+docs,Grype,GHSA-c38g-mx2c-9wf2,High,7.2,"{'cve': 'CVE-2026-33505', 'cwe': 'CWE-89', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/ory/keto,v0.13.0-alpha.0.0.20241104201835-f92008cde66f,0.14.1-0.20260320140104-e4393662cd2e
+docs,Grype,GHSA-9g9p-9gw9-jx7f,Medium,5.9,"{'cve': 'CVE-2025-59471', 'cwe': 'CWE-400', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",next,12.3.4,15.5.10
+docs,Grype,GHSA-9g9p-9gw9-jx7f,Medium,5.9,"{'cve': 'CVE-2025-59471', 'cwe': 'CWE-400', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",next,13.5.4,15.5.10
+docs,Grype,GHSA-9g9p-9gw9-jx7f,Medium,5.9,"{'cve': 'CVE-2025-59471', 'cwe': 'CWE-400', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",next,15.2.4,15.5.10
+docs,Grype,GHSA-78h2-9frx-2jm8,High,7.5,"{'cve': 'CVE-2026-34986', 'cwe': 'CWE-248', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/go-jose/go-jose/v3,v3.0.3,3.0.5
+docs,Grype,GHSA-78h2-9frx-2jm8,High,7.5,"{'cve': 'CVE-2026-34986', 'cwe': 'CWE-248', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/go-jose/go-jose/v4,v4.0.2,4.1.4
+docs,Grype,GHSA-c2c7-rcm5-vvqj,High,7.5,"{'cve': 'CVE-2026-33671', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",picomatch,2.3.1,2.3.2
+docs,Grype,GHSA-c2c7-rcm5-vvqj,High,7.5,"{'cve': 'CVE-2026-33671', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",picomatch,2.3.1,2.3.2
+docs,Grype,GHSA-fvcv-3m26-pcqx,Medium,4.8,"{'cve': 'CVE-2026-40175', 'cwe': 'CWE-113', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.6.7,1.15.0
+docs,Grype,GHSA-fvcv-3m26-pcqx,Medium,4.8,"{'cve': 'CVE-2026-40175', 'cwe': 'CWE-113', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.7.9,1.15.0
+docs,Grype,GHSA-fvcv-3m26-pcqx,Medium,4.8,"{'cve': 'CVE-2026-40175', 'cwe': 'CWE-113', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,1.8.2,1.15.0
+docs,Grype,GHSA-f23m-r3pf-42rh,Medium,6.5,"{'cve': 'CVE-2026-2950', 'cwe': 'CWE-1321', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",lodash,4.17.21,4.18.0
+docs,Grype,GHSA-f23m-r3pf-42rh,Medium,6.5,"{'cve': 'CVE-2026-2950', 'cwe': 'CWE-1321', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",lodash-es,4.17.21,4.18.0
+docs,Grype,GHSA-3x4c-7xq6-9pq8,Medium,6.9,"{'cve': 'CVE-2026-27980', 'cwe': 'CWE-400', 'source': 'security-advisories@github.com', 'type': 'Primary'}",next,12.3.4,15.5.14
+docs,Grype,GHSA-3x4c-7xq6-9pq8,Medium,6.9,"{'cve': 'CVE-2026-27980', 'cwe': 'CWE-400', 'source': 'security-advisories@github.com', 'type': 'Primary'}",next,13.5.4,15.5.14
+docs,Grype,GHSA-3x4c-7xq6-9pq8,Medium,6.9,"{'cve': 'CVE-2026-27980', 'cwe': 'CWE-400', 'source': 'security-advisories@github.com', 'type': 'Primary'}",next,15.2.4,15.5.14
+docs,Grype,GHSA-f886-m6hf-6m8v,Medium,6.5,"{'cve': 'CVE-2026-33750', 'cwe': 'CWE-400', 'source': 'security-advisories@github.com', 'type': 'Primary'}",brace-expansion,1.1.11,1.1.13
+docs,Grype,GHSA-f886-m6hf-6m8v,Medium,6.5,"{'cve': 'CVE-2026-33750', 'cwe': 'CWE-400', 'source': 'security-advisories@github.com', 'type': 'Primary'}",brace-expansion,1.1.11,1.1.13
+docs,Grype,GHSA-f886-m6hf-6m8v,Medium,6.5,"{'cve': 'CVE-2026-33750', 'cwe': 'CWE-400', 'source': 'security-advisories@github.com', 'type': 'Primary'}",brace-expansion,2.0.1,2.0.3
+docs,Grype,GHSA-f886-m6hf-6m8v,Medium,6.5,"{'cve': 'CVE-2026-33750', 'cwe': 'CWE-400', 'source': 'security-advisories@github.com', 'type': 'Primary'}",brace-expansion,2.0.1,2.0.3
+docs,Grype,GHSA-9493-h29p-rfm2,High,7.3,"{'cve': 'CVE-2025-31133', 'cwe': 'CWE-61', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",github.com/opencontainers/runc,v1.1.14,1.2.8
+docs,Grype,GHSA-2w69-qvjg-hvjx,High,8,"{'cve': 'CVE-2026-22029', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Primary'}",@remix-run/router,1.3.0,1.23.2
+docs,Grype,GHSA-qxp5-gwg8-xv66,Medium,4.4,"{'cve': 'CVE-2025-22870', 'cwe': 'CWE-115', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/net,v0.23.0,0.36.0
+docs,Grype,GHSA-qxp5-gwg8-xv66,Medium,4.4,"{'cve': 'CVE-2025-22870', 'cwe': 'CWE-115', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/net,v0.23.0,0.36.0
+docs,Grype,GHSA-qxp5-gwg8-xv66,Medium,4.4,"{'cve': 'CVE-2025-22870', 'cwe': 'CWE-115', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/net,v0.23.0,0.36.0
+docs,Grype,GHSA-qxp5-gwg8-xv66,Medium,4.4,"{'cve': 'CVE-2025-22870', 'cwe': 'CWE-115', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/net,v0.30.0,0.36.0
+docs,Grype,GHSA-cgrx-mc8f-2prm,High,7.3,"{'cve': 'CVE-2025-52881', 'cwe': 'CWE-61', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",github.com/opencontainers/runc,v1.1.14,1.2.8
+docs,Grype,GHSA-qj8w-gfj5-8c6v,Medium,5.9,"{'cve': 'CVE-2026-34043', 'cwe': 'CWE-400', 'source': 'security-advisories@github.com', 'type': 'Primary'}",serialize-javascript,6.0.2,7.0.5
+docs,Grype,GHSA-2x5j-vhc8-9cwm,Low,3.7,"{'cve': 'CVE-2025-8556', 'cwe': 'CWE-1287', 'source': 'secalert@redhat.com', 'type': 'Primary'}",github.com/cloudflare/circl,v1.3.7,1.6.1
+docs,Grype,GHSA-pxq6-2prw-chj9,Medium,6.8,"{'cve': 'CVE-2026-33997', 'cwe': 'CWE-193', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v27.1.1+incompatible,N/A
+docs,Grype,GHSA-hgx2-28f8-6g2r,High,7.2,"{'cve': 'CVE-2026-33503', 'cwe': 'CWE-89', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/ory/kratos,v1.3.1-0.20241108141345-f75bf140d283,1.3.1-0.20260320110106-9d7085948039
+docs,Grype,GHSA-9h8m-3fm2-qjrq,High,7,"{'cve': 'CVE-2026-24051', 'cwe': 'CWE-426', 'source': 'security-advisories@github.com', 'type': 'Primary'}",go.opentelemetry.io/otel/sdk,v1.31.0,1.40.0
+docs,Grype,GHSA-2g4f-4pwh-qvx6,Medium,5.5,"{'cve': 'CVE-2025-69873', 'cwe': 'CWE-1333', 'source': 'cve@mitre.org', 'type': 'Secondary'}",ajv,6.12.6,6.14.0
+docs,Grype,GHSA-2g4f-4pwh-qvx6,Medium,5.5,"{'cve': 'CVE-2025-69873', 'cwe': 'CWE-1333', 'source': 'cve@mitre.org', 'type': 'Secondary'}",ajv,6.12.6,6.14.0
+docs,Grype,GHSA-x744-4wpc-v9h2,High,8.8,"{'cve': 'CVE-2026-34040', 'cwe': 'CWE-288', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v27.1.1+incompatible,N/A
+docs,Grype,GHSA-r6q2-hw4h-h46w,High,8.8,"{'cve': 'CVE-2026-23950', 'cwe': 'CWE-176', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.4
+docs,Grype,GHSA-r6q2-hw4h-h46w,High,8.8,"{'cve': 'CVE-2026-23950', 'cwe': 'CWE-176', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.4
+docs,Grype,GHSA-r6q2-hw4h-h46w,High,8.8,"{'cve': 'CVE-2026-23950', 'cwe': 'CWE-176', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.4
+docs,Grype,GHSA-q9hv-hpm4-hj6x,Low,2.9,"{'cve': 'CVE-2026-1229', 'cwe': 'CWE-682', 'source': 'cna@cloudflare.com', 'type': 'Secondary'}",github.com/cloudflare/circl,v1.3.7,1.6.3
+docs,Grype,GHSA-xjpj-3mr7-gcpf,High,8.2,"{'cve': 'CVE-2026-33941', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Primary'}",handlebars,4.7.7,4.7.9
+docs,Grype,GHSA-9ppj-qmqm-q256,High,8.2,"{'cve': 'CVE-2026-31802', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",tar,6.2.1,7.5.11
+docs,Grype,GHSA-9ppj-qmqm-q256,High,8.2,"{'cve': 'CVE-2026-31802', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",tar,6.2.1,7.5.11
+docs,Grype,GHSA-9ppj-qmqm-q256,High,8.2,"{'cve': 'CVE-2026-31802', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",tar,6.2.1,7.5.11
+docs,Grype,GHSA-hfvc-g4fc-pqhx,High,7.3,"{'cve': 'CVE-2026-39883', 'cwe': 'CWE-426', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",go.opentelemetry.io/otel/sdk,v1.31.0,1.43.0
+docs,Grype,GHSA-f6x5-jh6r-wrfv,Medium,5.3,"{'cve': 'CVE-2025-47914', 'cwe': 'CWE-125', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/crypto,v0.21.0,0.45.0
+docs,Grype,GHSA-f6x5-jh6r-wrfv,Medium,5.3,"{'cve': 'CVE-2025-47914', 'cwe': 'CWE-125', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/crypto,v0.21.0,0.45.0
+docs,Grype,GHSA-f6x5-jh6r-wrfv,Medium,5.3,"{'cve': 'CVE-2025-47914', 'cwe': 'CWE-125', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",golang.org/x/crypto,v0.28.0,0.45.0
+docs,Grype,GHSA-qffp-2rhf-9h96,High,8.2,"{'cve': 'CVE-2026-29786', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.10
+docs,Grype,GHSA-qffp-2rhf-9h96,High,8.2,"{'cve': 'CVE-2026-29786', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.10
+docs,Grype,GHSA-qffp-2rhf-9h96,High,8.2,"{'cve': 'CVE-2026-29786', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.10
+docs,Grype,GHSA-8qq5-rm4j-mr97,High,8.2,"{'cve': 'CVE-2026-23745', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.3
+docs,Grype,GHSA-8qq5-rm4j-mr97,High,8.2,"{'cve': 'CVE-2026-23745', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.3
+docs,Grype,GHSA-8qq5-rm4j-mr97,High,8.2,"{'cve': 'CVE-2026-23745', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.3
+docs,Grype,GHSA-83g3-92jg-28cx,High,7.1,"{'cve': 'CVE-2026-26960', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.8
+docs,Grype,GHSA-83g3-92jg-28cx,High,7.1,"{'cve': 'CVE-2026-26960', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.8
+docs,Grype,GHSA-83g3-92jg-28cx,High,7.1,"{'cve': 'CVE-2026-26960', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.8
+docs,Grype,GHSA-2464-8j7c-4cjm,Medium,5.3,"{'cve': 'CVE-2025-11065', 'cwe': 'CWE-209', 'source': 'secalert@redhat.com', 'type': 'Secondary'}",github.com/go-viper/mapstructure/v2,v2.0.0,2.4.0
+docs,Grype,GHSA-fw7p-63qq-7hpr,Low,1.7,"{'cve': 'CVE-2026-26958', 'cwe': 'CWE-665', 'source': 'security-advisories@github.com', 'type': 'Primary'}",filippo.io/edwards25519,v1.1.0,1.1.1
+docs,Grype,GHSA-848j-6mx2-7j84,Low,5.6,"{'cve': 'CVE-2025-14505', 'cwe': 'CWE-1240', 'source': '36c7be3b-2937-45df-85ea-ca7133ea542c', 'type': 'Secondary'}",elliptic,6.6.1,N/A
+docs,Grype,GHSA-w8rr-5gcm-pp58,Medium,5.3,"{'cve': 'CVE-2026-39882', 'cwe': 'CWE-789', 'source': 'security-advisories@github.com', 'type': 'Primary'}",go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.28.0,1.43.0
+docs,Grype,GHSA-76c9-3jph-rj3q,Low,3.4,"{'cve': 'CVE-2025-7339', 'cwe': 'CWE-241', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",on-headers,1.0.2,1.1.0
+docs,Grype,GHSA-4vq8-7jfc-9cvp,Low,3.3,"{'cve': 'CVE-2025-54410', 'cwe': 'CWE-909', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",github.com/docker/docker,v27.1.1+incompatible,28.0.0
+docs,Grype,GHSA-9qr9-h5gf-34mp,Critical,10,N/A,next,15.2.4,15.2.6
+docs,Grype,GHSA-v3p5-whjf-q3cw,Critical,N/A,N/A,nextjs-app-router,0.1.0,N/A
+docs,Grype,GHSA-2v35-w6hq-6mfw,High,8.7,N/A,@xmldom/xmldom,0.7.12,0.8.13
+docs,Grype,GHSA-f6ww-3ggp-fr8h,High,8.7,N/A,@xmldom/xmldom,0.7.12,0.8.13
+docs,Grype,GHSA-j759-j44w-7fr8,High,8.7,N/A,@xmldom/xmldom,0.7.12,0.8.13
+docs,Grype,GHSA-x6wf-f3px-wcqx,High,8.7,N/A,@xmldom/xmldom,0.7.12,0.8.13
+docs,Grype,GHSA-2v35-w6hq-6mfw,High,8.7,N/A,@xmldom/xmldom,0.8.9,0.8.13
+docs,Grype,GHSA-f6ww-3ggp-fr8h,High,8.7,N/A,@xmldom/xmldom,0.8.9,0.8.13
+docs,Grype,GHSA-j759-j44w-7fr8,High,8.7,N/A,@xmldom/xmldom,0.8.9,0.8.13
+docs,Grype,GHSA-x6wf-f3px-wcqx,High,8.7,N/A,@xmldom/xmldom,0.8.9,0.8.13
+docs,Grype,GHSA-5j59-xgg2-r9c4,High,7.5,N/A,next,13.5.4,14.2.35
+docs,Grype,GHSA-h25m-26qc-wcjf,High,7.5,N/A,next,13.5.4,15.0.8
+docs,Grype,GHSA-mwv6-3258-q52c,High,7.5,N/A,next,13.5.4,14.2.34
+docs,Grype,GHSA-q4gf-8mx6-v5v3,High,7.5,N/A,next,13.5.4,15.5.15
+docs,Grype,GHSA-h25m-26qc-wcjf,High,7.5,N/A,next,15.2.4,15.2.9
+docs,Grype,GHSA-mwv6-3258-q52c,High,7.5,N/A,next,15.2.4,15.2.7
+docs,Grype,GHSA-q4gf-8mx6-v5v3,High,7.5,N/A,next,15.2.4,15.5.15
+docs,Grype,GHSA-5c6j-r48x-rmvq,High,8.1,N/A,serialize-javascript,6.0.2,7.0.3
+docs,Grype,GHSA-39q2-94rc-95cp,Medium,5.3,N/A,dompurify,3.3.3,3.4.0
+docs,Grype,GHSA-gh4j-gqv2-49f6,Medium,6.1,N/A,fast-xml-parser,4.5.6,5.7.0
+docs,Grype,GHSA-r4q5-vmmm-2653,Medium,6.9,N/A,follow-redirects,1.15.6,1.16.0
+docs,Grype,GHSA-r4q5-vmmm-2653,Medium,6.9,N/A,follow-redirects,1.15.9,1.16.0
+docs,Grype,GHSA-r4q5-vmmm-2653,Medium,6.9,N/A,follow-redirects,1.15.9,1.16.0
+docs,Grype,GHSA-fv92-fjc5-jj9h,Medium,5.3,N/A,github.com/go-viper/mapstructure/v2,v2.0.0,2.3.0
+docs,Grype,GHSA-7rx3-28cr-v5wh,Medium,4.8,N/A,handlebars,4.7.7,4.7.9
+docs,Grype,GHSA-w37m-7fhw-fmv9,Medium,5.3,N/A,next,15.2.4,15.2.7
+docs,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,11.1.0,14.0.0
+docs,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,3.4.0,14.0.0
+docs,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,3.4.0,14.0.0
+docs,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,3.4.0,14.0.0
+docs,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,7.0.3,14.0.0
+docs,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,8.3.2,14.0.0
+docs,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,8.3.2,14.0.0
+docs,Grype,GHSA-j88v-2chj-qfwx,Low,2.3,N/A,github.com/jackc/pgx/v4,v4.18.3,N/A
+docs,Grype,GHSA-j88v-2chj-qfwx,Low,2.3,N/A,github.com/jackc/pgx/v5,v5.6.0,5.9.2
+docs,Grype,GHSA-442j-39wm-28r2,Low,3.7,N/A,handlebars,4.7.7,4.7.9
+docs,Trivy,CVE-2024-52798,HIGH,7.5,CWE-1333,path-to-regexp,0.1.10,0.1.12
+docs,Trivy,CVE-2026-4867,HIGH,7.5,CWE-1333,path-to-regexp,0.1.10,0.1.13
+docs,Trivy,CVE-2025-15284,MEDIUM,3.7,CWE-20,qs,6.13.0,6.14.1
+docs,Trivy,CVE-2026-2391,LOW,3.7,CWE-20,qs,6.13.0,6.14.2
+docs,Trivy,CVE-2024-45590,HIGH,7.5,CWE-405,body-parser,1.20.2,1.20.3
+docs,Trivy,CVE-2024-47764,LOW,3.7,CWE-74,cookie,0.5.0,0.7.0
+docs,Trivy,CVE-2024-47764,LOW,3.7,CWE-74,cookie,0.6.0,0.7.0
+docs,Trivy,CVE-2024-43796,LOW,5,CWE-79,express,4.19.2,"4.20.0, 5.0.0"
+docs,Trivy,CVE-2025-7339,LOW,3.4,CWE-241,on-headers,1.0.2,1.1.0
+docs,Trivy,CVE-2024-45296,HIGH,7.5,CWE-1333,path-to-regexp,0.1.7,"1.9.0, 0.1.10, 8.0.0, 3.3.0, 6.3.0"
+docs,Trivy,CVE-2024-52798,HIGH,7.5,CWE-1333,path-to-regexp,0.1.7,0.1.12
+docs,Trivy,CVE-2026-4867,HIGH,7.5,CWE-1333,path-to-regexp,0.1.7,0.1.13
+docs,Trivy,CVE-2025-15284,MEDIUM,3.7,CWE-20,qs,6.11.0,6.14.1
+docs,Trivy,CVE-2026-2391,LOW,3.7,CWE-20,qs,6.11.0,6.14.2
+docs,Trivy,CVE-2024-43799,LOW,5,CWE-79,send,0.18.0,0.19.0
+docs,Trivy,CVE-2024-43800,LOW,5,CWE-79,serve-static,1.15.0,"1.16.0, 2.1.0"
+docs,Trivy,CVE-2025-22870,MEDIUM,4.4,CWE-115,golang.org/x/net,v0.23.0,0.36.0
+docs,Trivy,CVE-2025-22872,MEDIUM,6.5,N/A,golang.org/x/net,v0.23.0,0.38.0
+docs,Trivy,CVE-2025-22868,HIGH,7.5,CWE-1286,golang.org/x/oauth2,v0.2.0,0.27.0
+docs,Trivy,CVE-2025-27789,MEDIUM,6.2,CWE-1333,@babel/helpers,7.22.6,"7.26.10, 8.0.0-alpha.17"
+docs,Trivy,CVE-2025-27789,MEDIUM,6.2,CWE-1333,@babel/runtime,7.22.6,"7.26.10, 8.0.0-alpha.17"
+docs,Trivy,CVE-2026-34601,HIGH,7.5,CWE-91,@xmldom/xmldom,0.7.12,"0.8.12, 0.9.9"
+docs,Trivy,CVE-2026-41672,HIGH,N/A,N/A,@xmldom/xmldom,0.7.12,"0.8.13, 0.9.10"
+docs,Trivy,CVE-2026-41673,HIGH,N/A,N/A,@xmldom/xmldom,0.7.12,"0.8.13, 0.9.10"
+docs,Trivy,CVE-2026-41674,HIGH,N/A,N/A,@xmldom/xmldom,0.7.12,"0.8.13, 0.9.10"
+docs,Trivy,CVE-2026-41675,HIGH,N/A,N/A,@xmldom/xmldom,0.7.12,"0.8.13, 0.9.10"
+docs,Trivy,CVE-2026-34601,HIGH,7.5,CWE-91,@xmldom/xmldom,0.8.9,"0.8.12, 0.9.9"
+docs,Trivy,CVE-2026-41672,HIGH,N/A,N/A,@xmldom/xmldom,0.8.9,"0.8.13, 0.9.10"
+docs,Trivy,CVE-2026-41673,HIGH,N/A,N/A,@xmldom/xmldom,0.8.9,"0.8.13, 0.9.10"
+docs,Trivy,CVE-2026-41674,HIGH,N/A,N/A,@xmldom/xmldom,0.8.9,"0.8.13, 0.9.10"
+docs,Trivy,CVE-2026-41675,HIGH,N/A,N/A,@xmldom/xmldom,0.8.9,"0.8.13, 0.9.10"
+docs,Trivy,CVE-2024-45590,HIGH,7.5,CWE-405,body-parser,1.20.2,1.20.3
+docs,Trivy,CVE-2026-33750,MEDIUM,6.5,CWE-400,brace-expansion,1.1.11,"5.0.5, 3.0.2, 2.0.3, 1.1.13"
+docs,Trivy,CVE-2025-5889,LOW,3.1,CWE-400,brace-expansion,1.1.11,"2.0.2, 1.1.12, 3.0.1, 4.0.1"
+docs,Trivy,CVE-2026-33750,MEDIUM,6.5,CWE-400,brace-expansion,2.0.1,"5.0.5, 3.0.2, 2.0.3, 1.1.13"
+docs,Trivy,CVE-2025-5889,LOW,3.1,CWE-400,brace-expansion,2.0.1,"2.0.2, 1.1.12, 3.0.1, 4.0.1"
+docs,Trivy,CVE-2024-47764,LOW,3.7,CWE-74,cookie,0.6.0,0.7.0
+docs,Trivy,CVE-2024-21538,HIGH,7.5,CWE-1333,cross-spawn,6.0.5,"7.0.5, 6.0.6"
+docs,Trivy,CVE-2024-43796,LOW,5,CWE-79,express,4.19.2,"4.20.0, 5.0.0"
+docs,Trivy,CVE-2025-7783,CRITICAL,5.4,CWE-330,form-data,3.0.1,"2.5.4, 3.0.4, 4.0.4"
+docs,Trivy,CVE-2025-64718,MEDIUM,5.3,CWE-1321,js-yaml,3.14.1,"4.1.1, 3.14.2"
+docs,Trivy,CVE-2025-64718,MEDIUM,5.3,CWE-1321,js-yaml,4.1.0,"4.1.1, 3.14.2"
+docs,Trivy,CVE-2026-4800,HIGH,8.1,CWE-94,lodash,4.17.21,4.18.0
+docs,Trivy,CVE-2025-13465,MEDIUM,6.5,CWE-1321,lodash,4.17.21,4.17.23
+docs,Trivy,CVE-2026-2950,MEDIUM,6.5,CWE-1321,lodash,4.17.21,4.18.0
+docs,Trivy,CVE-2026-26996,HIGH,7.5,CWE-1333,minimatch,3.1.2,"10.2.1, 9.0.6, 8.0.5, 7.4.7, 6.2.1, 5.1.7, 4.2.4, 3.1.3"
+docs,Trivy,CVE-2026-27903,HIGH,7.5,CWE-407,minimatch,3.1.2,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.3"
+docs,Trivy,CVE-2026-27904,HIGH,7.5,CWE-1333,minimatch,3.1.2,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.4"
+docs,Trivy,CVE-2026-26996,HIGH,7.5,CWE-1333,minimatch,5.1.6,"10.2.1, 9.0.6, 8.0.5, 7.4.7, 6.2.1, 5.1.7, 4.2.4, 3.1.3"
+docs,Trivy,CVE-2026-27903,HIGH,7.5,CWE-407,minimatch,5.1.6,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.3"
+docs,Trivy,CVE-2026-27904,HIGH,7.5,CWE-1333,minimatch,5.1.6,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.4"
+docs,Trivy,CVE-2024-55565,MEDIUM,4.3,CWE-835,nanoid,3.3.6,"5.0.9, 3.3.8"
+docs,Trivy,CVE-2025-12816,HIGH,8.6,CWE-436,node-forge,1.3.1,1.3.2
+docs,Trivy,CVE-2025-66031,HIGH,7.5,CWE-674,node-forge,1.3.1,1.3.2
+docs,Trivy,CVE-2026-33891,HIGH,7.5,CWE-835,node-forge,1.3.1,1.4.0
+docs,Trivy,CVE-2026-33894,HIGH,7.5,CWE-20,node-forge,1.3.1,1.4.0
+docs,Trivy,CVE-2026-33895,HIGH,7.5,CWE-347,node-forge,1.3.1,1.4.0
+docs,Trivy,CVE-2026-33896,HIGH,7.4,CWE-295,node-forge,1.3.1,1.4.0
+docs,Trivy,CVE-2025-66030,MEDIUM,5.3,CWE-190,node-forge,1.3.1,1.3.2
+docs,Trivy,CVE-2024-45296,HIGH,7.5,CWE-1333,path-to-regexp,0.1.7,"1.9.0, 0.1.10, 8.0.0, 3.3.0, 6.3.0"
+docs,Trivy,CVE-2024-52798,HIGH,7.5,CWE-1333,path-to-regexp,0.1.7,0.1.12
+docs,Trivy,CVE-2026-4867,HIGH,7.5,CWE-1333,path-to-regexp,0.1.7,0.1.13
+docs,Trivy,CVE-2026-33671,HIGH,7.5,CWE-1333,picomatch,2.3.1,"4.0.4, 3.0.2, 2.3.2"
+docs,Trivy,CVE-2026-33672,MEDIUM,5.3,CWE-1321,picomatch,2.3.1,"4.0.4, 3.0.2, 2.3.2"
+docs,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,8.4.31,8.5.10
+docs,Trivy,CVE-2025-15284,MEDIUM,3.7,CWE-20,qs,6.11.0,6.14.1
+docs,Trivy,CVE-2026-2391,LOW,3.7,CWE-20,qs,6.11.0,6.14.2
+docs,Trivy,CVE-2022-25883,HIGH,7.5,CWE-1333,semver,7.3.2,"7.5.2, 6.3.1, 5.7.2"
+docs,Trivy,CVE-2024-43799,LOW,5,CWE-79,send,0.18.0,0.19.0
+docs,Trivy,CVE-2024-43800,LOW,5,CWE-79,serve-static,1.15.0,"1.16.0, 2.1.0"
+docs,Trivy,CVE-2026-23745,HIGH,6.1,CWE-22,tar,6.2.1,7.5.3
+docs,Trivy,CVE-2026-23950,HIGH,8.8,CWE-176,tar,6.2.1,7.5.4
+docs,Trivy,CVE-2026-24842,HIGH,8.2,CWE-22,tar,6.2.1,7.5.7
+docs,Trivy,CVE-2026-26960,HIGH,7.1,CWE-22,tar,6.2.1,7.5.8
+docs,Trivy,CVE-2026-29786,HIGH,6.3,CWE-22,tar,6.2.1,7.5.10
+docs,Trivy,CVE-2026-31802,HIGH,5.5,CWE-22,tar,6.2.1,7.5.11
+docs,Trivy,CVE-2025-54798,LOW,2.5,CWE-59,tmp,0.0.33,0.2.4
+docs,Trivy,CVE-2022-25927,HIGH,7.5,CWE-1333,ua-parser-js,0.7.32,"0.7.33, 1.0.33"
+docs,Trivy,GHSA-w5hq-g745-h8pq,MEDIUM,N/A,N/A,uuid,3.4.0,14.0.0
+docs,Trivy,GHSA-w5hq-g745-h8pq,MEDIUM,N/A,N/A,uuid,7.0.3,14.0.0
+docs,Trivy,GHSA-w5hq-g745-h8pq,MEDIUM,N/A,N/A,uuid,8.3.2,14.0.0
+docs,Trivy,CVE-2024-45337,CRITICAL,9.1,N/A,golang.org/x/crypto,v0.21.0,0.31.0
+docs,Trivy,CVE-2025-22869,HIGH,7.5,CWE-770,golang.org/x/crypto,v0.21.0,0.35.0
+docs,Trivy,CVE-2025-47914,MEDIUM,5.3,CWE-125,golang.org/x/crypto,v0.21.0,0.45.0
+docs,Trivy,CVE-2025-58181,MEDIUM,5.3,CWE-770,golang.org/x/crypto,v0.21.0,0.45.0
+docs,Trivy,CVE-2025-22870,MEDIUM,4.4,CWE-115,golang.org/x/net,v0.23.0,0.36.0
+docs,Trivy,CVE-2025-22872,MEDIUM,6.5,N/A,golang.org/x/net,v0.23.0,0.38.0
+docs,Trivy,CVE-2025-69873,MEDIUM,7.5,CWE-1333,ajv,6.12.6,"8.18.0, 6.14.0"
+docs,Trivy,CVE-2025-7783,CRITICAL,5.4,CWE-330,form-data,2.3.3,"2.5.4, 3.0.4, 4.0.4"
+docs,Trivy,CVE-2026-4867,HIGH,7.5,CWE-1333,path-to-regexp,0.1.12,0.1.13
+docs,Trivy,CVE-2025-15284,MEDIUM,3.7,CWE-20,qs,6.13.0,6.14.1
+docs,Trivy,CVE-2026-2391,LOW,3.7,CWE-20,qs,6.13.0,6.14.2
+docs,Trivy,CVE-2025-15284,MEDIUM,3.7,CWE-20,qs,6.5.3,6.14.1
+docs,Trivy,CVE-2023-28155,MEDIUM,6.1,CWE-918,request,2.88.2,N/A
+docs,Trivy,CVE-2026-23745,HIGH,6.1,CWE-22,tar,6.2.1,7.5.3
+docs,Trivy,CVE-2026-23950,HIGH,8.8,CWE-176,tar,6.2.1,7.5.4
+docs,Trivy,CVE-2026-24842,HIGH,8.2,CWE-22,tar,6.2.1,7.5.7
+docs,Trivy,CVE-2026-26960,HIGH,7.1,CWE-22,tar,6.2.1,7.5.8
+docs,Trivy,CVE-2026-29786,HIGH,6.3,CWE-22,tar,6.2.1,7.5.10
+docs,Trivy,CVE-2026-31802,HIGH,5.5,CWE-22,tar,6.2.1,7.5.11
+docs,Trivy,CVE-2023-26136,MEDIUM,6.5,CWE-1321,tough-cookie,2.5.0,4.1.3
+docs,Trivy,GHSA-w5hq-g745-h8pq,MEDIUM,N/A,N/A,uuid,3.4.0,14.0.0
+docs,Trivy,CVE-2023-6378,HIGH,7.1,CWE-502,ch.qos.logback:logback-classic,1.4.11,"1.3.12, 1.4.12, 1.2.13"
+docs,Trivy,CVE-2023-6378,HIGH,7.1,CWE-502,ch.qos.logback:logback-core,1.4.11,"1.3.12, 1.4.12, 1.2.13"
+docs,Trivy,CVE-2024-12798,MEDIUM,5.5,CWE-917,ch.qos.logback:logback-core,1.4.11,"1.5.13, 1.3.15"
+docs,Trivy,CVE-2025-11226,MEDIUM,6.4,CWE-20,ch.qos.logback:logback-core,1.4.11,"1.5.19, 1.3.16"
+docs,Trivy,CVE-2024-12801,LOW,3.3,CWE-918,ch.qos.logback:logback-core,1.4.11,"1.5.13, 1.3.15"
+docs,Trivy,CVE-2026-1225,LOW,5,CWE-20,ch.qos.logback:logback-core,1.4.11,1.5.25
+docs,Trivy,GHSA-72hv-8253-57qq,MEDIUM,N/A,N/A,com.fasterxml.jackson.core:jackson-core,2.15.3,"2.21.1, 2.18.6"
+docs,Trivy,CVE-2025-48924,MEDIUM,6.5,CWE-674,org.apache.commons:commons-lang3,3.13.0,3.18.0
+docs,Trivy,CVE-2025-24813,CRITICAL,9.8,CWE-44,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"11.0.3, 10.1.35, 9.0.99"
+docs,Trivy,CVE-2026-29145,CRITICAL,9.1,CWE-287,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"9.0.116, 10.1.53, 11.0.20"
+docs,Trivy,CVE-2024-34750,HIGH,7.5,CWE-400,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"11.0.0-M21, 10.1.25, 9.0.90"
+docs,Trivy,CVE-2024-50379,HIGH,9.8,CWE-367,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"11.0.2, 10.1.34, 9.0.98"
+docs,Trivy,CVE-2024-56337,HIGH,9.8,CWE-367,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"11.0.2, 10.1.34, 9.0.98"
+docs,Trivy,CVE-2025-48988,HIGH,7.5,CWE-770,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"11.0.8, 10.1.42, 9.0.106"
+docs,Trivy,CVE-2025-48989,HIGH,7.5,CWE-404,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"11.0.10, 10.1.44, 9.0.108"
+docs,Trivy,CVE-2025-52520,HIGH,7.5,CWE-190,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"11.0.9, 10.1.43, 9.0.107"
+docs,Trivy,CVE-2025-53506,HIGH,7.5,CWE-400,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"9.0.107, 10.1.43, 11.0.9"
+docs,Trivy,CVE-2025-55752,HIGH,7.5,CWE-23,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"11.0.11, 10.1.45, 9.0.109"
+docs,Trivy,CVE-2026-24734,HIGH,7.5,CWE-20,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"11.0.18, 10.1.52, 9.0.115"
+docs,Trivy,CVE-2026-34483,HIGH,7.5,CWE-116,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"9.0.116, 10.1.54, 11.0.21"
+docs,Trivy,CVE-2026-34487,HIGH,7.5,CWE-532,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"9.0.117, 10.1.54, 11.0.21"
+docs,Trivy,CVE-2024-24549,MEDIUM,7.5,CWE-20,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"8.5.99, 9.0.86, 10.1.19, 11.0.0-M17"
+docs,Trivy,CVE-2025-31650,MEDIUM,7.5,CWE-459,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"9.0.104, 10.1.40, 11.0.6"
+docs,Trivy,CVE-2025-49124,MEDIUM,8.4,CWE-426,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"11.0.8, 10.1.42, 9.0.106"
+docs,Trivy,CVE-2025-49125,MEDIUM,7.5,CWE-288,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"11.0.8, 10.1.42, 9.0.106"
+docs,Trivy,CVE-2025-66614,MEDIUM,9.1,CWE-20,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"11.0.15, 10.1.50, 9.0.113"
+docs,Trivy,CVE-2026-25854,MEDIUM,6.1,CWE-601,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"9.0.116, 10.1.53, 11.0.20"
+docs,Trivy,CVE-2025-31651,LOW,9.8,CWE-116,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"9.0.104, 10.1.40, 11.0.6"
+docs,Trivy,CVE-2025-46701,LOW,7.3,CWE-178,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"9.0.105, 10.1.41, 11.0.7"
+docs,Trivy,CVE-2025-55754,LOW,9.7,CWE-150,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"11.0.11, 10.1.45, 9.0.109"
+docs,Trivy,CVE-2025-61795,LOW,5.3,CWE-404,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"11.0.12, 10.1.47, 9.0.110"
+docs,Trivy,CVE-2026-24733,LOW,3.7,CWE-20,org.apache.tomcat.embed:tomcat-embed-core,10.1.16,"11.0.15, 10.1.50, 9.0.113"
+docs,Trivy,CVE-2024-23672,MEDIUM,6.3,CWE-459,org.apache.tomcat.embed:tomcat-embed-websocket,10.1.16,"11.0.0-M17, 10.1.19, 9.0.86, 8.5.99"
+docs,Trivy,CVE-2022-45688,HIGH,7.5,CWE-787,org.json:json,20140107,20230227
+docs,Trivy,CVE-2023-5072,HIGH,7.5,CWE-770,org.json:json,20140107,20231013
+docs,Trivy,CVE-2025-22235,HIGH,7.3,CWE-20,org.springframework.boot:spring-boot,3.2.0,"3.3.11, 3.4.5"
+docs,Trivy,CVE-2024-38820,MEDIUM,5.3,CWE-178,org.springframework:spring-context,6.1.1,6.1.14
+docs,Trivy,CVE-2025-22233,LOW,3.1,CWE-20,org.springframework:spring-context,6.1.1,"6.2.7, 6.1.20"
+docs,Trivy,CVE-2025-41249,HIGH,7.5,CWE-285,org.springframework:spring-core,6.1.1,6.2.11
+docs,Trivy,CVE-2024-22243,HIGH,8.1,CWE-601,org.springframework:spring-web,6.1.1,"6.1.4, 6.0.17, 5.3.32"
+docs,Trivy,CVE-2024-22259,HIGH,8.1,CWE-601,org.springframework:spring-web,6.1.1,"6.1.5, 6.0.18, 5.3.33"
+docs,Trivy,CVE-2024-22262,HIGH,8.1,CWE-601,org.springframework:spring-web,6.1.1,"5.3.34, 6.0.19, 6.1.6"
+docs,Trivy,CVE-2024-38809,MEDIUM,5.3,CWE-400,org.springframework:spring-web,6.1.1,"5.3.38, 6.0.23, 6.1.12"
+docs,Trivy,CVE-2024-38820,MEDIUM,5.3,CWE-178,org.springframework:spring-web,6.1.1,6.1.14
+docs,Trivy,CVE-2025-41234,MEDIUM,6.5,CWE-113,org.springframework:spring-web,6.1.1,"6.2.8, 6.1.21"
+docs,Trivy,CVE-2024-38816,HIGH,7.5,CWE-22,org.springframework:spring-webmvc,6.1.1,6.1.13
+docs,Trivy,CVE-2024-38819,HIGH,7.5,CWE-22,org.springframework:spring-webmvc,6.1.1,6.1.14
+docs,Trivy,CVE-2025-41242,MEDIUM,5.9,CWE-22,org.springframework:spring-webmvc,6.1.1,6.2.10
+docs,Trivy,CVE-2026-22737,MEDIUM,5.9,CWE-22,org.springframework:spring-webmvc,6.1.1,"7.0.6, 6.2.17"
+docs,Trivy,CVE-2026-22735,LOW,2.6,CWE-667,org.springframework:spring-webmvc,6.1.1,"7.0.6, 6.2.17"
+docs,Trivy,CVE-2025-27152,HIGH,5.3,CWE-918,axios,1.7.9,"1.8.2, 0.30.0"
+docs,Trivy,CVE-2025-58754,HIGH,7.5,CWE-770,axios,1.7.9,"1.12.0, 0.30.2"
+docs,Trivy,CVE-2026-25639,HIGH,7.5,CWE-754,axios,1.7.9,"1.13.5, 0.30.3"
+docs,Trivy,CVE-2025-62718,MEDIUM,4.8,CWE-441,axios,1.7.9,"1.15.0, 0.31.0"
+docs,Trivy,CVE-2026-40175,MEDIUM,4.8,CWE-113,axios,1.7.9,"1.15.0, 0.31.0"
+docs,Trivy,GHSA-r4q5-vmmm-2653,MEDIUM,N/A,N/A,follow-redirects,1.15.9,1.16.0
+docs,Trivy,CVE-2025-7783,CRITICAL,5.4,CWE-330,form-data,4.0.1,"2.5.4, 3.0.4, 4.0.4"
+docs,Trivy,CVE-2025-29927,CRITICAL,9.1,CWE-285,next,12.3.4,"13.5.9, 14.2.25, 15.2.3, 12.3.5"
+docs,Trivy,CVE-2024-51479,HIGH,7.5,CWE-285,next,12.3.4,14.2.15
+docs,Trivy,CVE-2024-47831,MEDIUM,5.9,CWE-674,next,12.3.4,14.2.7
+docs,Trivy,CVE-2025-55173,MEDIUM,4.3,CWE-20,next,12.3.4,"14.2.31, 15.4.5"
+docs,Trivy,CVE-2025-57752,MEDIUM,6.2,CWE-524,next,12.3.4,"14.2.31, 15.4.5"
+docs,Trivy,CVE-2025-57822,MEDIUM,6.5,CWE-918,next,12.3.4,"14.2.32, 15.4.7"
+docs,Trivy,CVE-2025-59471,MEDIUM,5.9,CWE-400,next,12.3.4,"15.5.10, 16.1.5"
+docs,Trivy,CVE-2026-27980,MEDIUM,7.5,CWE-400,next,12.3.4,"16.1.7, 15.5.14"
+docs,Trivy,CVE-2026-29057,MEDIUM,6.5,CWE-444,next,12.3.4,"16.1.7, 15.5.13"
+docs,Trivy,CVE-2023-46298,LOW,7.5,N/A,next,12.3.4,13.4.20-canary.13
+docs,Trivy,CVE-2025-32421,LOW,3.7,CWE-362,next,12.3.4,"14.2.24, 15.1.6"
+docs,Trivy,CVE-2023-44270,MEDIUM,5.3,CWE-74,postcss,8.4.14,8.4.31
+docs,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,8.4.14,8.5.10
+docs,Trivy,CVE-2025-55182,CRITICAL,10,CWE-502,next,15.2.4,"15.0.5, 15.1.9, 15.2.6, 15.3.6, 15.4.8, 15.5.7, 16.0.7"
+docs,Trivy,GHSA-h25m-26qc-wcjf,HIGH,7.5,N/A,next,15.2.4,"15.0.8, 15.1.12, 15.2.9, 15.3.9, 15.4.11, 15.5.10, 15.6.0-canary.61, 16.0.11, 16.1.5"
+docs,Trivy,GHSA-mwv6-3258-q52c,HIGH,7.5,N/A,next,15.2.4,"14.2.34, 15.0.6, 15.1.10, 15.2.7, 15.3.7, 15.4.9, 15.5.8, 15.6.0-canary.59, 16.0.9, 16.1.0-canary.17"
+docs,Trivy,GHSA-q4gf-8mx6-v5v3,HIGH,7.5,N/A,next,15.2.4,"15.5.15, 16.2.3"
+docs,Trivy,CVE-2025-55173,MEDIUM,4.3,CWE-20,next,15.2.4,"14.2.31, 15.4.5"
+docs,Trivy,CVE-2025-57752,MEDIUM,6.2,CWE-524,next,15.2.4,"14.2.31, 15.4.5"
+docs,Trivy,CVE-2025-57822,MEDIUM,6.5,CWE-918,next,15.2.4,"14.2.32, 15.4.7"
+docs,Trivy,CVE-2025-59471,MEDIUM,5.9,CWE-400,next,15.2.4,"15.5.10, 16.1.5"
+docs,Trivy,CVE-2026-27980,MEDIUM,7.5,CWE-400,next,15.2.4,"16.1.7, 15.5.14"
+docs,Trivy,CVE-2026-29057,MEDIUM,6.5,CWE-444,next,15.2.4,"16.1.7, 15.5.13"
+docs,Trivy,GHSA-w37m-7fhw-fmv9,MEDIUM,5.3,N/A,next,15.2.4,"15.0.6, 15.1.10, 15.2.7, 15.3.7, 15.4.9, 15.5.8, 15.6.0-canary.59, 16.0.9, 16.1.0-canary.17"
+docs,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,8.4.31,8.5.10
+docs,Trivy,CVE-2025-69873,MEDIUM,7.5,CWE-1333,ajv,6.12.6,"8.18.0, 6.14.0"
+docs,Trivy,CVE-2025-7783,CRITICAL,5.4,CWE-330,form-data,2.3.3,"2.5.4, 3.0.4, 4.0.4"
+docs,Trivy,CVE-2025-15284,MEDIUM,3.7,CWE-20,qs,6.5.3,6.14.1
+docs,Trivy,CVE-2023-28155,MEDIUM,6.1,CWE-918,request,2.88.2,N/A
+docs,Trivy,CVE-2026-23745,HIGH,6.1,CWE-22,tar,6.2.1,7.5.3
+docs,Trivy,CVE-2026-23950,HIGH,8.8,CWE-176,tar,6.2.1,7.5.4
+docs,Trivy,CVE-2026-24842,HIGH,8.2,CWE-22,tar,6.2.1,7.5.7
+docs,Trivy,CVE-2026-26960,HIGH,7.1,CWE-22,tar,6.2.1,7.5.8
+docs,Trivy,CVE-2026-29786,HIGH,6.3,CWE-22,tar,6.2.1,7.5.10
+docs,Trivy,CVE-2026-31802,HIGH,5.5,CWE-22,tar,6.2.1,7.5.11
+docs,Trivy,CVE-2023-26136,MEDIUM,6.5,CWE-1321,tough-cookie,2.5.0,4.1.3
+docs,Trivy,GHSA-w5hq-g745-h8pq,MEDIUM,N/A,N/A,uuid,3.4.0,14.0.0
+docs,Trivy,CVE-2025-58754,HIGH,7.5,CWE-770,axios,1.8.2,"1.12.0, 0.30.2"
+docs,Trivy,CVE-2026-25639,HIGH,7.5,CWE-754,axios,1.8.2,"1.13.5, 0.30.3"
+docs,Trivy,CVE-2025-62718,MEDIUM,4.8,CWE-441,axios,1.8.2,"1.15.0, 0.31.0"
+docs,Trivy,CVE-2026-40175,MEDIUM,4.8,CWE-113,axios,1.8.2,"1.15.0, 0.31.0"
+docs,Trivy,GHSA-r4q5-vmmm-2653,MEDIUM,N/A,N/A,follow-redirects,1.15.9,1.16.0
+docs,Trivy,CVE-2025-7783,CRITICAL,5.4,CWE-330,form-data,4.0.2,"2.5.4, 3.0.4, 4.0.4"
+docs,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,8.5.6,8.5.10
+docs,Trivy,CVE-2024-45337,CRITICAL,9.1,N/A,golang.org/x/crypto,v0.21.0,0.31.0
+docs,Trivy,CVE-2025-22869,HIGH,7.5,CWE-770,golang.org/x/crypto,v0.21.0,0.35.0
+docs,Trivy,CVE-2025-47914,MEDIUM,5.3,CWE-125,golang.org/x/crypto,v0.21.0,0.45.0
+docs,Trivy,CVE-2025-58181,MEDIUM,5.3,CWE-770,golang.org/x/crypto,v0.21.0,0.45.0
+docs,Trivy,CVE-2025-22870,MEDIUM,4.4,CWE-115,golang.org/x/net,v0.23.0,0.36.0
+docs,Trivy,CVE-2025-22872,MEDIUM,6.5,N/A,golang.org/x/net,v0.23.0,0.38.0
+docs,Trivy,CVE-2025-22868,HIGH,7.5,CWE-1286,golang.org/x/oauth2,v0.2.0,0.27.0
+docs,Trivy,CVE-2025-27789,MEDIUM,6.2,CWE-1333,@babel/helpers,7.20.1,"7.26.10, 8.0.0-alpha.17"
+docs,Trivy,CVE-2026-22029,HIGH,8,CWE-79,@remix-run/router,1.3.0,1.23.2
+docs,Trivy,CVE-2024-39338,HIGH,7.5,CWE-918,axios,1.6.7,1.7.4
+docs,Trivy,CVE-2025-27152,HIGH,5.3,CWE-918,axios,1.6.7,"1.8.2, 0.30.0"
+docs,Trivy,CVE-2025-58754,HIGH,7.5,CWE-770,axios,1.6.7,"1.12.0, 0.30.2"
+docs,Trivy,CVE-2026-25639,HIGH,7.5,CWE-754,axios,1.6.7,"1.13.5, 0.30.3"
+docs,Trivy,CVE-2025-62718,MEDIUM,4.8,CWE-441,axios,1.6.7,"1.15.0, 0.31.0"
+docs,Trivy,CVE-2026-40175,MEDIUM,4.8,CWE-113,axios,1.6.7,"1.15.0, 0.31.0"
+docs,Trivy,CVE-2026-33750,MEDIUM,6.5,CWE-400,brace-expansion,1.1.11,"5.0.5, 3.0.2, 2.0.3, 1.1.13"
+docs,Trivy,CVE-2025-5889,LOW,3.1,CWE-400,brace-expansion,1.1.11,"2.0.2, 1.1.12, 3.0.1, 4.0.1"
+docs,Trivy,CVE-2026-33750,MEDIUM,6.5,CWE-400,brace-expansion,2.0.1,"5.0.5, 3.0.2, 2.0.3, 1.1.13"
+docs,Trivy,CVE-2025-5889,LOW,3.1,CWE-400,brace-expansion,2.0.1,"2.0.2, 1.1.12, 3.0.1, 4.0.1"
+docs,Trivy,CVE-2024-47764,LOW,3.7,CWE-74,cookie,0.6.0,0.7.0
+docs,Trivy,CVE-2024-21538,HIGH,7.5,CWE-1333,cross-spawn,7.0.3,"7.0.5, 6.0.6"
+docs,Trivy,GHSA-r4q5-vmmm-2653,MEDIUM,N/A,N/A,follow-redirects,1.15.6,1.16.0
+docs,Trivy,CVE-2025-7783,CRITICAL,5.4,CWE-330,form-data,4.0.0,"2.5.4, 3.0.4, 4.0.4"
+docs,Trivy,CVE-2026-33937,CRITICAL,9.8,CWE-94,handlebars,4.7.7,4.7.9
+docs,Trivy,CVE-2026-33938,HIGH,8.1,CWE-94,handlebars,4.7.7,4.7.9
+docs,Trivy,CVE-2026-33939,HIGH,7.5,CWE-754,handlebars,4.7.7,4.7.9
+docs,Trivy,CVE-2026-33940,HIGH,8.1,CWE-94,handlebars,4.7.7,4.7.9
+docs,Trivy,CVE-2026-33941,HIGH,8.3,CWE-79,handlebars,4.7.7,4.7.9
+docs,Trivy,CVE-2026-33916,MEDIUM,4.7,CWE-79,handlebars,4.7.7,4.7.9
+docs,Trivy,GHSA-7rx3-28cr-v5wh,MEDIUM,4.8,N/A,handlebars,4.7.7,4.7.9
+docs,Trivy,GHSA-442j-39wm-28r2,LOW,3.7,N/A,handlebars,4.7.7,4.7.9
+docs,Trivy,CVE-2025-64718,MEDIUM,5.3,CWE-1321,js-yaml,3.14.1,"4.1.1, 3.14.2"
+docs,Trivy,CVE-2024-4067,MEDIUM,5.3,CWE-1333,micromatch,4.0.5,4.0.8
+docs,Trivy,CVE-2026-26996,HIGH,7.5,CWE-1333,minimatch,3.1.2,"10.2.1, 9.0.6, 8.0.5, 7.4.7, 6.2.1, 5.1.7, 4.2.4, 3.1.3"
+docs,Trivy,CVE-2026-27903,HIGH,7.5,CWE-407,minimatch,3.1.2,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.3"
+docs,Trivy,CVE-2026-27904,HIGH,7.5,CWE-1333,minimatch,3.1.2,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.4"
+docs,Trivy,CVE-2026-26996,HIGH,7.5,CWE-1333,minimatch,5.1.6,"10.2.1, 9.0.6, 8.0.5, 7.4.7, 6.2.1, 5.1.7, 4.2.4, 3.1.3"
+docs,Trivy,CVE-2026-27903,HIGH,7.5,CWE-407,minimatch,5.1.6,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.3"
+docs,Trivy,CVE-2026-27904,HIGH,7.5,CWE-1333,minimatch,5.1.6,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.4"
+docs,Trivy,CVE-2024-55565,MEDIUM,4.3,CWE-835,nanoid,3.3.6,"5.0.9, 3.3.8"
+docs,Trivy,CVE-2025-29927,CRITICAL,9.1,CWE-285,next,13.5.4,"13.5.9, 14.2.25, 15.2.3, 12.3.5"
+docs,Trivy,CVE-2024-34351,HIGH,7.5,CWE-918,next,13.5.4,14.1.1
+docs,Trivy,CVE-2024-46982,HIGH,7.5,CWE-639,next,13.5.4,"13.5.7, 14.2.10"
+docs,Trivy,CVE-2024-51479,HIGH,7.5,CWE-285,next,13.5.4,14.2.15
+docs,Trivy,GHSA-5j59-xgg2-r9c4,HIGH,7.5,N/A,next,13.5.4,"14.2.35, 15.0.7, 15.1.11, 15.2.8, 15.3.8, 15.4.10, 15.5.9, 15.6.0-canary.60, 16.0.10, 16.1.0-canary.19"
+docs,Trivy,GHSA-h25m-26qc-wcjf,HIGH,7.5,N/A,next,13.5.4,"15.0.8, 15.1.12, 15.2.9, 15.3.9, 15.4.11, 15.5.10, 15.6.0-canary.61, 16.0.11, 16.1.5"
+docs,Trivy,GHSA-mwv6-3258-q52c,HIGH,7.5,N/A,next,13.5.4,"14.2.34, 15.0.6, 15.1.10, 15.2.7, 15.3.7, 15.4.9, 15.5.8, 15.6.0-canary.59, 16.0.9, 16.1.0-canary.17"
+docs,Trivy,GHSA-q4gf-8mx6-v5v3,HIGH,7.5,N/A,next,13.5.4,"15.5.15, 16.2.3"
+docs,Trivy,CVE-2024-47831,MEDIUM,5.9,CWE-674,next,13.5.4,14.2.7
+docs,Trivy,CVE-2024-56332,MEDIUM,5.3,CWE-770,next,13.5.4,"13.5.8, 14.2.21, 15.1.2"
+docs,Trivy,CVE-2025-55173,MEDIUM,4.3,CWE-20,next,13.5.4,"14.2.31, 15.4.5"
+docs,Trivy,CVE-2025-57752,MEDIUM,6.2,CWE-524,next,13.5.4,"14.2.31, 15.4.5"
+docs,Trivy,CVE-2025-57822,MEDIUM,6.5,CWE-918,next,13.5.4,"14.2.32, 15.4.7"
+docs,Trivy,CVE-2025-59471,MEDIUM,5.9,CWE-400,next,13.5.4,"15.5.10, 16.1.5"
+docs,Trivy,CVE-2026-27980,MEDIUM,7.5,CWE-400,next,13.5.4,"16.1.7, 15.5.14"
+docs,Trivy,CVE-2026-29057,MEDIUM,6.5,CWE-444,next,13.5.4,"16.1.7, 15.5.13"
+docs,Trivy,CVE-2025-32421,LOW,3.7,CWE-362,next,13.5.4,"14.2.24, 15.1.6"
+docs,Trivy,CVE-2025-48068,LOW,4.3,CWE-1385,next,13.5.4,"15.2.2, 14.2.30"
+docs,Trivy,CVE-2024-52798,HIGH,7.5,CWE-1333,path-to-regexp,0.1.10,0.1.12
+docs,Trivy,CVE-2026-4867,HIGH,7.5,CWE-1333,path-to-regexp,0.1.10,0.1.13
+docs,Trivy,CVE-2026-33671,HIGH,7.5,CWE-1333,picomatch,2.3.1,"4.0.4, 3.0.2, 2.3.2"
+docs,Trivy,CVE-2026-33672,MEDIUM,5.3,CWE-1321,picomatch,2.3.1,"4.0.4, 3.0.2, 2.3.2"
+docs,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,8.4.31,8.5.10
+docs,Trivy,CVE-2025-15284,MEDIUM,3.7,CWE-20,qs,6.13.0,6.14.1
+docs,Trivy,CVE-2026-2391,LOW,3.7,CWE-20,qs,6.13.0,6.14.2
+docs,Trivy,CVE-2025-68470,MEDIUM,6.5,CWE-601,react-router,6.7.0,"6.30.2, 7.9.6"
+docs,Trivy,CVE-2026-26958,LOW,3.7,CWE-665,filippo.io/edwards25519,v1.1.0,1.1.1
+docs,Trivy,CVE-2025-8556,LOW,3.7,CWE-1287,github.com/cloudflare/circl,v1.3.7,1.6.1
+docs,Trivy,CVE-2026-1229,LOW,9.8,CWE-682,github.com/cloudflare/circl,v1.3.7,1.6.3
+docs,Trivy,CVE-2025-15558,HIGH,8,CWE-427,github.com/docker/cli,v27.1.1+incompatible,29.2.0
+docs,Trivy,CVE-2026-34040,HIGH,8.8,CWE-288,github.com/docker/docker,v27.1.1+incompatible,29.3.1
+docs,Trivy,CVE-2026-33997,MEDIUM,6.8,CWE-193,github.com/docker/docker,v27.1.1+incompatible,29.3.1
+docs,Trivy,CVE-2025-54410,LOW,3.3,CWE-909,github.com/docker/docker,v27.1.1+incompatible,"25.0.13, 28.0.0"
+docs,Trivy,CVE-2025-30153,HIGH,7.5,CWE-409,github.com/getkin/kin-openapi,v0.128.0,0.131.0
+docs,Trivy,CVE-2026-34986,HIGH,7.5,CWE-248,github.com/go-jose/go-jose/v3,v3.0.3,3.0.5
+docs,Trivy,CVE-2025-27144,MEDIUM,7.5,CWE-770,github.com/go-jose/go-jose/v3,v3.0.3,3.0.4
+docs,Trivy,CVE-2026-34986,HIGH,7.5,CWE-248,github.com/go-jose/go-jose/v4,v4.0.2,4.1.4
+docs,Trivy,CVE-2025-27144,MEDIUM,7.5,CWE-770,github.com/go-jose/go-jose/v4,v4.0.2,4.0.5
+docs,Trivy,CVE-2025-11065,MEDIUM,5.3,CWE-209,github.com/go-viper/mapstructure/v2,v2.0.0,2.4.0
+docs,Trivy,GHSA-fv92-fjc5-jj9h,MEDIUM,5.3,N/A,github.com/go-viper/mapstructure/v2,v2.0.0,2.3.0
+docs,Trivy,CVE-2025-30204,HIGH,7.5,CWE-405,github.com/golang-jwt/jwt/v4,v4.5.1,4.5.2
+docs,Trivy,CVE-2025-30204,HIGH,7.5,CWE-405,github.com/golang-jwt/jwt/v5,v5.2.1,5.2.2
+docs,Trivy,CVE-2026-40890,HIGH,7.5,CWE-125,github.com/gomarkdown/markdown,v0.0.0-20240730141124-034f12af3bf6,0.0.0-20260411013819-759bbc3e3207
+docs,Trivy,CVE-2026-32286,HIGH,7.5,N/A,github.com/jackc/pgproto3/v2,v2.3.3,N/A
+docs,Trivy,GHSA-j88v-2chj-qfwx,LOW,N/A,N/A,github.com/jackc/pgx/v4,v4.18.3,N/A
+docs,Trivy,CVE-2026-33816,CRITICAL,9.8,N/A,github.com/jackc/pgx/v5,v5.6.0,5.9.0
+docs,Trivy,GHSA-j88v-2chj-qfwx,LOW,N/A,N/A,github.com/jackc/pgx/v5,v5.6.0,5.9.2
+docs,Trivy,CVE-2025-31133,HIGH,7.8,CWE-61,github.com/opencontainers/runc,v1.1.14,"1.2.8, 1.3.3, 1.4.0-rc.3"
+docs,Trivy,CVE-2025-52565,HIGH,7.5,CWE-61,github.com/opencontainers/runc,v1.1.14,"1.2.8, 1.3.3, 1.4.0-rc.3"
+docs,Trivy,CVE-2025-52881,HIGH,7.5,CWE-61,github.com/opencontainers/runc,v1.1.14,"1.2.8, 1.3.3, 1.4.0-rc.3"
+docs,Trivy,CVE-2026-33504,HIGH,7.2,CWE-89,github.com/ory/hydra/v2,v2.2.1-0.20241114124644-68aa16725f52,2.3.1-0.20260320110106-0b84568fffcc
+docs,Trivy,CVE-2026-33505,HIGH,7.2,CWE-89,github.com/ory/keto,v0.13.0-alpha.0.0.20241104201835-f92008cde66f,0.14.1-0.20260320140104-e4393662cd2e
+docs,Trivy,CVE-2026-33503,HIGH,7.2,CWE-89,github.com/ory/kratos,v1.3.1-0.20241108141345-f75bf140d283,1.3.1-0.20260320110106-9d7085948039
+docs,Trivy,CVE-2026-39882,MEDIUM,5.3,CWE-789,go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.28.0,1.43.0
+docs,Trivy,CVE-2026-24051,HIGH,7,CWE-426,go.opentelemetry.io/otel/sdk,v1.31.0,1.40.0
+docs,Trivy,CVE-2026-39883,HIGH,7,CWE-426,go.opentelemetry.io/otel/sdk,v1.31.0,1.43.0
+docs,Trivy,CVE-2024-45337,CRITICAL,9.1,N/A,golang.org/x/crypto,v0.28.0,0.31.0
+docs,Trivy,CVE-2025-22869,HIGH,7.5,CWE-770,golang.org/x/crypto,v0.28.0,0.35.0
+docs,Trivy,CVE-2025-47914,MEDIUM,5.3,CWE-125,golang.org/x/crypto,v0.28.0,0.45.0
+docs,Trivy,CVE-2025-58181,MEDIUM,5.3,CWE-770,golang.org/x/crypto,v0.28.0,0.45.0
+docs,Trivy,CVE-2025-22870,MEDIUM,4.4,CWE-115,golang.org/x/net,v0.30.0,0.36.0
+docs,Trivy,CVE-2025-22872,MEDIUM,6.5,N/A,golang.org/x/net,v0.30.0,0.38.0
+docs,Trivy,CVE-2025-22868,HIGH,7.5,CWE-1286,golang.org/x/oauth2,v0.24.0,0.27.0
+docs,Trivy,CVE-2026-33186,CRITICAL,9.1,CWE-285,google.golang.org/grpc,v1.67.1,1.79.3
+docs,Trivy,CVE-2026-4867,HIGH,7.5,CWE-1333,path-to-regexp,0.1.12,0.1.13
+docs,Trivy,CVE-2025-15284,MEDIUM,3.7,CWE-20,qs,6.14.0,6.14.1
+docs,Trivy,CVE-2026-2391,LOW,3.7,CWE-20,qs,6.14.0,6.14.2
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-f82v-jwr5-mffw,Critical,9.1,"{'cve': 'CVE-2025-29927', 'cwe': 'CWE-285', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,12.1.6,12.3.5
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-7gfc-8cq8-jh5f,High,7.5,"{'cve': 'CVE-2024-51479', 'cwe': 'CWE-285', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,12.1.6,14.2.15
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-72xf-g2v4-qvf3,Medium,6.5,"{'cve': 'CVE-2023-26136', 'cwe': 'CWE-1321', 'source': 'report@snyk.io', 'type': 'Secondary'}",tough-cookie,2.5.0,4.1.3
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-4342-x723-ch2f,Medium,6.5,"{'cve': 'CVE-2025-57822', 'cwe': 'CWE-918', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,12.1.6,14.2.32
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-g77x-44xx-532m,Medium,5.9,"{'cve': 'CVE-2024-47831', 'cwe': 'CWE-674', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,12.1.6,14.2.7
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-4g88-fppr-53pp,Critical,9.8,"{'cve': 'CVE-2019-10747', 'cwe': 'CWE-400', 'source': 'nvd@nist.gov', 'type': 'Primary'}",set-value,0.2.0,2.0.1
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-4g88-fppr-53pp,Critical,9.8,"{'cve': 'CVE-2019-10747', 'cwe': 'CWE-400', 'source': 'nvd@nist.gov', 'type': 'Primary'}",set-value,0.3.3,2.0.1
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-4g88-fppr-53pp,Critical,9.8,"{'cve': 'CVE-2019-10747', 'cwe': 'CWE-400', 'source': 'nvd@nist.gov', 'type': 'Primary'}",set-value,0.4.3,2.0.1
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-pjxw-22xf-6pwc,Critical,9.8,"{'cve': 'CVE-2018-16486', 'cwe': 'CWE-400', 'source': 'support@hackerone.com', 'type': 'Secondary'}",defaults-deep,0.2.4,N/A
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-fjxv-7rqg-78g4,Critical,9.4,"{'cve': 'CVE-2025-7783', 'cwe': 'CWE-330', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",form-data,2.3.3,2.5.4
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-4vjr-hfpp-2m7w,Medium,7.3,"{'cve': 'CVE-2025-3197', 'cwe': 'CWE-1321', 'source': 'report@snyk.io', 'type': 'Secondary'}",expand-object,0.4.2,N/A
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-p8p7-x288-28g6,Medium,6.1,"{'cve': 'CVE-2023-28155', 'cwe': 'CWE-918', 'source': 'nvd@nist.gov', 'type': 'Primary'}",request,2.88.2,N/A
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-jr5f-v2jv-69x6,High,7.7,"{'cve': 'CVE-2025-27152', 'cwe': 'CWE-918', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,0.21.4,0.30.0
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-jr5f-v2jv-69x6,High,7.7,"{'cve': 'CVE-2025-27152', 'cwe': 'CWE-918', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,0.26.1,0.30.0
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-grv7-fg5c-xmjg,High,7.5,"{'cve': 'CVE-2024-4068', 'cwe': 'CWE-1050', 'source': '596c5446-0ce5-4ba2-aa66-48b3b757a647', 'type': 'Secondary'}",braces,1.8.5,3.0.3
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-c59h-r6p8-q9wc,Low,N/A,N/A,next,12.1.6,13.4.20-canary.13
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-qpjv-v59x-3qc4,Low,3.7,"{'cve': 'CVE-2025-32421', 'cwe': 'CWE-362', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,12.1.6,14.2.24
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-7fh5-64p2-3v2j,Medium,5.3,"{'cve': 'CVE-2023-44270', 'cwe': 'CWE-74', 'source': 'nvd@nist.gov', 'type': 'Primary'}",postcss,5.2.18,8.4.31
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-7fh5-64p2-3v2j,Medium,5.3,"{'cve': 'CVE-2023-44270', 'cwe': 'CWE-74', 'source': 'nvd@nist.gov', 'type': 'Primary'}",postcss,6.0.23,8.4.31
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-7fh5-64p2-3v2j,Medium,5.3,"{'cve': 'CVE-2023-44270', 'cwe': 'CWE-74', 'source': 'nvd@nist.gov', 'type': 'Primary'}",postcss,7.0.39,8.4.31
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-7fh5-64p2-3v2j,Medium,5.3,"{'cve': 'CVE-2023-44270', 'cwe': 'CWE-74', 'source': 'nvd@nist.gov', 'type': 'Primary'}",postcss,8.3.11,8.4.31
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-7fh5-64p2-3v2j,Medium,5.3,"{'cve': 'CVE-2023-44270', 'cwe': 'CWE-74', 'source': 'nvd@nist.gov', 'type': 'Primary'}",postcss,8.4.5,8.4.31
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-xv57-4mr9-wg8v,Medium,4.3,"{'cve': 'CVE-2025-55173', 'cwe': 'CWE-20', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,12.1.6,14.2.31
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-67hx-6x53-jw92,Critical,9.3,"{'cve': 'CVE-2023-45133', 'cwe': 'CWE-184', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",@babel/traverse,7.17.3,7.23.2
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-wf5p-g6vw-rhxx,Medium,6.5,"{'cve': 'CVE-2023-45857', 'cwe': 'CWE-352', 'source': 'nvd@nist.gov', 'type': 'Primary'}",axios,0.21.4,0.28.0
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-wf5p-g6vw-rhxx,Medium,6.5,"{'cve': 'CVE-2023-45857', 'cwe': 'CWE-352', 'source': 'nvd@nist.gov', 'type': 'Primary'}",axios,0.26.1,0.28.0
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-952p-6rrq-rcjv,Medium,5.3,"{'cve': 'CVE-2024-4067', 'cwe': 'CWE-1333', 'source': '596c5446-0ce5-4ba2-aa66-48b3b757a647', 'type': 'Secondary'}",micromatch,2.3.11,4.0.8
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-p9pc-299p-vxgp,Medium,5.3,"{'cve': 'CVE-2020-7608', 'cwe': 'CWE-1321', 'source': 'nvd@nist.gov', 'type': 'Primary'}",yargs-parser,2.4.1,5.0.1
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-pxg6-pf52-xh8x,Low,N/A,"{'cve': 'CVE-2024-47764', 'cwe': 'CWE-74', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",cookie,0.4.2,0.7.0
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-4jqc-8m5r-9rpr,High,7.3,"{'cve': 'CVE-2021-23440', 'cwe': 'CWE-843', 'source': 'nvd@nist.gov', 'type': 'Primary'}",set-value,0.2.0,2.0.1
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-4jqc-8m5r-9rpr,High,7.3,"{'cve': 'CVE-2021-23440', 'cwe': 'CWE-843', 'source': 'nvd@nist.gov', 'type': 'Primary'}",set-value,0.3.3,2.0.1
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-4jqc-8m5r-9rpr,High,7.3,"{'cve': 'CVE-2021-23440', 'cwe': 'CWE-843', 'source': 'nvd@nist.gov', 'type': 'Primary'}",set-value,0.4.3,2.0.1
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-43fc-jf86-j433,High,7.5,"{'cve': 'CVE-2026-25639', 'cwe': 'CWE-754', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,0.21.4,0.30.3
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-43fc-jf86-j433,High,7.5,"{'cve': 'CVE-2026-25639', 'cwe': 'CWE-754', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,0.26.1,0.30.3
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-566m-qj78-rww5,Medium,5.3,"{'cve': 'CVE-2021-23382', 'cwe': 'CWE-1333', 'source': 'nvd@nist.gov', 'type': 'Primary'}",postcss,5.2.18,7.0.36
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-566m-qj78-rww5,Medium,5.3,"{'cve': 'CVE-2021-23382', 'cwe': 'CWE-1333', 'source': 'nvd@nist.gov', 'type': 'Primary'}",postcss,6.0.23,7.0.36
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-8g77-54rh-46hx,High,7.5,"{'cve': 'CVE-2025-25975', 'cwe': 'CWE-200', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",parse-git-config,1.1.1,N/A
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-r5fr-rjxr-66jc,High,8.1,"{'cve': 'CVE-2026-4800', 'cwe': 'CWE-94', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",lodash,4.17.21,4.18.0
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-g5qg-72qw-gw5v,Medium,6.2,"{'cve': 'CVE-2025-57752', 'cwe': 'CWE-524', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",next,12.1.6,14.2.31
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-6rw7-vpxm-498p,Medium,3.7,"{'cve': 'CVE-2025-15284', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.5.3,6.14.1
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-3v7f-55p6-f55p,Medium,5.3,"{'cve': 'CVE-2026-33672', 'cwe': 'CWE-1321', 'source': 'security-advisories@github.com', 'type': 'Primary'}",picomatch,2.3.1,2.3.2
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-7r86-cg39-jmmj,High,7.5,"{'cve': 'CVE-2026-27903', 'cwe': 'CWE-407', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,3.1.2,3.1.3
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-3ppc-4f35-3m26,High,8.7,"{'cve': 'CVE-2026-26996', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,3.1.2,3.1.3
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-23c5-xmqv-rm74,High,7.5,"{'cve': 'CVE-2026-27904', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,3.1.2,3.1.4
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-3p68-rc4w-qgx5,Medium,4.8,"{'cve': 'CVE-2025-62718', 'cwe': 'CWE-441', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,0.21.4,0.31.0
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-3p68-rc4w-qgx5,Medium,4.8,"{'cve': 'CVE-2025-62718', 'cwe': 'CWE-441', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,0.26.1,0.31.0
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-ggv3-7p47-pfv8,Medium,6.3,"{'cve': 'CVE-2026-29057', 'cwe': 'CWE-444', 'source': 'security-advisories@github.com', 'type': 'Primary'}",next,12.1.6,15.5.13
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-xxjr-mmjv-4gpg,Medium,6.5,"{'cve': 'CVE-2025-13465', 'cwe': 'CWE-1321', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",lodash,4.17.21,4.17.23
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,5.2.18,8.5.10
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,6.0.23,8.5.10
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,7.0.39,8.5.10
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.3.11,8.5.10
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.4.5,8.5.10
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-9g9p-9gw9-jx7f,Medium,5.9,"{'cve': 'CVE-2025-59471', 'cwe': 'CWE-400', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",next,12.1.6,15.5.10
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-c2c7-rcm5-vvqj,High,7.5,"{'cve': 'CVE-2026-33671', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",picomatch,2.3.1,2.3.2
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-fvcv-3m26-pcqx,Medium,4.8,"{'cve': 'CVE-2026-40175', 'cwe': 'CWE-113', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,0.21.4,0.31.0
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-fvcv-3m26-pcqx,Medium,4.8,"{'cve': 'CVE-2026-40175', 'cwe': 'CWE-113', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",axios,0.26.1,0.31.0
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-f23m-r3pf-42rh,Medium,6.5,"{'cve': 'CVE-2026-2950', 'cwe': 'CWE-1321', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",lodash,4.17.21,4.18.0
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-3x4c-7xq6-9pq8,Medium,6.9,"{'cve': 'CVE-2026-27980', 'cwe': 'CWE-400', 'source': 'security-advisories@github.com', 'type': 'Primary'}",next,12.1.6,15.5.14
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-f886-m6hf-6m8v,Medium,6.5,"{'cve': 'CVE-2026-33750', 'cwe': 'CWE-400', 'source': 'security-advisories@github.com', 'type': 'Primary'}",brace-expansion,1.1.12,1.1.13
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-2g4f-4pwh-qvx6,Medium,5.5,"{'cve': 'CVE-2025-69873', 'cwe': 'CWE-1333', 'source': 'cve@mitre.org', 'type': 'Secondary'}",ajv,6.12.6,6.14.0
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-r4q5-vmmm-2653,Medium,6.9,N/A,follow-redirects,1.15.11,1.16.0
+kratos-selfservice-ui-react-nextjs,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,3.4.0,14.0.0
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2023-45133,CRITICAL,9.4,CWE-184,@babel/traverse,7.17.3,"7.23.2, 8.0.0-alpha.4"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-69873,MEDIUM,7.5,CWE-1333,ajv,6.12.6,"8.18.0, 6.14.0"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-27152,HIGH,5.3,CWE-918,axios,0.21.4,"1.8.2, 0.30.0"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-25639,HIGH,7.5,CWE-754,axios,0.21.4,"1.13.5, 0.30.3"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2023-45857,MEDIUM,6.5,CWE-352,axios,0.21.4,"1.6.0, 0.28.0"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-62718,MEDIUM,4.8,CWE-441,axios,0.21.4,"1.15.0, 0.31.0"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-40175,MEDIUM,4.8,CWE-113,axios,0.21.4,"1.15.0, 0.31.0"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-27152,HIGH,5.3,CWE-918,axios,0.26.1,"1.8.2, 0.30.0"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-25639,HIGH,7.5,CWE-754,axios,0.26.1,"1.13.5, 0.30.3"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2023-45857,MEDIUM,6.5,CWE-352,axios,0.26.1,"1.6.0, 0.28.0"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-62718,MEDIUM,4.8,CWE-441,axios,0.26.1,"1.15.0, 0.31.0"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-40175,MEDIUM,4.8,CWE-113,axios,0.26.1,"1.15.0, 0.31.0"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-33750,MEDIUM,6.5,CWE-400,brace-expansion,1.1.12,"5.0.5, 3.0.2, 2.0.3, 1.1.13"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2024-4068,HIGH,7.5,CWE-1050,braces,1.8.5,3.0.3
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2024-47764,LOW,3.7,CWE-74,cookie,0.4.2,0.7.0
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2018-16486,MEDIUM,9.8,CWE-400,defaults-deep,0.2.4,N/A
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-3197,MEDIUM,7.3,CWE-1321,expand-object,0.4.2,N/A
+kratos-selfservice-ui-react-nextjs,Trivy,GHSA-r4q5-vmmm-2653,MEDIUM,N/A,N/A,follow-redirects,1.15.11,1.16.0
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-7783,CRITICAL,5.4,CWE-330,form-data,2.3.3,"2.5.4, 3.0.4, 4.0.4"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-4800,HIGH,8.1,CWE-94,lodash,4.17.21,4.18.0
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-13465,MEDIUM,6.5,CWE-1321,lodash,4.17.21,4.17.23
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-2950,MEDIUM,6.5,CWE-1321,lodash,4.17.21,4.18.0
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2024-4067,MEDIUM,5.3,CWE-1333,micromatch,2.3.11,4.0.8
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-26996,HIGH,7.5,CWE-1333,minimatch,3.1.2,"10.2.1, 9.0.6, 8.0.5, 7.4.7, 6.2.1, 5.1.7, 4.2.4, 3.1.3"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-27903,HIGH,7.5,CWE-407,minimatch,3.1.2,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.3"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-27904,HIGH,7.5,CWE-1333,minimatch,3.1.2,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.4"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-29927,CRITICAL,9.1,CWE-285,next,12.1.6,"13.5.9, 14.2.25, 15.2.3, 12.3.5"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2024-51479,HIGH,7.5,CWE-285,next,12.1.6,14.2.15
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2024-47831,MEDIUM,5.9,CWE-674,next,12.1.6,14.2.7
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-55173,MEDIUM,4.3,CWE-20,next,12.1.6,"14.2.31, 15.4.5"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-57752,MEDIUM,6.2,CWE-524,next,12.1.6,"14.2.31, 15.4.5"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-57822,MEDIUM,6.5,CWE-918,next,12.1.6,"14.2.32, 15.4.7"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-59471,MEDIUM,5.9,CWE-400,next,12.1.6,"15.5.10, 16.1.5"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-27980,MEDIUM,7.5,CWE-400,next,12.1.6,"16.1.7, 15.5.14"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-29057,MEDIUM,6.5,CWE-444,next,12.1.6,"16.1.7, 15.5.13"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2023-46298,LOW,7.5,N/A,next,12.1.6,13.4.20-canary.13
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-32421,LOW,3.7,CWE-362,next,12.1.6,"14.2.24, 15.1.6"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-25975,HIGH,7.5,CWE-200,parse-git-config,1.1.1,N/A
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-33671,HIGH,7.5,CWE-1333,picomatch,2.3.1,"4.0.4, 3.0.2, 2.3.2"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-33672,MEDIUM,5.3,CWE-1321,picomatch,2.3.1,"4.0.4, 3.0.2, 2.3.2"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2021-23382,MEDIUM,5.3,CWE-1333,postcss,5.2.18,"8.2.13, 7.0.36"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2023-44270,MEDIUM,5.3,CWE-74,postcss,5.2.18,8.4.31
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,5.2.18,8.5.10
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2021-23382,MEDIUM,5.3,CWE-1333,postcss,6.0.23,"8.2.13, 7.0.36"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2023-44270,MEDIUM,5.3,CWE-74,postcss,6.0.23,8.4.31
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,6.0.23,8.5.10
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2023-44270,MEDIUM,5.3,CWE-74,postcss,7.0.39,8.4.31
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,7.0.39,8.5.10
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2023-44270,MEDIUM,5.3,CWE-74,postcss,8.3.11,8.4.31
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,8.3.11,8.5.10
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2023-44270,MEDIUM,5.3,CWE-74,postcss,8.4.5,8.4.31
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,8.4.5,8.5.10
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2025-15284,MEDIUM,3.7,CWE-20,qs,6.5.3,6.14.1
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2023-28155,MEDIUM,6.1,CWE-918,request,2.88.2,N/A
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2019-10747,CRITICAL,9.8,CWE-400,set-value,0.2.0,"2.0.1, 3.0.1"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2021-23440,HIGH,7.3,CWE-843,set-value,0.2.0,"4.0.1, 2.0.1, 3.0.3"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2019-10747,CRITICAL,9.8,CWE-400,set-value,0.3.3,"2.0.1, 3.0.1"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2021-23440,HIGH,7.3,CWE-843,set-value,0.3.3,"4.0.1, 2.0.1, 3.0.3"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2019-10747,CRITICAL,9.8,CWE-400,set-value,0.4.3,"2.0.1, 3.0.1"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2021-23440,HIGH,7.3,CWE-843,set-value,0.4.3,"4.0.1, 2.0.1, 3.0.3"
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2023-26136,MEDIUM,6.5,CWE-1321,tough-cookie,2.5.0,4.1.3
+kratos-selfservice-ui-react-nextjs,Trivy,GHSA-w5hq-g745-h8pq,MEDIUM,N/A,N/A,uuid,3.4.0,14.0.0
+kratos-selfservice-ui-react-nextjs,Trivy,CVE-2020-7608,MEDIUM,5.3,CWE-1321,yargs-parser,2.4.1,"13.1.2, 15.0.1, 18.1.1, 5.0.1"
+mocksaml,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.4.31,8.5.10
+mocksaml,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,8.4.31,8.5.10
+herodot,Grype,GHSA-p77j-4mvh-x3m3,Critical,9.1,"{'cve': 'CVE-2026-33186', 'cwe': 'CWE-285', 'source': 'security-advisories@github.com', 'type': 'Primary'}",google.golang.org/grpc,v1.73.0,1.79.3
+herodot,Grype,GHSA-9h8m-3fm2-qjrq,High,7,"{'cve': 'CVE-2026-24051', 'cwe': 'CWE-426', 'source': 'security-advisories@github.com', 'type': 'Primary'}",go.opentelemetry.io/otel/sdk,v1.35.0,1.40.0
+herodot,Grype,GHSA-hfvc-g4fc-pqhx,High,7.3,"{'cve': 'CVE-2026-39883', 'cwe': 'CWE-426', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",go.opentelemetry.io/otel/sdk,v1.35.0,1.43.0
+herodot,Trivy,CVE-2026-33186,CRITICAL,9.1,CWE-285,google.golang.org/grpc,v1.73.0,1.79.3
+x,Grype,GHSA-pxq6-2prw-chj9,Medium,6.8,"{'cve': 'CVE-2026-33997', 'cwe': 'CWE-193', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.3.3+incompatible,N/A
+x,Grype,GHSA-x744-4wpc-v9h2,High,8.8,"{'cve': 'CVE-2026-34040', 'cwe': 'CWE-288', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.3.3+incompatible,N/A
+x,Grype,GHSA-j88v-2chj-qfwx,Low,2.3,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+x,Trivy,CVE-2026-34040,HIGH,8.8,CWE-288,github.com/docker/docker,v28.3.3+incompatible,29.3.1
+x,Trivy,CVE-2026-33997,MEDIUM,6.8,CWE-193,github.com/docker/docker,v28.3.3+incompatible,29.3.1
+x,Trivy,GHSA-j88v-2chj-qfwx,LOW,N/A,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+kratos-selfservice-ui-react-native,Grype,GHSA-c2qf-rxjj-qqgw,High,7.5,"{'cve': 'CVE-2022-25883', 'cwe': 'CWE-1333', 'source': 'report@snyk.io', 'type': 'Secondary'}",semver,7.3.2,7.5.2
+kratos-selfservice-ui-react-native,Grype,GHSA-4v9v-hfq4-rm2v,Medium,5.3,"{'cve': 'CVE-2025-30359', 'cwe': 'CWE-749', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",webpack-dev-server,4.15.2,5.2.1
+kratos-selfservice-ui-react-native,Grype,GHSA-v9p9-hfj2-hcw8,High,7.5,"{'cve': 'CVE-2026-2229', 'cwe': 'CWE-248', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",undici,6.23.0,6.24.0
+kratos-selfservice-ui-react-native,Grype,GHSA-f269-vfmq-vjvj,High,7.5,"{'cve': 'CVE-2026-1528', 'cwe': 'CWE-248', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",undici,6.23.0,6.24.0
+kratos-selfservice-ui-react-native,Grype,GHSA-9jgg-88mc-972h,Medium,6.5,"{'cve': 'CVE-2025-30360', 'cwe': 'CWE-346', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",webpack-dev-server,4.15.2,5.2.1
+kratos-selfservice-ui-react-native,Grype,GHSA-xpqw-6gx7-v673,High,7.5,"{'cve': 'CVE-2026-29074', 'cwe': 'CWE-776', 'source': 'security-advisories@github.com', 'type': 'Primary'}",svgo,2.8.0,2.8.1
+kratos-selfservice-ui-react-native,Grype,GHSA-wh4c-j3r5-mjhp,High,7.5,"{'cve': 'CVE-2026-34601', 'cwe': 'CWE-91', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",@xmldom/xmldom,0.7.13,0.8.12
+kratos-selfservice-ui-react-native,Grype,GHSA-wh4c-j3r5-mjhp,High,7.5,"{'cve': 'CVE-2026-34601', 'cwe': 'CWE-91', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",@xmldom/xmldom,0.8.11,0.8.12
+kratos-selfservice-ui-react-native,Grype,GHSA-r5fr-rjxr-66jc,High,8.1,"{'cve': 'CVE-2026-4800', 'cwe': 'CWE-94', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",lodash,4.17.23,4.18.0
+kratos-selfservice-ui-react-native,Grype,GHSA-3v7f-55p6-f55p,Medium,5.3,"{'cve': 'CVE-2026-33672', 'cwe': 'CWE-1321', 'source': 'security-advisories@github.com', 'type': 'Primary'}",picomatch,2.3.1,2.3.2
+kratos-selfservice-ui-react-native,Grype,GHSA-3v7f-55p6-f55p,Medium,5.3,"{'cve': 'CVE-2026-33672', 'cwe': 'CWE-1321', 'source': 'security-advisories@github.com', 'type': 'Primary'}",picomatch,3.0.1,3.0.2
+kratos-selfservice-ui-react-native,Grype,GHSA-48c2-rrv3-qjmp,Medium,4.3,"{'cve': 'CVE-2026-33532', 'cwe': 'CWE-674', 'source': 'security-advisories@github.com', 'type': 'Primary'}",yaml,1.10.2,1.10.3
+kratos-selfservice-ui-react-native,Grype,GHSA-7r86-cg39-jmmj,High,7.5,"{'cve': 'CVE-2026-27903', 'cwe': 'CWE-407', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,3.1.2,3.1.3
+kratos-selfservice-ui-react-native,Grype,GHSA-7r86-cg39-jmmj,High,7.5,"{'cve': 'CVE-2026-27903', 'cwe': 'CWE-407', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,9.0.5,9.0.7
+kratos-selfservice-ui-react-native,Grype,GHSA-3ppc-4f35-3m26,High,8.7,"{'cve': 'CVE-2026-26996', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,3.1.2,3.1.3
+kratos-selfservice-ui-react-native,Grype,GHSA-3ppc-4f35-3m26,High,8.7,"{'cve': 'CVE-2026-26996', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,9.0.5,9.0.6
+kratos-selfservice-ui-react-native,Grype,GHSA-23c5-xmqv-rm74,High,7.5,"{'cve': 'CVE-2026-27904', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,3.1.2,3.1.4
+kratos-selfservice-ui-react-native,Grype,GHSA-23c5-xmqv-rm74,High,7.5,"{'cve': 'CVE-2026-27904', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",minimatch,9.0.5,9.0.7
+kratos-selfservice-ui-react-native,Grype,GHSA-w7fw-mjwx-w883,Low,3.7,"{'cve': 'CVE-2026-2391', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.14.1,6.14.2
+kratos-selfservice-ui-react-native,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.4.49,8.5.10
+kratos-selfservice-ui-react-native,Grype,GHSA-qx2v-qp2m-jg93,Medium,6.1,"{'cve': 'CVE-2026-41305', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",postcss,8.5.6,8.5.10
+kratos-selfservice-ui-react-native,Grype,GHSA-vrm6-8vpv-qv8q,High,7.5,"{'cve': 'CVE-2026-1526', 'cwe': 'CWE-409', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",undici,6.23.0,6.24.0
+kratos-selfservice-ui-react-native,Grype,GHSA-c2c7-rcm5-vvqj,High,7.5,"{'cve': 'CVE-2026-33671', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",picomatch,2.3.1,2.3.2
+kratos-selfservice-ui-react-native,Grype,GHSA-c2c7-rcm5-vvqj,High,7.5,"{'cve': 'CVE-2026-33671', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Primary'}",picomatch,3.0.1,3.0.2
+kratos-selfservice-ui-react-native,Grype,GHSA-f23m-r3pf-42rh,Medium,6.5,"{'cve': 'CVE-2026-2950', 'cwe': 'CWE-1321', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",lodash,4.17.23,4.18.0
+kratos-selfservice-ui-react-native,Grype,GHSA-f886-m6hf-6m8v,Medium,6.5,"{'cve': 'CVE-2026-33750', 'cwe': 'CWE-400', 'source': 'security-advisories@github.com', 'type': 'Primary'}",brace-expansion,1.1.12,1.1.13
+kratos-selfservice-ui-react-native,Grype,GHSA-f886-m6hf-6m8v,Medium,6.5,"{'cve': 'CVE-2026-33750', 'cwe': 'CWE-400', 'source': 'security-advisories@github.com', 'type': 'Primary'}",brace-expansion,2.0.2,2.0.3
+kratos-selfservice-ui-react-native,Grype,GHSA-2mjp-6q6p-2qxm,Medium,6.5,"{'cve': 'CVE-2026-1525', 'cwe': 'CWE-444', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",undici,6.23.0,6.24.0
+kratos-selfservice-ui-react-native,Grype,GHSA-qj8w-gfj5-8c6v,Medium,5.9,"{'cve': 'CVE-2026-34043', 'cwe': 'CWE-400', 'source': 'security-advisories@github.com', 'type': 'Primary'}",serialize-javascript,6.0.2,7.0.5
+kratos-selfservice-ui-react-native,Grype,GHSA-2g4f-4pwh-qvx6,Medium,5.5,"{'cve': 'CVE-2025-69873', 'cwe': 'CWE-1333', 'source': 'cve@mitre.org', 'type': 'Secondary'}",ajv,6.12.6,6.14.0
+kratos-selfservice-ui-react-native,Grype,GHSA-2g4f-4pwh-qvx6,Medium,5.5,"{'cve': 'CVE-2025-69873', 'cwe': 'CWE-1333', 'source': 'cve@mitre.org', 'type': 'Secondary'}",ajv,8.17.1,8.18.0
+kratos-selfservice-ui-react-native,Grype,GHSA-4992-7rv2-5pvq,Medium,4.6,"{'cve': 'CVE-2026-1527', 'cwe': 'CWE-93', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",undici,6.23.0,6.24.0
+kratos-selfservice-ui-react-native,Grype,GHSA-38r7-794h-5758,Low,3.7,"{'cve': 'CVE-2025-68157', 'cwe': 'CWE-918', 'source': 'security-advisories@github.com', 'type': 'Primary'}",webpack,5.103.0,5.104.0
+kratos-selfservice-ui-react-native,Grype,GHSA-8fgc-7cc6-rx7x,Low,3.7,"{'cve': 'CVE-2025-68458', 'cwe': 'CWE-918', 'source': 'security-advisories@github.com', 'type': 'Primary'}",webpack,5.103.0,5.104.1
+kratos-selfservice-ui-react-native,Grype,GHSA-2v35-w6hq-6mfw,High,8.7,N/A,@xmldom/xmldom,0.7.13,0.8.13
+kratos-selfservice-ui-react-native,Grype,GHSA-f6ww-3ggp-fr8h,High,8.7,N/A,@xmldom/xmldom,0.7.13,0.8.13
+kratos-selfservice-ui-react-native,Grype,GHSA-j759-j44w-7fr8,High,8.7,N/A,@xmldom/xmldom,0.7.13,0.8.13
+kratos-selfservice-ui-react-native,Grype,GHSA-x6wf-f3px-wcqx,High,8.7,N/A,@xmldom/xmldom,0.7.13,0.8.13
+kratos-selfservice-ui-react-native,Grype,GHSA-2v35-w6hq-6mfw,High,8.7,N/A,@xmldom/xmldom,0.8.11,0.8.13
+kratos-selfservice-ui-react-native,Grype,GHSA-f6ww-3ggp-fr8h,High,8.7,N/A,@xmldom/xmldom,0.8.11,0.8.13
+kratos-selfservice-ui-react-native,Grype,GHSA-j759-j44w-7fr8,High,8.7,N/A,@xmldom/xmldom,0.8.11,0.8.13
+kratos-selfservice-ui-react-native,Grype,GHSA-x6wf-f3px-wcqx,High,8.7,N/A,@xmldom/xmldom,0.8.11,0.8.13
+kratos-selfservice-ui-react-native,Grype,GHSA-5c6j-r48x-rmvq,High,8.1,N/A,serialize-javascript,6.0.2,7.0.3
+kratos-selfservice-ui-react-native,Grype,GHSA-r4q5-vmmm-2653,Medium,6.9,N/A,follow-redirects,1.15.11,1.16.0
+kratos-selfservice-ui-react-native,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,7.0.3,14.0.0
+kratos-selfservice-ui-react-native,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,8.3.2,14.0.0
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-34601,HIGH,7.5,CWE-91,@xmldom/xmldom,0.7.13,"0.8.12, 0.9.9"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-41672,HIGH,N/A,N/A,@xmldom/xmldom,0.7.13,"0.8.13, 0.9.10"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-41673,HIGH,N/A,N/A,@xmldom/xmldom,0.7.13,"0.8.13, 0.9.10"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-41674,HIGH,N/A,N/A,@xmldom/xmldom,0.7.13,"0.8.13, 0.9.10"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-41675,HIGH,N/A,N/A,@xmldom/xmldom,0.7.13,"0.8.13, 0.9.10"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-34601,HIGH,7.5,CWE-91,@xmldom/xmldom,0.8.11,"0.8.12, 0.9.9"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-41672,HIGH,N/A,N/A,@xmldom/xmldom,0.8.11,"0.8.13, 0.9.10"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-41673,HIGH,N/A,N/A,@xmldom/xmldom,0.8.11,"0.8.13, 0.9.10"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-41674,HIGH,N/A,N/A,@xmldom/xmldom,0.8.11,"0.8.13, 0.9.10"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-41675,HIGH,N/A,N/A,@xmldom/xmldom,0.8.11,"0.8.13, 0.9.10"
+kratos-selfservice-ui-react-native,Trivy,CVE-2025-69873,MEDIUM,7.5,CWE-1333,ajv,6.12.6,"8.18.0, 6.14.0"
+kratos-selfservice-ui-react-native,Trivy,CVE-2025-69873,MEDIUM,7.5,CWE-1333,ajv,8.17.1,"8.18.0, 6.14.0"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-33750,MEDIUM,6.5,CWE-400,brace-expansion,1.1.12,"5.0.5, 3.0.2, 2.0.3, 1.1.13"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-33750,MEDIUM,6.5,CWE-400,brace-expansion,2.0.2,"5.0.5, 3.0.2, 2.0.3, 1.1.13"
+kratos-selfservice-ui-react-native,Trivy,GHSA-r4q5-vmmm-2653,MEDIUM,N/A,N/A,follow-redirects,1.15.11,1.16.0
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-4800,HIGH,8.1,CWE-94,lodash,4.17.23,4.18.0
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-2950,MEDIUM,6.5,CWE-1321,lodash,4.17.23,4.18.0
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-26996,HIGH,7.5,CWE-1333,minimatch,3.1.2,"10.2.1, 9.0.6, 8.0.5, 7.4.7, 6.2.1, 5.1.7, 4.2.4, 3.1.3"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-27903,HIGH,7.5,CWE-407,minimatch,3.1.2,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.3"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-27904,HIGH,7.5,CWE-1333,minimatch,3.1.2,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.4"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-26996,HIGH,7.5,CWE-1333,minimatch,9.0.5,"10.2.1, 9.0.6, 8.0.5, 7.4.7, 6.2.1, 5.1.7, 4.2.4, 3.1.3"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-27903,HIGH,7.5,CWE-407,minimatch,9.0.5,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.3"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-27904,HIGH,7.5,CWE-1333,minimatch,9.0.5,"10.2.3, 9.0.7, 8.0.6, 7.4.8, 6.2.2, 5.1.8, 4.2.5, 3.1.4"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-33671,HIGH,7.5,CWE-1333,picomatch,2.3.1,"4.0.4, 3.0.2, 2.3.2"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-33672,MEDIUM,5.3,CWE-1321,picomatch,2.3.1,"4.0.4, 3.0.2, 2.3.2"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-33671,HIGH,7.5,CWE-1333,picomatch,3.0.1,"4.0.4, 3.0.2, 2.3.2"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-33672,MEDIUM,5.3,CWE-1321,picomatch,3.0.1,"4.0.4, 3.0.2, 2.3.2"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,8.4.49,8.5.10
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-41305,MEDIUM,6.1,CWE-79,postcss,8.5.6,8.5.10
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-2391,LOW,3.7,CWE-20,qs,6.14.1,6.14.2
+kratos-selfservice-ui-react-native,Trivy,CVE-2022-25883,HIGH,7.5,CWE-1333,semver,7.3.2,"7.5.2, 6.3.1, 5.7.2"
+kratos-selfservice-ui-react-native,Trivy,GHSA-5c6j-r48x-rmvq,HIGH,8.1,N/A,serialize-javascript,6.0.2,7.0.3
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-34043,MEDIUM,5.9,CWE-400,serialize-javascript,6.0.2,7.0.5
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-29074,HIGH,7.5,CWE-776,svgo,2.8.0,"2.8.1, 3.3.3, 4.0.1"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-1526,HIGH,7.5,CWE-409,undici,6.23.0,"6.24.0, 7.24.0"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-1528,HIGH,7.5,CWE-248,undici,6.23.0,"6.24.0, 7.24.0"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-2229,HIGH,7.5,CWE-248,undici,6.23.0,"6.24.0, 7.24.0"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-1525,MEDIUM,6.5,CWE-444,undici,6.23.0,"6.24.0, 7.24.0"
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-1527,MEDIUM,4.6,CWE-93,undici,6.23.0,"6.24.0, 7.24.0"
+kratos-selfservice-ui-react-native,Trivy,GHSA-w5hq-g745-h8pq,MEDIUM,N/A,N/A,uuid,7.0.3,14.0.0
+kratos-selfservice-ui-react-native,Trivy,GHSA-w5hq-g745-h8pq,MEDIUM,N/A,N/A,uuid,8.3.2,14.0.0
+kratos-selfservice-ui-react-native,Trivy,CVE-2025-68157,LOW,3.7,CWE-918,webpack,5.103.0,5.104.0
+kratos-selfservice-ui-react-native,Trivy,CVE-2025-68458,LOW,3.7,CWE-918,webpack,5.103.0,5.104.1
+kratos-selfservice-ui-react-native,Trivy,CVE-2025-30359,MEDIUM,5.3,CWE-749,webpack-dev-server,4.15.2,5.2.1
+kratos-selfservice-ui-react-native,Trivy,CVE-2025-30360,MEDIUM,6.5,CWE-346,webpack-dev-server,4.15.2,5.2.1
+kratos-selfservice-ui-react-native,Trivy,CVE-2026-33532,MEDIUM,4.3,CWE-674,yaml,1.10.2,"2.8.3, 1.10.3"
+cli,Grype,GHSA-72xf-g2v4-qvf3,Medium,6.5,"{'cve': 'CVE-2023-26136', 'cwe': 'CWE-1321', 'source': 'report@snyk.io', 'type': 'Secondary'}",tough-cookie,2.5.0,4.1.3
+cli,Grype,GHSA-qwcr-r2fm-qrc7,High,7.5,"{'cve': 'CVE-2024-45590', 'cwe': 'CWE-405', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",body-parser,1.19.2,1.20.3
+cli,Grype,GHSA-p8p7-x288-28g6,Medium,6.1,"{'cve': 'CVE-2023-28155', 'cwe': 'CWE-918', 'source': 'nvd@nist.gov', 'type': 'Primary'}",request,2.88.2,N/A
+cli,Grype,GHSA-cm22-4g7w-348p,Low,5,"{'cve': 'CVE-2024-43800', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",serve-static,1.14.2,1.16.0
+cli,Grype,GHSA-rhx6-c78j-4q9w,High,7.5,"{'cve': 'CVE-2024-52798', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",path-to-regexp,0.1.7,0.1.12
+cli,Grype,GHSA-rv95-896h-c2vc,Medium,6.1,"{'cve': 'CVE-2024-29041', 'cwe': 'CWE-601', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",express,4.17.3,4.19.2
+cli,Grype,GHSA-pxg6-pf52-xh8x,Low,N/A,"{'cve': 'CVE-2024-47764', 'cwe': 'CWE-74', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",cookie,0.4.2,0.7.0
+cli,Grype,GHSA-m6fv-jmcg-4jfg,Low,5,"{'cve': 'CVE-2024-43799', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",send,0.17.2,0.19.0
+cli,Grype,GHSA-9jj7-4m8r-rfcm,Critical,9.8,N/A,github.com/jackc/pgx/v5,v5.7.5,5.9.0
+cli,Grype,GHSA-9wv6-86v2-598j,High,7.5,"{'cve': 'CVE-2024-45296', 'cwe': 'CWE-1333', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",path-to-regexp,0.1.7,0.1.10
+cli,Grype,GHSA-jqcq-xjh3-6g23,High,7.5,N/A,github.com/jackc/pgproto3/v2,v2.3.3,N/A
+cli,Grype,GHSA-qw6h-vgh9-j6wx,Low,5,"{'cve': 'CVE-2024-43796', 'cwe': 'CWE-79', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",express,4.17.3,4.20.0
+cli,Grype,GHSA-37ch-88jc-xwx2,High,7.5,"{'cve': 'CVE-2026-4867', 'cwe': 'CWE-1333', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",path-to-regexp,0.1.7,0.1.13
+cli,Grype,GHSA-mh2q-q3fh-2475,High,7.5,"{'cve': 'CVE-2026-29181', 'cwe': 'CWE-770', 'source': 'security-advisories@github.com', 'type': 'Primary'}",go.opentelemetry.io/otel,v1.40.0,1.41.0
+cli,Grype,GHSA-77fj-vx54-gvh7,High,7.5,"{'cve': 'CVE-2026-40890', 'cwe': 'CWE-125', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",github.com/gomarkdown/markdown,v0.0.0-20240730141124-034f12af3bf6,0.0.0-20260411013819-759bbc3e3207
+cli,Grype,GHSA-6rw7-vpxm-498p,Medium,3.7,"{'cve': 'CVE-2025-15284', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.5.3,6.14.1
+cli,Grype,GHSA-6rw7-vpxm-498p,Medium,3.7,"{'cve': 'CVE-2025-15284', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.9.7,6.14.1
+cli,Grype,GHSA-w7fw-mjwx-w883,Low,3.7,"{'cve': 'CVE-2026-2391', 'cwe': 'CWE-20', 'source': '7ffcee3d-2c14-4c3e-b844-86c6a321a158', 'type': 'Secondary'}",qs,6.9.7,6.14.2
+cli,Grype,GHSA-34x7-hfp2-rc4v,High,8.2,"{'cve': 'CVE-2026-24842', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.7
+cli,Grype,GHSA-78h2-9frx-2jm8,High,7.5,"{'cve': 'CVE-2026-34986', 'cwe': 'CWE-248', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/go-jose/go-jose/v3,v3.0.4,3.0.5
+cli,Grype,GHSA-78h2-9frx-2jm8,High,7.5,"{'cve': 'CVE-2026-34986', 'cwe': 'CWE-248', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/go-jose/go-jose/v4,v4.1.3,4.1.4
+cli,Grype,GHSA-pxq6-2prw-chj9,Medium,6.8,"{'cve': 'CVE-2026-33997', 'cwe': 'CWE-193', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.5.1+incompatible,N/A
+cli,Grype,GHSA-2g4f-4pwh-qvx6,Medium,5.5,"{'cve': 'CVE-2025-69873', 'cwe': 'CWE-1333', 'source': 'cve@mitre.org', 'type': 'Secondary'}",ajv,6.12.6,6.14.0
+cli,Grype,GHSA-x744-4wpc-v9h2,High,8.8,"{'cve': 'CVE-2026-34040', 'cwe': 'CWE-288', 'source': 'security-advisories@github.com', 'type': 'Primary'}",github.com/docker/docker,v28.5.1+incompatible,N/A
+cli,Grype,GHSA-r6q2-hw4h-h46w,High,8.8,"{'cve': 'CVE-2026-23950', 'cwe': 'CWE-176', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.4
+cli,Grype,GHSA-9ppj-qmqm-q256,High,8.2,"{'cve': 'CVE-2026-31802', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",tar,6.2.1,7.5.11
+cli,Grype,GHSA-hfvc-g4fc-pqhx,High,7.3,"{'cve': 'CVE-2026-39883', 'cwe': 'CWE-426', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",go.opentelemetry.io/otel/sdk,v1.40.0,1.43.0
+cli,Grype,GHSA-qffp-2rhf-9h96,High,8.2,"{'cve': 'CVE-2026-29786', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.10
+cli,Grype,GHSA-8qq5-rm4j-mr97,High,8.2,"{'cve': 'CVE-2026-23745', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.3
+cli,Grype,GHSA-83g3-92jg-28cx,High,7.1,"{'cve': 'CVE-2026-26960', 'cwe': 'CWE-22', 'source': 'security-advisories@github.com', 'type': 'Primary'}",tar,6.2.1,7.5.8
+cli,Grype,GHSA-w8rr-5gcm-pp58,Medium,5.3,"{'cve': 'CVE-2026-39882', 'cwe': 'CWE-789', 'source': 'security-advisories@github.com', 'type': 'Primary'}",go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.37.0,1.43.0
+cli,Grype,GHSA-w5hq-g745-h8pq,Medium,6.3,N/A,uuid,3.4.0,14.0.0
+cli,Grype,GHSA-j88v-2chj-qfwx,Low,2.3,N/A,github.com/jackc/pgx/v5,v5.7.5,5.9.2
+cli,Trivy,CVE-2024-45590,HIGH,7.5,CWE-405,body-parser,1.19.2,1.20.3
+cli,Trivy,CVE-2024-47764,LOW,3.7,CWE-74,cookie,0.4.2,0.7.0
+cli,Trivy,CVE-2024-29041,MEDIUM,6.1,CWE-601,express,4.17.3,"4.19.2, 5.0.0-beta.3"
+cli,Trivy,CVE-2024-43796,LOW,5,CWE-79,express,4.17.3,"4.20.0, 5.0.0"
+cli,Trivy,CVE-2024-45296,HIGH,7.5,CWE-1333,path-to-regexp,0.1.7,"1.9.0, 0.1.10, 8.0.0, 3.3.0, 6.3.0"
+cli,Trivy,CVE-2024-52798,HIGH,7.5,CWE-1333,path-to-regexp,0.1.7,0.1.12
+cli,Trivy,CVE-2026-4867,HIGH,7.5,CWE-1333,path-to-regexp,0.1.7,0.1.13
+cli,Trivy,CVE-2025-15284,MEDIUM,3.7,CWE-20,qs,6.9.7,6.14.1
+cli,Trivy,CVE-2026-2391,LOW,3.7,CWE-20,qs,6.9.7,6.14.2
+cli,Trivy,CVE-2024-43799,LOW,5,CWE-79,send,0.17.2,0.19.0
+cli,Trivy,CVE-2024-43800,LOW,5,CWE-79,serve-static,1.14.2,"1.16.0, 2.1.0"
+cli,Trivy,CVE-2026-34040,HIGH,8.8,CWE-288,github.com/docker/docker,v28.5.1+incompatible,29.3.1
+cli,Trivy,CVE-2026-33997,MEDIUM,6.8,CWE-193,github.com/docker/docker,v28.5.1+incompatible,29.3.1
+cli,Trivy,CVE-2026-34986,HIGH,7.5,CWE-248,github.com/go-jose/go-jose/v3,v3.0.4,3.0.5
+cli,Trivy,CVE-2026-34986,HIGH,7.5,CWE-248,github.com/go-jose/go-jose/v4,v4.1.3,4.1.4
+cli,Trivy,CVE-2026-40890,HIGH,7.5,CWE-125,github.com/gomarkdown/markdown,v0.0.0-20240730141124-034f12af3bf6,0.0.0-20260411013819-759bbc3e3207
+cli,Trivy,CVE-2026-32286,HIGH,7.5,N/A,github.com/jackc/pgproto3/v2,v2.3.3,N/A
+cli,Trivy,CVE-2026-33816,CRITICAL,9.8,N/A,github.com/jackc/pgx/v5,v5.7.5,5.9.0
+cli,Trivy,GHSA-j88v-2chj-qfwx,LOW,N/A,N/A,github.com/jackc/pgx/v5,v5.7.5,5.9.2
+cli,Trivy,CVE-2026-39882,MEDIUM,5.3,CWE-789,go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp,v1.37.0,1.43.0
+cli,Trivy,CVE-2026-39883,HIGH,7,CWE-426,go.opentelemetry.io/otel/sdk,v1.40.0,1.43.0
+cli,Trivy,CVE-2025-69873,MEDIUM,7.5,CWE-1333,ajv,6.12.6,"8.18.0, 6.14.0"
+cli,Trivy,CVE-2025-15284,MEDIUM,3.7,CWE-20,qs,6.5.3,6.14.1
+cli,Trivy,CVE-2023-28155,MEDIUM,6.1,CWE-918,request,2.88.2,N/A
+cli,Trivy,CVE-2026-23745,HIGH,6.1,CWE-22,tar,6.2.1,7.5.3
+cli,Trivy,CVE-2026-23950,HIGH,8.8,CWE-176,tar,6.2.1,7.5.4
+cli,Trivy,CVE-2026-24842,HIGH,8.2,CWE-22,tar,6.2.1,7.5.7
+cli,Trivy,CVE-2026-26960,HIGH,7.1,CWE-22,tar,6.2.1,7.5.8
+cli,Trivy,CVE-2026-29786,HIGH,6.3,CWE-22,tar,6.2.1,7.5.10
+cli,Trivy,CVE-2026-31802,HIGH,5.5,CWE-22,tar,6.2.1,7.5.11
+cli,Trivy,CVE-2023-26136,MEDIUM,6.5,CWE-1321,tough-cookie,2.5.0,4.1.3
+cli,Trivy,GHSA-w5hq-g745-h8pq,MEDIUM,N/A,N/A,uuid,3.4.0,14.0.0
+hydra-maester,Grype,GHSA-mh2q-q3fh-2475,High,7.5,"{'cve': 'CVE-2026-29181', 'cwe': 'CWE-770', 'source': 'security-advisories@github.com', 'type': 'Primary'}",go.opentelemetry.io/otel,v1.38.0,1.41.0
+hydra-maester,Grype,GHSA-9h8m-3fm2-qjrq,High,7,"{'cve': 'CVE-2026-24051', 'cwe': 'CWE-426', 'source': 'security-advisories@github.com', 'type': 'Primary'}",go.opentelemetry.io/otel/sdk,v1.38.0,1.40.0
+hydra-maester,Grype,GHSA-hfvc-g4fc-pqhx,High,7.3,"{'cve': 'CVE-2026-39883', 'cwe': 'CWE-426', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",go.opentelemetry.io/otel/sdk,v1.38.0,1.43.0
+client-go,Grype,CVE-2026-25679,High,7.5,"{'cve': 'CVE-2026-25679', 'cwe': 'CWE-425', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.25.8, 1.26.1"
+client-go,Grype,CVE-2025-61725,High,7.5,N/A,stdlib,go1.23.12,"1.24.8, 1.25.2"
+client-go,Grype,CVE-2025-61723,High,7.5,"{'cve': 'CVE-2025-61723', 'cwe': 'CWE-770', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.24.8, 1.25.2"
+client-go,Grype,CVE-2025-61726,High,7.5,"{'cve': 'CVE-2025-61726', 'cwe': 'CWE-770', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.24.12, 1.25.6"
+client-go,Grype,CVE-2025-58186,Medium,5.3,N/A,stdlib,go1.23.12,"1.24.8, 1.25.2"
+client-go,Grype,CVE-2025-61729,High,7.5,"{'cve': 'CVE-2025-61729', 'cwe': 'CWE-295', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.24.11, 1.25.5"
+client-go,Grype,CVE-2026-27143,Critical,9.8,"{'cve': 'CVE-2026-27143', 'cwe': 'NVD-CWE-Other', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.25.9, 1.26.2"
+client-go,Grype,CVE-2025-58185,Medium,5.3,"{'cve': 'CVE-2025-58185', 'cwe': 'CWE-770', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.24.8, 1.25.2"
+client-go,Grype,CVE-2025-68121,Critical,10,"{'cve': 'CVE-2025-68121', 'cwe': 'CWE-295', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",stdlib,go1.23.12,"1.24.13, 1.25.7, 1.26.0-rc.3"
+client-go,Grype,CVE-2025-58187,High,7.5,"{'cve': 'CVE-2025-58187', 'cwe': 'CWE-407', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.24.9, 1.25.3"
+client-go,Grype,CVE-2026-32281,High,7.5,"{'cve': 'CVE-2026-32281', 'cwe': 'CWE-295', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.25.9, 1.26.2"
+client-go,Grype,CVE-2026-32280,High,7.5,"{'cve': 'CVE-2026-32280', 'cwe': 'CWE-770', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",stdlib,go1.23.12,"1.25.9, 1.26.2"
+client-go,Grype,CVE-2026-32283,High,7.5,"{'cve': 'CVE-2026-32283', 'cwe': 'CWE-770', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.25.9, 1.26.2"
+client-go,Grype,CVE-2026-27140,High,8.8,"{'cve': 'CVE-2026-27140', 'cwe': 'CWE-863', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.25.9, 1.26.2"
+client-go,Grype,CVE-2025-47912,Medium,5.3,N/A,stdlib,go1.23.12,"1.24.8, 1.25.2"
+client-go,Grype,CVE-2025-61728,Medium,6.5,"{'cve': 'CVE-2025-61728', 'cwe': 'CWE-770', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.24.12, 1.25.6"
+client-go,Grype,CVE-2025-61724,Medium,5.3,"{'cve': 'CVE-2025-61724', 'cwe': 'CWE-770', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.24.8, 1.25.2"
+client-go,Grype,CVE-2025-58189,Medium,5.3,"{'cve': 'CVE-2025-58189', 'cwe': 'CWE-532', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.24.8, 1.25.2"
+client-go,Grype,CVE-2025-58183,Medium,4.3,N/A,stdlib,go1.23.12,"1.24.8, 1.25.2"
+client-go,Grype,CVE-2025-61731,High,7.8,N/A,stdlib,go1.23.12,"1.24.12, 1.25.6"
+client-go,Grype,CVE-2025-58188,High,7.5,"{'cve': 'CVE-2025-58188', 'cwe': 'CWE-295', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.24.8, 1.25.2"
+client-go,Grype,CVE-2025-61727,Medium,6.5,"{'cve': 'CVE-2025-61727', 'cwe': 'CWE-295', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.24.11, 1.25.5"
+client-go,Grype,CVE-2026-27142,Medium,6.1,"{'cve': 'CVE-2026-27142', 'cwe': 'CWE-79', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.25.8, 1.26.1"
+client-go,Grype,CVE-2025-61732,High,8.6,"{'cve': 'CVE-2025-61732', 'cwe': 'CWE-94', 'source': '134c704f-9b21-4f2e-91b3-4a467353bcc0', 'type': 'Secondary'}",stdlib,go1.23.12,"1.24.13, 1.25.7"
+client-go,Grype,CVE-2026-32289,Medium,6.1,"{'cve': 'CVE-2026-32289', 'cwe': 'CWE-79', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.25.9, 1.26.2"
+client-go,Grype,CVE-2025-61730,Medium,5.3,N/A,stdlib,go1.23.12,"1.24.12, 1.25.6"
+client-go,Grype,CVE-2026-32282,Medium,6.4,"{'cve': 'CVE-2026-32282', 'cwe': 'CWE-59', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.25.9, 1.26.2"
+client-go,Grype,CVE-2026-27144,High,7.1,"{'cve': 'CVE-2026-27144', 'cwe': 'CWE-843', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.25.9, 1.26.2"
+client-go,Grype,CVE-2026-32288,Medium,5.5,"{'cve': 'CVE-2026-32288', 'cwe': 'CWE-770', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.25.9, 1.26.2"
+client-go,Grype,CVE-2026-27139,Low,2.5,"{'cve': 'CVE-2026-27139', 'cwe': 'CWE-22', 'source': 'nvd@nist.gov', 'type': 'Primary'}",stdlib,go1.23.12,"1.25.8, 1.26.1"
+terraform-provider-ory,Grype,GHSA-9h8m-3fm2-qjrq,High,7,"{'cve': 'CVE-2026-24051', 'cwe': 'CWE-426', 'source': 'security-advisories@github.com', 'type': 'Primary'}",go.opentelemetry.io/otel/sdk,v1.39.0,1.40.0
+terraform-provider-ory,Grype,GHSA-hfvc-g4fc-pqhx,High,7.3,"{'cve': 'CVE-2026-39883', 'cwe': 'CWE-426', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",go.opentelemetry.io/otel/sdk,v1.39.0,1.43.0
+terraform-provider-ory,Grype,GHSA-2464-8j7c-4cjm,Medium,5.3,"{'cve': 'CVE-2025-11065', 'cwe': 'CWE-209', 'source': 'secalert@redhat.com', 'type': 'Secondary'}",github.com/go-viper/mapstructure/v2,v2.3.0,2.4.0
+client-java,Grype,GHSA-j288-q9x7-2f5v,Medium,6.5,"{'cve': 'CVE-2025-48924', 'cwe': 'CWE-674', 'source': 'security@apache.org', 'type': 'Secondary'}",commons-lang3,3.14.0,3.18.0
+client-java,Trivy,CVE-2025-52999,HIGH,7.5,CWE-121,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,2.15.0
+client-java,Trivy,GHSA-72hv-8253-57qq,MEDIUM,N/A,N/A,com.fasterxml.jackson.core:jackson-core,2.14.0-rc2,"2.21.1, 2.18.6"
+client-java,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio,3.2.0,"3.4.0, 1.17.6"
+client-java,Trivy,CVE-2023-3635,MEDIUM,5.9,CWE-195,com.squareup.okio:okio-jvm,3.2.0,3.4.0
+client-java,Trivy,CVE-2025-48924,MEDIUM,6.5,CWE-674,org.apache.commons:commons-lang3,3.14.0,3.18.0
+client-java,Trivy,CVE-2022-45688,HIGH,7.5,CWE-787,org.json:json,20140107,20230227
+client-java,Trivy,CVE-2023-5072,HIGH,7.5,CWE-770,org.json:json,20140107,20231013
+keto-playground,Grype,GHSA-r5fr-rjxr-66jc,High,8.1,"{'cve': 'CVE-2026-4800', 'cwe': 'CWE-94', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",lodash,4.17.23,4.18.0
+keto-playground,Grype,GHSA-f23m-r3pf-42rh,Medium,6.5,"{'cve': 'CVE-2026-2950', 'cwe': 'CWE-1321', 'source': 'ce714d77-add3-4f53-aff5-83d477b104bb', 'type': 'Secondary'}",lodash,4.17.23,4.18.0
+keto-playground,Trivy,CVE-2026-4800,HIGH,8.1,CWE-94,lodash,4.17.23,4.18.0
+keto-playground,Trivy,CVE-2026-2950,MEDIUM,6.5,CWE-1321,lodash,4.17.23,4.18.0
+pop,Grype,GHSA-hfvc-g4fc-pqhx,High,7.3,"{'cve': 'CVE-2026-39883', 'cwe': 'CWE-426', 'source': 'security-advisories@github.com', 'type': 'Secondary'}",go.opentelemetry.io/otel/sdk,v1.42.0,1.43.0
+pop,Grype,GHSA-j88v-2chj-qfwx,Low,2.3,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+pop,Trivy,GHSA-j88v-2chj-qfwx,LOW,N/A,N/A,github.com/jackc/pgx/v5,v5.9.1,5.9.2
+pop,Trivy,CVE-2026-39883,HIGH,7,CWE-426,go.opentelemetry.io/otel/sdk,v1.42.0,1.43.0

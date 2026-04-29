@@ -1,0 +1,293 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.70.0"
+  },
+  "ReportID": "019dd7d2-aeb7-7ae0-a305-8c2937473e7b",
+  "CreatedAt": "2026-04-29T02:00:01.97571474-04:00",
+  "ArtifactID": "sha256:1e57107741a8ec5ba6665a133b915d213527da755fed9d072cb9b8059b483b0e",
+  "ArtifactName": "/home/francisco/Documentos/practica_prueba/cloned_repos/saml20",
+  "ArtifactType": "repository",
+  "Metadata": {
+    "RepoURL": "https://github.com/ory/saml20.git",
+    "Branch": "main",
+    "Commit": "c1546d3b41afb961222f44ef718349ac8138bf33",
+    "CommitMsg": "chore(deps-dev): bump release-it from 20.0.0 to 20.0.1 (#1007)\n\nBumps [release-it](https://github.com/release-it/release-it) from 20.0.0 to 20.0.1.\n- [Release notes](https://github.com/release-it/release-it/releases)\n- [Changelog](https://github.com/release-it/release-it/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/release-it/release-it/compare/20.0.0...20.0.1)\n\n---\nupdated-dependencies:\n- dependency-name: release-it\n  dependency-version: 20.0.1\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] \u003csupport@github.com\u003e\nCo-authored-by: dependabot[bot] \u003c49699333+dependabot[bot]@users.noreply.github.com\u003e",
+    "Author": "dependabot[bot] \u003c49699333+dependabot[bot]@users.noreply.github.com\u003e",
+    "Committer": "GitHub \u003cnoreply@github.com\u003e"
+  },
+  "Results": [
+    {
+      "Target": "package-lock.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Packages": [
+        {
+          "ID": "@xmldom/xmldom@0.9.10",
+          "Name": "@xmldom/xmldom",
+          "Identifier": {
+            "PURL": "pkg:npm/%40xmldom/xmldom@0.9.10",
+            "UID": "81425ce65c69413a"
+          },
+          "Version": "0.9.10",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "Locations": [
+            {
+              "StartLine": 2160,
+              "EndLine": 2168
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "xml-crypto@6.1.2",
+          "Name": "xml-crypto",
+          "Identifier": {
+            "PURL": "pkg:npm/xml-crypto@6.1.2",
+            "UID": "3d8fff98fafde0d1"
+          },
+          "Version": "6.1.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "@xmldom/is-dom-node@1.0.1",
+            "@xmldom/xmldom@0.8.13",
+            "xpath@0.0.33"
+          ],
+          "Locations": [
+            {
+              "StartLine": 6721,
+              "EndLine": 6734
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "xml-encryption@4.0.0",
+          "Name": "xml-encryption",
+          "Identifier": {
+            "PURL": "pkg:npm/xml-encryption@4.0.0",
+            "UID": "1da5e195354063c2"
+          },
+          "Version": "4.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "@xmldom/xmldom@0.8.13",
+            "escape-html@1.0.3",
+            "xpath@0.0.32"
+          ],
+          "Locations": [
+            {
+              "StartLine": 6744,
+              "EndLine": 6754
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "xml2js@0.6.2",
+          "Name": "xml2js",
+          "Identifier": {
+            "PURL": "pkg:npm/xml2js@0.6.2",
+            "UID": "21d0ab498703b8a7"
+          },
+          "Version": "0.6.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "sax@1.4.1",
+            "xmlbuilder@11.0.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 6773,
+              "EndLine": 6785
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "xmlbuilder@15.1.1",
+          "Name": "xmlbuilder",
+          "Identifier": {
+            "PURL": "pkg:npm/xmlbuilder@15.1.1",
+            "UID": "8279cd3a4b24e8ae"
+          },
+          "Version": "15.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "Locations": [
+            {
+              "StartLine": 6795,
+              "EndLine": 6803
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@xmldom/is-dom-node@1.0.1",
+          "Name": "@xmldom/is-dom-node",
+          "Identifier": {
+            "PURL": "pkg:npm/%40xmldom/is-dom-node@1.0.1",
+            "UID": "301a55881cb05f30"
+          },
+          "Version": "1.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2151,
+              "EndLine": 2159
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@xmldom/xmldom@0.8.13",
+          "Name": "@xmldom/xmldom",
+          "Identifier": {
+            "PURL": "pkg:npm/%40xmldom/xmldom@0.8.13",
+            "UID": "c101f00894e29eb3"
+          },
+          "Version": "0.8.13",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 6735,
+              "EndLine": 6743
+            },
+            {
+              "StartLine": 6755,
+              "EndLine": 6763
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "escape-html@1.0.3",
+          "Name": "escape-html",
+          "Identifier": {
+            "PURL": "pkg:npm/escape-html@1.0.3",
+            "UID": "57e2d965f6841d4d"
+          },
+          "Version": "1.0.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 3023,
+              "EndLine": 3028
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "sax@1.4.1",
+          "Name": "sax",
+          "Identifier": {
+            "PURL": "pkg:npm/sax@1.4.1",
+            "UID": "4b53cf28f12a8d19"
+          },
+          "Version": "1.4.1",
+          "Licenses": [
+            "ISC"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 5856,
+              "EndLine": 5861
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "xmlbuilder@11.0.1",
+          "Name": "xmlbuilder",
+          "Identifier": {
+            "PURL": "pkg:npm/xmlbuilder@11.0.1",
+            "UID": "7071b25873fb61b0"
+          },
+          "Version": "11.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 6786,
+              "EndLine": 6794
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "xpath@0.0.32",
+          "Name": "xpath",
+          "Identifier": {
+            "PURL": "pkg:npm/xpath@0.0.32",
+            "UID": "c2190d8453cf96c3"
+          },
+          "Version": "0.0.32",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 6764,
+              "EndLine": 6772
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "xpath@0.0.33",
+          "Name": "xpath",
+          "Identifier": {
+            "PURL": "pkg:npm/xpath@0.0.33",
+            "UID": "9bebcfb91ed97402"
+          },
+          "Version": "0.0.33",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 6804,
+              "EndLine": 6812
+            }
+          ],
+          "AnalyzedBy": "npm"
+        }
+      ]
+    }
+  ]
+}

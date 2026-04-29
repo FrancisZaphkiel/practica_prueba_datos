@@ -1,0 +1,620 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.70.0"
+  },
+  "ReportID": "019dd7d2-cbbf-7475-b8ca-39261b736616",
+  "CreatedAt": "2026-04-29T02:00:09.407293811-04:00",
+  "ArtifactID": "sha256:2baf2261609e80c8f66282bd368ab8187dc64adc17ede30bc2ad0ef3fe8e6faa",
+  "ArtifactName": "/home/francisco/Documentos/practica_prueba/cloned_repos/client-ruby",
+  "ArtifactType": "repository",
+  "Metadata": {
+    "RepoURL": "https://github.com/ory/client-ruby.git",
+    "Branch": "master",
+    "Commit": "5466cfe32fe090ac320bafe9b4bd27887c4cff78",
+    "CommitMsg": "autogen: regenerate OpenAPI client for v1.22.37\n\nVersion: v1.22.37",
+    "Author": "aeneasr \u003c3372410+aeneasr@users.noreply.github.com\u003e",
+    "Committer": "aeneasr \u003c3372410+aeneasr@users.noreply.github.com\u003e"
+  },
+  "Results": [
+    {
+      "Target": "Gemfile.lock",
+      "Class": "lang-pkgs",
+      "Type": "bundler",
+      "Packages": [
+        {
+          "ID": "pry-byebug@3.12.0",
+          "Name": "pry-byebug",
+          "Identifier": {
+            "PURL": "pkg:gem/pry-byebug@3.12.0",
+            "UID": "f9d0337c5e1fce70"
+          },
+          "Version": "3.12.0",
+          "Relationship": "direct",
+          "DependsOn": [
+            "byebug@13.0.0",
+            "pry@0.16.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 31,
+              "EndLine": 31
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "psych@4.0.6",
+          "Name": "psych",
+          "Identifier": {
+            "PURL": "pkg:gem/psych@4.0.6",
+            "UID": "c2f3b5cdb2d4a528"
+          },
+          "Version": "4.0.6",
+          "Relationship": "direct",
+          "DependsOn": [
+            "stringio@3.2.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 34,
+              "EndLine": 34
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "rake@13.0.6",
+          "Name": "rake",
+          "Identifier": {
+            "PURL": "pkg:gem/rake@13.0.6",
+            "UID": "51772bb95bd9f1a6"
+          },
+          "Version": "13.0.6",
+          "Relationship": "direct",
+          "Locations": [
+            {
+              "StartLine": 38,
+              "EndLine": 38
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "rspec@3.13.2",
+          "Name": "rspec",
+          "Identifier": {
+            "PURL": "pkg:gem/rspec@3.13.2",
+            "UID": "f60d8f9722dd0690"
+          },
+          "Version": "3.13.2",
+          "Relationship": "direct",
+          "DependsOn": [
+            "rspec-core@3.13.6",
+            "rspec-expectations@3.13.5",
+            "rspec-mocks@3.13.8"
+          ],
+          "Locations": [
+            {
+              "StartLine": 41,
+              "EndLine": 41
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "rubocop@0.66.0",
+          "Name": "rubocop",
+          "Identifier": {
+            "PURL": "pkg:gem/rubocop@0.66.0",
+            "UID": "e83da3235d540701"
+          },
+          "Version": "0.66.0",
+          "Relationship": "direct",
+          "DependsOn": [
+            "jaro_winkler@1.5.6",
+            "parallel@1.28.0",
+            "parser@3.3.11.1",
+            "psych@4.0.6",
+            "rainbow@3.1.1",
+            "ruby-progressbar@1.13.0",
+            "unicode-display_width@1.5.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 54,
+              "EndLine": 54
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "ast@2.4.3",
+          "Name": "ast",
+          "Identifier": {
+            "PURL": "pkg:gem/ast@2.4.3",
+            "UID": "e8bbb2c8dee2ce71"
+          },
+          "Version": "2.4.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 10,
+              "EndLine": 10
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "byebug@13.0.0",
+          "Name": "byebug",
+          "Identifier": {
+            "PURL": "pkg:gem/byebug@13.0.0",
+            "UID": "64b5d757a77c282e"
+          },
+          "Version": "13.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "reline@0.6.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 11,
+              "EndLine": 11
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "coderay@1.1.3",
+          "Name": "coderay",
+          "Identifier": {
+            "PURL": "pkg:gem/coderay@1.1.3",
+            "UID": "f0839efa190e5f39"
+          },
+          "Version": "1.1.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 13,
+              "EndLine": 13
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "diff-lcs@1.6.2",
+          "Name": "diff-lcs",
+          "Identifier": {
+            "PURL": "pkg:gem/diff-lcs@1.6.2",
+            "UID": "3ab58a1329f11058"
+          },
+          "Version": "1.6.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 14,
+              "EndLine": 14
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "ethon@0.18.0",
+          "Name": "ethon",
+          "Identifier": {
+            "PURL": "pkg:gem/ethon@0.18.0",
+            "UID": "ac46deb22e74602"
+          },
+          "Version": "0.18.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "ffi@1.17.4",
+            "logger@1.7.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 15,
+              "EndLine": 15
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "ffi@1.17.4",
+          "Name": "ffi",
+          "Identifier": {
+            "PURL": "pkg:gem/ffi@1.17.4",
+            "UID": "57d05af17c832f16"
+          },
+          "Version": "1.17.4",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 18,
+              "EndLine": 18
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "io-console@0.8.2",
+          "Name": "io-console",
+          "Identifier": {
+            "PURL": "pkg:gem/io-console@0.8.2",
+            "UID": "e996b95200b5c7d0"
+          },
+          "Version": "0.8.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 19,
+              "EndLine": 19
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "jaro_winkler@1.5.6",
+          "Name": "jaro_winkler",
+          "Identifier": {
+            "PURL": "pkg:gem/jaro_winkler@1.5.6",
+            "UID": "62fdd5b83b99fa23"
+          },
+          "Version": "1.5.6",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 20,
+              "EndLine": 20
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "logger@1.7.0",
+          "Name": "logger",
+          "Identifier": {
+            "PURL": "pkg:gem/logger@1.7.0",
+            "UID": "f6aad83d4eaf77c7"
+          },
+          "Version": "1.7.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 21,
+              "EndLine": 21
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "method_source@1.1.0",
+          "Name": "method_source",
+          "Identifier": {
+            "PURL": "pkg:gem/method_source@1.1.0",
+            "UID": "4ad7d6493f2adc9a"
+          },
+          "Version": "1.1.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 22,
+              "EndLine": 22
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "ory-client@1.22.37",
+          "Name": "ory-client",
+          "Identifier": {
+            "PURL": "pkg:gem/ory-client@1.22.37",
+            "UID": "11c71608fac0f63f"
+          },
+          "Version": "1.22.37",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "typhoeus@1.6.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 4,
+              "EndLine": 4
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "parallel@1.28.0",
+          "Name": "parallel",
+          "Identifier": {
+            "PURL": "pkg:gem/parallel@1.28.0",
+            "UID": "b49f3653a87a0a1c"
+          },
+          "Version": "1.28.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 23,
+              "EndLine": 23
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "parser@3.3.11.1",
+          "Name": "parser",
+          "Identifier": {
+            "PURL": "pkg:gem/parser@3.3.11.1",
+            "UID": "1aa2054774849df2"
+          },
+          "Version": "3.3.11.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "ast@2.4.3",
+            "racc@1.8.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 24,
+              "EndLine": 24
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "pry@0.16.0",
+          "Name": "pry",
+          "Identifier": {
+            "PURL": "pkg:gem/pry@0.16.0",
+            "UID": "c7c8b5a5905d86b4"
+          },
+          "Version": "0.16.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "coderay@1.1.3",
+            "method_source@1.1.0",
+            "reline@0.6.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 27,
+              "EndLine": 27
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "racc@1.8.1",
+          "Name": "racc",
+          "Identifier": {
+            "PURL": "pkg:gem/racc@1.8.1",
+            "UID": "38dc0d2ac0961548"
+          },
+          "Version": "1.8.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 36,
+              "EndLine": 36
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "rainbow@3.1.1",
+          "Name": "rainbow",
+          "Identifier": {
+            "PURL": "pkg:gem/rainbow@3.1.1",
+            "UID": "bb6556702d0c505f"
+          },
+          "Version": "3.1.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 37,
+              "EndLine": 37
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "reline@0.6.3",
+          "Name": "reline",
+          "Identifier": {
+            "PURL": "pkg:gem/reline@0.6.3",
+            "UID": "f5546806eb555379"
+          },
+          "Version": "0.6.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "io-console@0.8.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 39,
+              "EndLine": 39
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "rspec-core@3.13.6",
+          "Name": "rspec-core",
+          "Identifier": {
+            "PURL": "pkg:gem/rspec-core@3.13.6",
+            "UID": "1befb94a996cad0b"
+          },
+          "Version": "3.13.6",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "rspec-support@3.13.7"
+          ],
+          "Locations": [
+            {
+              "StartLine": 45,
+              "EndLine": 45
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "rspec-expectations@3.13.5",
+          "Name": "rspec-expectations",
+          "Identifier": {
+            "PURL": "pkg:gem/rspec-expectations@3.13.5",
+            "UID": "1859b979610e2fea"
+          },
+          "Version": "3.13.5",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "diff-lcs@1.6.2",
+            "rspec-support@3.13.7"
+          ],
+          "Locations": [
+            {
+              "StartLine": 47,
+              "EndLine": 47
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "rspec-mocks@3.13.8",
+          "Name": "rspec-mocks",
+          "Identifier": {
+            "PURL": "pkg:gem/rspec-mocks@3.13.8",
+            "UID": "1868471ad9cfcff4"
+          },
+          "Version": "3.13.8",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "diff-lcs@1.6.2",
+            "rspec-support@3.13.7"
+          ],
+          "Locations": [
+            {
+              "StartLine": 50,
+              "EndLine": 50
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "rspec-support@3.13.7",
+          "Name": "rspec-support",
+          "Identifier": {
+            "PURL": "pkg:gem/rspec-support@3.13.7",
+            "UID": "4e6f387e19cd342f"
+          },
+          "Version": "3.13.7",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 53,
+              "EndLine": 53
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "ruby-progressbar@1.13.0",
+          "Name": "ruby-progressbar",
+          "Identifier": {
+            "PURL": "pkg:gem/ruby-progressbar@1.13.0",
+            "UID": "3b67017db5b8f1e0"
+          },
+          "Version": "1.13.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 62,
+              "EndLine": 62
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "stringio@3.2.0",
+          "Name": "stringio",
+          "Identifier": {
+            "PURL": "pkg:gem/stringio@3.2.0",
+            "UID": "f98ccd49c84207a6"
+          },
+          "Version": "3.2.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 63,
+              "EndLine": 63
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "typhoeus@1.6.0",
+          "Name": "typhoeus",
+          "Identifier": {
+            "PURL": "pkg:gem/typhoeus@1.6.0",
+            "UID": "1f46b1d9887462a8"
+          },
+          "Version": "1.6.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "ethon@0.18.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 64,
+              "EndLine": 64
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        },
+        {
+          "ID": "unicode-display_width@1.5.0",
+          "Name": "unicode-display_width",
+          "Identifier": {
+            "PURL": "pkg:gem/unicode-display_width@1.5.0",
+            "UID": "3a1a42834f5ef609"
+          },
+          "Version": "1.5.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 66,
+              "EndLine": 66
+            }
+          ],
+          "AnalyzedBy": "bundler"
+        }
+      ]
+    }
+  ]
+}

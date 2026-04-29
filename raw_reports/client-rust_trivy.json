@@ -1,0 +1,4907 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.70.0"
+  },
+  "ReportID": "019dd7d2-d516-73dd-9950-9577a1643022",
+  "CreatedAt": "2026-04-29T02:00:11.798254631-04:00",
+  "ArtifactID": "sha256:c9ef1e05ccaf4691e27cdd567c534ec0ffc0ce3e9af51b012fd4708c5a001f01",
+  "ArtifactName": "/home/francisco/Documentos/practica_prueba/cloned_repos/client-rust",
+  "ArtifactType": "repository",
+  "Metadata": {
+    "RepoURL": "https://github.com/ory/client-rust.git",
+    "Branch": "master",
+    "Commit": "8ba783ecde527af80532690775b50ed82b403efe",
+    "CommitMsg": "autogen: regenerate OpenAPI client for v1.22.37\n\nVersion: v1.22.37",
+    "Author": "aeneasr \u003c3372410+aeneasr@users.noreply.github.com\u003e",
+    "Committer": "aeneasr \u003c3372410+aeneasr@users.noreply.github.com\u003e"
+  },
+  "Results": [
+    {
+      "Target": "Cargo.lock",
+      "Class": "lang-pkgs",
+      "Type": "cargo",
+      "Packages": [
+        {
+          "ID": "ory-client@1.22.37",
+          "Name": "ory-client",
+          "Identifier": {
+            "PURL": "pkg:cargo/ory-client@1.22.37",
+            "UID": "b09f94fc316b9d45"
+          },
+          "Version": "1.22.37",
+          "Relationship": "root",
+          "DependsOn": [
+            "reqwest@0.12.28",
+            "serde@1.0.228",
+            "serde_json@1.0.149",
+            "serde_repr@0.1.20",
+            "serde_with@3.18.0",
+            "url@2.5.8",
+            "uuid@1.23.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 792,
+              "EndLine": 803
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "reqwest@0.12.28",
+          "Name": "reqwest",
+          "Identifier": {
+            "PURL": "pkg:cargo/reqwest@0.12.28",
+            "UID": "717f1a60441ec09b"
+          },
+          "Version": "0.12.28",
+          "Relationship": "direct",
+          "DependsOn": [
+            "base64@0.22.1",
+            "bytes@1.11.1",
+            "futures-core@0.3.32",
+            "futures-util@0.3.32",
+            "http-body-util@0.1.3",
+            "http-body@1.0.1",
+            "http@1.4.0",
+            "hyper-rustls@0.27.9",
+            "hyper-tls@0.6.0",
+            "hyper-util@0.1.20",
+            "hyper@1.9.0",
+            "js-sys@0.3.95",
+            "log@0.4.29",
+            "mime_guess@2.0.5",
+            "native-tls@0.2.18",
+            "percent-encoding@2.3.2",
+            "pin-project-lite@0.2.17",
+            "quinn@0.11.9",
+            "rustls-pki-types@1.14.1",
+            "rustls@0.23.39",
+            "serde@1.0.228",
+            "serde_json@1.0.149",
+            "serde_urlencoded@0.7.1",
+            "sync_wrapper@1.0.2",
+            "tokio-native-tls@0.3.1",
+            "tokio-rustls@0.26.4",
+            "tokio@1.52.1",
+            "tower-http@0.6.8",
+            "tower-service@0.3.3",
+            "tower@0.5.3",
+            "url@2.5.8",
+            "wasm-bindgen-futures@0.4.68",
+            "wasm-bindgen@0.2.118",
+            "web-sys@0.3.95",
+            "webpki-roots@1.0.7"
+          ],
+          "Locations": [
+            {
+              "StartLine": 991,
+              "EndLine": 1032
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "serde@1.0.228",
+          "Name": "serde",
+          "Identifier": {
+            "PURL": "pkg:cargo/serde@1.0.228",
+            "UID": "a452600b3199d70e"
+          },
+          "Version": "1.0.228",
+          "Relationship": "direct",
+          "DependsOn": [
+            "serde_core@1.0.228",
+            "serde_derive@1.0.228"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1176,
+              "EndLine": 1184
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "serde_json@1.0.149",
+          "Name": "serde_json",
+          "Identifier": {
+            "PURL": "pkg:cargo/serde_json@1.0.149",
+            "UID": "5712c89d23493866"
+          },
+          "Version": "1.0.149",
+          "Relationship": "direct",
+          "DependsOn": [
+            "itoa@1.0.18",
+            "memchr@2.8.0",
+            "serde@1.0.228",
+            "serde_core@1.0.228",
+            "zmij@1.0.21"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1206,
+              "EndLine": 1217
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "serde_repr@0.1.20",
+          "Name": "serde_repr",
+          "Identifier": {
+            "PURL": "pkg:cargo/serde_repr@0.1.20",
+            "UID": "9d469e5963ddcad1"
+          },
+          "Version": "0.1.20",
+          "Relationship": "direct",
+          "DependsOn": [
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1219,
+              "EndLine": 1228
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "serde_with@3.18.0",
+          "Name": "serde_with",
+          "Identifier": {
+            "PURL": "pkg:cargo/serde_with@3.18.0",
+            "UID": "dba6b244585af6bc"
+          },
+          "Version": "3.18.0",
+          "Relationship": "direct",
+          "DependsOn": [
+            "base64@0.22.1",
+            "chrono@0.4.44",
+            "hex@0.4.3",
+            "indexmap@1.9.3",
+            "indexmap@2.14.0",
+            "schemars@0.9.0",
+            "schemars@1.2.1",
+            "serde_core@1.0.228",
+            "serde_json@1.0.149",
+            "serde_with_macros@3.18.0",
+            "time@0.3.47"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1242,
+              "EndLine": 1259
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "url@2.5.8",
+          "Name": "url",
+          "Identifier": {
+            "PURL": "pkg:cargo/url@2.5.8",
+            "UID": "4acf749fd19fb68b"
+          },
+          "Version": "2.5.8",
+          "Relationship": "direct",
+          "DependsOn": [
+            "form_urlencoded@1.2.2",
+            "idna@1.1.0",
+            "percent-encoding@2.3.2",
+            "serde@1.0.228"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1567,
+              "EndLine": 1577
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "uuid@1.23.1",
+          "Name": "uuid",
+          "Identifier": {
+            "PURL": "pkg:cargo/uuid@1.23.1",
+            "UID": "a250f7029113be50"
+          },
+          "Version": "1.23.1",
+          "Relationship": "direct",
+          "DependsOn": [
+            "getrandom@0.4.2",
+            "js-sys@0.3.95",
+            "serde_core@1.0.228",
+            "wasm-bindgen@0.2.118"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1585,
+              "EndLine": 1595
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "android_system_properties@0.1.5",
+          "Name": "android_system_properties",
+          "Identifier": {
+            "PURL": "pkg:cargo/android_system_properties@0.1.5",
+            "UID": "11da76cf476a9fba"
+          },
+          "Version": "0.1.5",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "libc@0.2.186"
+          ],
+          "Locations": [
+            {
+              "StartLine": 5,
+              "EndLine": 12
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "anyhow@1.0.102",
+          "Name": "anyhow",
+          "Identifier": {
+            "PURL": "pkg:cargo/anyhow@1.0.102",
+            "UID": "ae05a53d3538b140"
+          },
+          "Version": "1.0.102",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 14,
+              "EndLine": 18
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "atomic-waker@1.1.2",
+          "Name": "atomic-waker",
+          "Identifier": {
+            "PURL": "pkg:cargo/atomic-waker@1.1.2",
+            "UID": "c598e9e559a80977"
+          },
+          "Version": "1.1.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 20,
+              "EndLine": 24
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "autocfg@1.5.0",
+          "Name": "autocfg",
+          "Identifier": {
+            "PURL": "pkg:cargo/autocfg@1.5.0",
+            "UID": "6e04c9c813b72e81"
+          },
+          "Version": "1.5.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 26,
+              "EndLine": 30
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "base64@0.22.1",
+          "Name": "base64",
+          "Identifier": {
+            "PURL": "pkg:cargo/base64@0.22.1",
+            "UID": "beda733e912731b5"
+          },
+          "Version": "0.22.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 32,
+              "EndLine": 36
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "bitflags@2.11.1",
+          "Name": "bitflags",
+          "Identifier": {
+            "PURL": "pkg:cargo/bitflags@2.11.1",
+            "UID": "dc97155e6a2aa5be"
+          },
+          "Version": "2.11.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 38,
+              "EndLine": 42
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "bumpalo@3.20.2",
+          "Name": "bumpalo",
+          "Identifier": {
+            "PURL": "pkg:cargo/bumpalo@3.20.2",
+            "UID": "afca753db9812ce9"
+          },
+          "Version": "3.20.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 44,
+              "EndLine": 48
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "bytes@1.11.1",
+          "Name": "bytes",
+          "Identifier": {
+            "PURL": "pkg:cargo/bytes@1.11.1",
+            "UID": "6dce1953c7214725"
+          },
+          "Version": "1.11.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 50,
+              "EndLine": 54
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "cc@1.2.61",
+          "Name": "cc",
+          "Identifier": {
+            "PURL": "pkg:cargo/cc@1.2.61",
+            "UID": "c1b170fe4122fdb6"
+          },
+          "Version": "1.2.61",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "find-msvc-tools@0.1.9",
+            "shlex@1.3.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 56,
+              "EndLine": 64
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "cfg-if@1.0.4",
+          "Name": "cfg-if",
+          "Identifier": {
+            "PURL": "pkg:cargo/cfg-if@1.0.4",
+            "UID": "436b9bedebd401ce"
+          },
+          "Version": "1.0.4",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 66,
+              "EndLine": 70
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "cfg_aliases@0.2.1",
+          "Name": "cfg_aliases",
+          "Identifier": {
+            "PURL": "pkg:cargo/cfg_aliases@0.2.1",
+            "UID": "226699251ee1e045"
+          },
+          "Version": "0.2.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 72,
+              "EndLine": 76
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "chrono@0.4.44",
+          "Name": "chrono",
+          "Identifier": {
+            "PURL": "pkg:cargo/chrono@0.4.44",
+            "UID": "b7b14896b835ba23"
+          },
+          "Version": "0.4.44",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "iana-time-zone@0.1.65",
+            "num-traits@0.2.19",
+            "serde@1.0.228",
+            "windows-link@0.2.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 78,
+              "EndLine": 88
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "core-foundation@0.10.1",
+          "Name": "core-foundation",
+          "Identifier": {
+            "PURL": "pkg:cargo/core-foundation@0.10.1",
+            "UID": "c8697905cf03ce7a"
+          },
+          "Version": "0.10.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "core-foundation-sys@0.8.7",
+            "libc@0.2.186"
+          ],
+          "Locations": [
+            {
+              "StartLine": 90,
+              "EndLine": 98
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "core-foundation-sys@0.8.7",
+          "Name": "core-foundation-sys",
+          "Identifier": {
+            "PURL": "pkg:cargo/core-foundation-sys@0.8.7",
+            "UID": "7b744316033ad9a7"
+          },
+          "Version": "0.8.7",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 100,
+              "EndLine": 104
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "darling@0.23.0",
+          "Name": "darling",
+          "Identifier": {
+            "PURL": "pkg:cargo/darling@0.23.0",
+            "UID": "e8d19c25da11fd59"
+          },
+          "Version": "0.23.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "darling_core@0.23.0",
+            "darling_macro@0.23.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 106,
+              "EndLine": 114
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "darling_core@0.23.0",
+          "Name": "darling_core",
+          "Identifier": {
+            "PURL": "pkg:cargo/darling_core@0.23.0",
+            "UID": "fc74321b8473214b"
+          },
+          "Version": "0.23.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "ident_case@1.0.1",
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "strsim@0.11.1",
+            "syn@2.0.117"
+          ],
+          "Locations": [
+            {
+              "StartLine": 116,
+              "EndLine": 127
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "darling_macro@0.23.0",
+          "Name": "darling_macro",
+          "Identifier": {
+            "PURL": "pkg:cargo/darling_macro@0.23.0",
+            "UID": "60298d8464430a1f"
+          },
+          "Version": "0.23.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "darling_core@0.23.0",
+            "quote@1.0.45",
+            "syn@2.0.117"
+          ],
+          "Locations": [
+            {
+              "StartLine": 129,
+              "EndLine": 138
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "deranged@0.5.8",
+          "Name": "deranged",
+          "Identifier": {
+            "PURL": "pkg:cargo/deranged@0.5.8",
+            "UID": "48247aeaab801a86"
+          },
+          "Version": "0.5.8",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "powerfmt@0.2.0",
+            "serde_core@1.0.228"
+          ],
+          "Locations": [
+            {
+              "StartLine": 140,
+              "EndLine": 148
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "displaydoc@0.2.5",
+          "Name": "displaydoc",
+          "Identifier": {
+            "PURL": "pkg:cargo/displaydoc@0.2.5",
+            "UID": "8f51860d85d6ae93"
+          },
+          "Version": "0.2.5",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117"
+          ],
+          "Locations": [
+            {
+              "StartLine": 150,
+              "EndLine": 159
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "dyn-clone@1.0.20",
+          "Name": "dyn-clone",
+          "Identifier": {
+            "PURL": "pkg:cargo/dyn-clone@1.0.20",
+            "UID": "28542aa9c0e895ab"
+          },
+          "Version": "1.0.20",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 161,
+              "EndLine": 165
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "equivalent@1.0.2",
+          "Name": "equivalent",
+          "Identifier": {
+            "PURL": "pkg:cargo/equivalent@1.0.2",
+            "UID": "e19c7e77d757aff2"
+          },
+          "Version": "1.0.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 167,
+              "EndLine": 171
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "errno@0.3.14",
+          "Name": "errno",
+          "Identifier": {
+            "PURL": "pkg:cargo/errno@0.3.14",
+            "UID": "4100f32857b54624"
+          },
+          "Version": "0.3.14",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "libc@0.2.186",
+            "windows-sys@0.61.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 173,
+              "EndLine": 181
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "fastrand@2.4.1",
+          "Name": "fastrand",
+          "Identifier": {
+            "PURL": "pkg:cargo/fastrand@2.4.1",
+            "UID": "63541ed8b92d9b0c"
+          },
+          "Version": "2.4.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 183,
+              "EndLine": 187
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "find-msvc-tools@0.1.9",
+          "Name": "find-msvc-tools",
+          "Identifier": {
+            "PURL": "pkg:cargo/find-msvc-tools@0.1.9",
+            "UID": "9aa2450db13ca65"
+          },
+          "Version": "0.1.9",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 189,
+              "EndLine": 193
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "foldhash@0.1.5",
+          "Name": "foldhash",
+          "Identifier": {
+            "PURL": "pkg:cargo/foldhash@0.1.5",
+            "UID": "cdf670351169ce18"
+          },
+          "Version": "0.1.5",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 195,
+              "EndLine": 199
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "foreign-types@0.3.2",
+          "Name": "foreign-types",
+          "Identifier": {
+            "PURL": "pkg:cargo/foreign-types@0.3.2",
+            "UID": "d19c5e03adb2f76a"
+          },
+          "Version": "0.3.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "foreign-types-shared@0.1.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 201,
+              "EndLine": 208
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "foreign-types-shared@0.1.1",
+          "Name": "foreign-types-shared",
+          "Identifier": {
+            "PURL": "pkg:cargo/foreign-types-shared@0.1.1",
+            "UID": "344c26954bf5c31e"
+          },
+          "Version": "0.1.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 210,
+              "EndLine": 214
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "form_urlencoded@1.2.2",
+          "Name": "form_urlencoded",
+          "Identifier": {
+            "PURL": "pkg:cargo/form_urlencoded@1.2.2",
+            "UID": "657c6f4641206a04"
+          },
+          "Version": "1.2.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "percent-encoding@2.3.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 216,
+              "EndLine": 223
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "futures-channel@0.3.32",
+          "Name": "futures-channel",
+          "Identifier": {
+            "PURL": "pkg:cargo/futures-channel@0.3.32",
+            "UID": "74f71b32c8f60f01"
+          },
+          "Version": "0.3.32",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "futures-core@0.3.32"
+          ],
+          "Locations": [
+            {
+              "StartLine": 225,
+              "EndLine": 232
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "futures-core@0.3.32",
+          "Name": "futures-core",
+          "Identifier": {
+            "PURL": "pkg:cargo/futures-core@0.3.32",
+            "UID": "867177132630ceeb"
+          },
+          "Version": "0.3.32",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 234,
+              "EndLine": 238
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "futures-task@0.3.32",
+          "Name": "futures-task",
+          "Identifier": {
+            "PURL": "pkg:cargo/futures-task@0.3.32",
+            "UID": "23d3e08308f549e1"
+          },
+          "Version": "0.3.32",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 240,
+              "EndLine": 244
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "futures-util@0.3.32",
+          "Name": "futures-util",
+          "Identifier": {
+            "PURL": "pkg:cargo/futures-util@0.3.32",
+            "UID": "5c9a740e89f5e89e"
+          },
+          "Version": "0.3.32",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "futures-core@0.3.32",
+            "futures-task@0.3.32",
+            "pin-project-lite@0.2.17",
+            "slab@0.4.12"
+          ],
+          "Locations": [
+            {
+              "StartLine": 246,
+              "EndLine": 256
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "getrandom@0.2.17",
+          "Name": "getrandom",
+          "Identifier": {
+            "PURL": "pkg:cargo/getrandom@0.2.17",
+            "UID": "daa275b1cc73d7d2"
+          },
+          "Version": "0.2.17",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "cfg-if@1.0.4",
+            "js-sys@0.3.95",
+            "libc@0.2.186",
+            "wasi@0.11.1+wasi-snapshot-preview1",
+            "wasm-bindgen@0.2.118"
+          ],
+          "Locations": [
+            {
+              "StartLine": 258,
+              "EndLine": 269
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "getrandom@0.3.4",
+          "Name": "getrandom",
+          "Identifier": {
+            "PURL": "pkg:cargo/getrandom@0.3.4",
+            "UID": "350349581acc8dc4"
+          },
+          "Version": "0.3.4",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "cfg-if@1.0.4",
+            "js-sys@0.3.95",
+            "libc@0.2.186",
+            "r-efi@5.3.0",
+            "wasip2@1.0.3+wasi-0.2.9",
+            "wasm-bindgen@0.2.118"
+          ],
+          "Locations": [
+            {
+              "StartLine": 271,
+              "EndLine": 283
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "getrandom@0.4.2",
+          "Name": "getrandom",
+          "Identifier": {
+            "PURL": "pkg:cargo/getrandom@0.4.2",
+            "UID": "1ed68b730b046e80"
+          },
+          "Version": "0.4.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "cfg-if@1.0.4",
+            "libc@0.2.186",
+            "r-efi@6.0.0",
+            "wasip2@1.0.3+wasi-0.2.9",
+            "wasip3@0.4.0+wasi-0.3.0-rc-2026-01-06"
+          ],
+          "Locations": [
+            {
+              "StartLine": 285,
+              "EndLine": 296
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "hashbrown@0.12.3",
+          "Name": "hashbrown",
+          "Identifier": {
+            "PURL": "pkg:cargo/hashbrown@0.12.3",
+            "UID": "cf7b839797bfdf4a"
+          },
+          "Version": "0.12.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 298,
+              "EndLine": 302
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "hashbrown@0.15.5",
+          "Name": "hashbrown",
+          "Identifier": {
+            "PURL": "pkg:cargo/hashbrown@0.15.5",
+            "UID": "3f41a3e860a19e98"
+          },
+          "Version": "0.15.5",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "foldhash@0.1.5"
+          ],
+          "Locations": [
+            {
+              "StartLine": 304,
+              "EndLine": 311
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "hashbrown@0.17.0",
+          "Name": "hashbrown",
+          "Identifier": {
+            "PURL": "pkg:cargo/hashbrown@0.17.0",
+            "UID": "4e1b0a6028cbb896"
+          },
+          "Version": "0.17.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 313,
+              "EndLine": 317
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "heck@0.5.0",
+          "Name": "heck",
+          "Identifier": {
+            "PURL": "pkg:cargo/heck@0.5.0",
+            "UID": "49062c599726bcb"
+          },
+          "Version": "0.5.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 319,
+              "EndLine": 323
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "hex@0.4.3",
+          "Name": "hex",
+          "Identifier": {
+            "PURL": "pkg:cargo/hex@0.4.3",
+            "UID": "4d3a863823acb898"
+          },
+          "Version": "0.4.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 325,
+              "EndLine": 329
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "http@1.4.0",
+          "Name": "http",
+          "Identifier": {
+            "PURL": "pkg:cargo/http@1.4.0",
+            "UID": "399f0cdc6118248b"
+          },
+          "Version": "1.4.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "bytes@1.11.1",
+            "itoa@1.0.18"
+          ],
+          "Locations": [
+            {
+              "StartLine": 331,
+              "EndLine": 339
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "http-body@1.0.1",
+          "Name": "http-body",
+          "Identifier": {
+            "PURL": "pkg:cargo/http-body@1.0.1",
+            "UID": "b4179256a793ac60"
+          },
+          "Version": "1.0.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "bytes@1.11.1",
+            "http@1.4.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 341,
+              "EndLine": 349
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "http-body-util@0.1.3",
+          "Name": "http-body-util",
+          "Identifier": {
+            "PURL": "pkg:cargo/http-body-util@0.1.3",
+            "UID": "f988fc4f78817c84"
+          },
+          "Version": "0.1.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "bytes@1.11.1",
+            "futures-core@0.3.32",
+            "http-body@1.0.1",
+            "http@1.4.0",
+            "pin-project-lite@0.2.17"
+          ],
+          "Locations": [
+            {
+              "StartLine": 351,
+              "EndLine": 362
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "httparse@1.10.1",
+          "Name": "httparse",
+          "Identifier": {
+            "PURL": "pkg:cargo/httparse@1.10.1",
+            "UID": "e202a71c2bb5a99b"
+          },
+          "Version": "1.10.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 364,
+              "EndLine": 368
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "hyper@1.9.0",
+          "Name": "hyper",
+          "Identifier": {
+            "PURL": "pkg:cargo/hyper@1.9.0",
+            "UID": "6e8806d7cba5ad0d"
+          },
+          "Version": "1.9.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "atomic-waker@1.1.2",
+            "bytes@1.11.1",
+            "futures-channel@0.3.32",
+            "futures-core@0.3.32",
+            "http-body@1.0.1",
+            "http@1.4.0",
+            "httparse@1.10.1",
+            "itoa@1.0.18",
+            "pin-project-lite@0.2.17",
+            "smallvec@1.15.1",
+            "tokio@1.52.1",
+            "want@0.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 370,
+              "EndLine": 388
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "hyper-rustls@0.27.9",
+          "Name": "hyper-rustls",
+          "Identifier": {
+            "PURL": "pkg:cargo/hyper-rustls@0.27.9",
+            "UID": "6c76246b6bf5b6e8"
+          },
+          "Version": "0.27.9",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "http@1.4.0",
+            "hyper-util@0.1.20",
+            "hyper@1.9.0",
+            "rustls@0.23.39",
+            "tokio-rustls@0.26.4",
+            "tokio@1.52.1",
+            "tower-service@0.3.3",
+            "webpki-roots@1.0.7"
+          ],
+          "Locations": [
+            {
+              "StartLine": 390,
+              "EndLine": 404
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "hyper-tls@0.6.0",
+          "Name": "hyper-tls",
+          "Identifier": {
+            "PURL": "pkg:cargo/hyper-tls@0.6.0",
+            "UID": "bb99984734c3ee93"
+          },
+          "Version": "0.6.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "bytes@1.11.1",
+            "http-body-util@0.1.3",
+            "hyper-util@0.1.20",
+            "hyper@1.9.0",
+            "native-tls@0.2.18",
+            "tokio-native-tls@0.3.1",
+            "tokio@1.52.1",
+            "tower-service@0.3.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 406,
+              "EndLine": 420
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "hyper-util@0.1.20",
+          "Name": "hyper-util",
+          "Identifier": {
+            "PURL": "pkg:cargo/hyper-util@0.1.20",
+            "UID": "5f7c061e14f38478"
+          },
+          "Version": "0.1.20",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "base64@0.22.1",
+            "bytes@1.11.1",
+            "futures-channel@0.3.32",
+            "futures-util@0.3.32",
+            "http-body@1.0.1",
+            "http@1.4.0",
+            "hyper@1.9.0",
+            "ipnet@2.12.0",
+            "libc@0.2.186",
+            "percent-encoding@2.3.2",
+            "pin-project-lite@0.2.17",
+            "socket2@0.6.3",
+            "tokio@1.52.1",
+            "tower-service@0.3.3",
+            "tracing@0.1.44"
+          ],
+          "Locations": [
+            {
+              "StartLine": 422,
+              "EndLine": 443
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "iana-time-zone@0.1.65",
+          "Name": "iana-time-zone",
+          "Identifier": {
+            "PURL": "pkg:cargo/iana-time-zone@0.1.65",
+            "UID": "5fe1103949705fb5"
+          },
+          "Version": "0.1.65",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "android_system_properties@0.1.5",
+            "core-foundation-sys@0.8.7",
+            "iana-time-zone-haiku@0.1.2",
+            "js-sys@0.3.95",
+            "log@0.4.29",
+            "wasm-bindgen@0.2.118",
+            "windows-core@0.62.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 445,
+              "EndLine": 458
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "iana-time-zone-haiku@0.1.2",
+          "Name": "iana-time-zone-haiku",
+          "Identifier": {
+            "PURL": "pkg:cargo/iana-time-zone-haiku@0.1.2",
+            "UID": "db38eb3c8ff5868c"
+          },
+          "Version": "0.1.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "cc@1.2.61"
+          ],
+          "Locations": [
+            {
+              "StartLine": 460,
+              "EndLine": 467
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "icu_collections@2.2.0",
+          "Name": "icu_collections",
+          "Identifier": {
+            "PURL": "pkg:cargo/icu_collections@2.2.0",
+            "UID": "d12ac1965b1b1d7f"
+          },
+          "Version": "2.2.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "displaydoc@0.2.5",
+            "potential_utf@0.1.5",
+            "utf8_iter@1.0.4",
+            "yoke@0.8.2",
+            "zerofrom@0.1.7",
+            "zerovec@0.11.6"
+          ],
+          "Locations": [
+            {
+              "StartLine": 469,
+              "EndLine": 481
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "icu_locale_core@2.2.0",
+          "Name": "icu_locale_core",
+          "Identifier": {
+            "PURL": "pkg:cargo/icu_locale_core@2.2.0",
+            "UID": "8d1091695702b576"
+          },
+          "Version": "2.2.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "displaydoc@0.2.5",
+            "litemap@0.8.2",
+            "tinystr@0.8.3",
+            "writeable@0.6.3",
+            "zerovec@0.11.6"
+          ],
+          "Locations": [
+            {
+              "StartLine": 483,
+              "EndLine": 494
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "icu_normalizer@2.2.0",
+          "Name": "icu_normalizer",
+          "Identifier": {
+            "PURL": "pkg:cargo/icu_normalizer@2.2.0",
+            "UID": "de2a9a9054c4c558"
+          },
+          "Version": "2.2.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "icu_collections@2.2.0",
+            "icu_normalizer_data@2.2.0",
+            "icu_properties@2.2.0",
+            "icu_provider@2.2.0",
+            "smallvec@1.15.1",
+            "zerovec@0.11.6"
+          ],
+          "Locations": [
+            {
+              "StartLine": 496,
+              "EndLine": 508
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "icu_normalizer_data@2.2.0",
+          "Name": "icu_normalizer_data",
+          "Identifier": {
+            "PURL": "pkg:cargo/icu_normalizer_data@2.2.0",
+            "UID": "7f02117d6b10788c"
+          },
+          "Version": "2.2.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 510,
+              "EndLine": 514
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "icu_properties@2.2.0",
+          "Name": "icu_properties",
+          "Identifier": {
+            "PURL": "pkg:cargo/icu_properties@2.2.0",
+            "UID": "b58429f2b2615488"
+          },
+          "Version": "2.2.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "icu_collections@2.2.0",
+            "icu_locale_core@2.2.0",
+            "icu_properties_data@2.2.0",
+            "icu_provider@2.2.0",
+            "zerotrie@0.2.4",
+            "zerovec@0.11.6"
+          ],
+          "Locations": [
+            {
+              "StartLine": 516,
+              "EndLine": 528
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "icu_properties_data@2.2.0",
+          "Name": "icu_properties_data",
+          "Identifier": {
+            "PURL": "pkg:cargo/icu_properties_data@2.2.0",
+            "UID": "4e1554c8158851e2"
+          },
+          "Version": "2.2.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 530,
+              "EndLine": 534
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "icu_provider@2.2.0",
+          "Name": "icu_provider",
+          "Identifier": {
+            "PURL": "pkg:cargo/icu_provider@2.2.0",
+            "UID": "797c49c2869fa225"
+          },
+          "Version": "2.2.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "displaydoc@0.2.5",
+            "icu_locale_core@2.2.0",
+            "writeable@0.6.3",
+            "yoke@0.8.2",
+            "zerofrom@0.1.7",
+            "zerotrie@0.2.4",
+            "zerovec@0.11.6"
+          ],
+          "Locations": [
+            {
+              "StartLine": 536,
+              "EndLine": 549
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "id-arena@2.3.0",
+          "Name": "id-arena",
+          "Identifier": {
+            "PURL": "pkg:cargo/id-arena@2.3.0",
+            "UID": "f362a6452ddef772"
+          },
+          "Version": "2.3.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 551,
+              "EndLine": 555
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "ident_case@1.0.1",
+          "Name": "ident_case",
+          "Identifier": {
+            "PURL": "pkg:cargo/ident_case@1.0.1",
+            "UID": "91f389ad2ef9215a"
+          },
+          "Version": "1.0.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 557,
+              "EndLine": 561
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "idna@1.1.0",
+          "Name": "idna",
+          "Identifier": {
+            "PURL": "pkg:cargo/idna@1.1.0",
+            "UID": "9bf77fc657f252dc"
+          },
+          "Version": "1.1.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "idna_adapter@1.2.1",
+            "smallvec@1.15.1",
+            "utf8_iter@1.0.4"
+          ],
+          "Locations": [
+            {
+              "StartLine": 563,
+              "EndLine": 572
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "idna_adapter@1.2.1",
+          "Name": "idna_adapter",
+          "Identifier": {
+            "PURL": "pkg:cargo/idna_adapter@1.2.1",
+            "UID": "6879a025fe782015"
+          },
+          "Version": "1.2.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "icu_normalizer@2.2.0",
+            "icu_properties@2.2.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 574,
+              "EndLine": 582
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "indexmap@1.9.3",
+          "Name": "indexmap",
+          "Identifier": {
+            "PURL": "pkg:cargo/indexmap@1.9.3",
+            "UID": "1afc69055d425e3c"
+          },
+          "Version": "1.9.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "autocfg@1.5.0",
+            "hashbrown@0.12.3",
+            "serde@1.0.228"
+          ],
+          "Locations": [
+            {
+              "StartLine": 584,
+              "EndLine": 593
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "indexmap@2.14.0",
+          "Name": "indexmap",
+          "Identifier": {
+            "PURL": "pkg:cargo/indexmap@2.14.0",
+            "UID": "2d5112fc1b587677"
+          },
+          "Version": "2.14.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "equivalent@1.0.2",
+            "hashbrown@0.17.0",
+            "serde@1.0.228",
+            "serde_core@1.0.228"
+          ],
+          "Locations": [
+            {
+              "StartLine": 595,
+              "EndLine": 605
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "ipnet@2.12.0",
+          "Name": "ipnet",
+          "Identifier": {
+            "PURL": "pkg:cargo/ipnet@2.12.0",
+            "UID": "c11fb8f33c704505"
+          },
+          "Version": "2.12.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 607,
+              "EndLine": 611
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "iri-string@0.7.12",
+          "Name": "iri-string",
+          "Identifier": {
+            "PURL": "pkg:cargo/iri-string@0.7.12",
+            "UID": "724381b7a942b3f7"
+          },
+          "Version": "0.7.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "memchr@2.8.0",
+            "serde@1.0.228"
+          ],
+          "Locations": [
+            {
+              "StartLine": 613,
+              "EndLine": 621
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "itoa@1.0.18",
+          "Name": "itoa",
+          "Identifier": {
+            "PURL": "pkg:cargo/itoa@1.0.18",
+            "UID": "3a60bf7f5450b806"
+          },
+          "Version": "1.0.18",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 623,
+              "EndLine": 627
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "js-sys@0.3.95",
+          "Name": "js-sys",
+          "Identifier": {
+            "PURL": "pkg:cargo/js-sys@0.3.95",
+            "UID": "a62ebcc20719dc49"
+          },
+          "Version": "0.3.95",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "cfg-if@1.0.4",
+            "futures-util@0.3.32",
+            "once_cell@1.21.4",
+            "wasm-bindgen@0.2.118"
+          ],
+          "Locations": [
+            {
+              "StartLine": 629,
+              "EndLine": 639
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "leb128fmt@0.1.0",
+          "Name": "leb128fmt",
+          "Identifier": {
+            "PURL": "pkg:cargo/leb128fmt@0.1.0",
+            "UID": "b1336989b31d9deb"
+          },
+          "Version": "0.1.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 641,
+              "EndLine": 645
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "libc@0.2.186",
+          "Name": "libc",
+          "Identifier": {
+            "PURL": "pkg:cargo/libc@0.2.186",
+            "UID": "d76d754b3e734ab0"
+          },
+          "Version": "0.2.186",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 647,
+              "EndLine": 651
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "linux-raw-sys@0.12.1",
+          "Name": "linux-raw-sys",
+          "Identifier": {
+            "PURL": "pkg:cargo/linux-raw-sys@0.12.1",
+            "UID": "da713bec8e6241fd"
+          },
+          "Version": "0.12.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 653,
+              "EndLine": 657
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "litemap@0.8.2",
+          "Name": "litemap",
+          "Identifier": {
+            "PURL": "pkg:cargo/litemap@0.8.2",
+            "UID": "866947e3827f512b"
+          },
+          "Version": "0.8.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 659,
+              "EndLine": 663
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "log@0.4.29",
+          "Name": "log",
+          "Identifier": {
+            "PURL": "pkg:cargo/log@0.4.29",
+            "UID": "963fb624d093d7ec"
+          },
+          "Version": "0.4.29",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 665,
+              "EndLine": 669
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "lru-slab@0.1.2",
+          "Name": "lru-slab",
+          "Identifier": {
+            "PURL": "pkg:cargo/lru-slab@0.1.2",
+            "UID": "a775c5e00ed51754"
+          },
+          "Version": "0.1.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 671,
+              "EndLine": 675
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "memchr@2.8.0",
+          "Name": "memchr",
+          "Identifier": {
+            "PURL": "pkg:cargo/memchr@2.8.0",
+            "UID": "b04e2543c70b1f2b"
+          },
+          "Version": "2.8.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 677,
+              "EndLine": 681
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "mime@0.3.17",
+          "Name": "mime",
+          "Identifier": {
+            "PURL": "pkg:cargo/mime@0.3.17",
+            "UID": "caed837de1a543f9"
+          },
+          "Version": "0.3.17",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 683,
+              "EndLine": 687
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "mime_guess@2.0.5",
+          "Name": "mime_guess",
+          "Identifier": {
+            "PURL": "pkg:cargo/mime_guess@2.0.5",
+            "UID": "b201c4b3046210ad"
+          },
+          "Version": "2.0.5",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "mime@0.3.17",
+            "unicase@2.9.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 689,
+              "EndLine": 697
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "mio@1.2.0",
+          "Name": "mio",
+          "Identifier": {
+            "PURL": "pkg:cargo/mio@1.2.0",
+            "UID": "f458791bc0de76a5"
+          },
+          "Version": "1.2.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "libc@0.2.186",
+            "wasi@0.11.1+wasi-snapshot-preview1",
+            "windows-sys@0.61.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 699,
+              "EndLine": 708
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "native-tls@0.2.18",
+          "Name": "native-tls",
+          "Identifier": {
+            "PURL": "pkg:cargo/native-tls@0.2.18",
+            "UID": "a20e943b22175624"
+          },
+          "Version": "0.2.18",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "libc@0.2.186",
+            "log@0.4.29",
+            "openssl-probe@0.2.1",
+            "openssl-sys@0.9.114",
+            "openssl@0.10.78",
+            "schannel@0.1.29",
+            "security-framework-sys@2.17.0",
+            "security-framework@3.7.0",
+            "tempfile@3.27.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 710,
+              "EndLine": 725
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "num-conv@0.2.1",
+          "Name": "num-conv",
+          "Identifier": {
+            "PURL": "pkg:cargo/num-conv@0.2.1",
+            "UID": "516ffe7a022ec4c9"
+          },
+          "Version": "0.2.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 727,
+              "EndLine": 731
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "num-traits@0.2.19",
+          "Name": "num-traits",
+          "Identifier": {
+            "PURL": "pkg:cargo/num-traits@0.2.19",
+            "UID": "5482b2546feed1d3"
+          },
+          "Version": "0.2.19",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "autocfg@1.5.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 733,
+              "EndLine": 740
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "once_cell@1.21.4",
+          "Name": "once_cell",
+          "Identifier": {
+            "PURL": "pkg:cargo/once_cell@1.21.4",
+            "UID": "677b269bf5407e56"
+          },
+          "Version": "1.21.4",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 742,
+              "EndLine": 746
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "openssl@0.10.78",
+          "Name": "openssl",
+          "Identifier": {
+            "PURL": "pkg:cargo/openssl@0.10.78",
+            "UID": "6a56c81f61e44497"
+          },
+          "Version": "0.10.78",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "bitflags@2.11.1",
+            "cfg-if@1.0.4",
+            "foreign-types@0.3.2",
+            "libc@0.2.186",
+            "once_cell@1.21.4",
+            "openssl-macros@0.1.1",
+            "openssl-sys@0.9.114"
+          ],
+          "Locations": [
+            {
+              "StartLine": 748,
+              "EndLine": 761
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "openssl-macros@0.1.1",
+          "Name": "openssl-macros",
+          "Identifier": {
+            "PURL": "pkg:cargo/openssl-macros@0.1.1",
+            "UID": "eeba0aba2341f5dd"
+          },
+          "Version": "0.1.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117"
+          ],
+          "Locations": [
+            {
+              "StartLine": 763,
+              "EndLine": 772
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "openssl-probe@0.2.1",
+          "Name": "openssl-probe",
+          "Identifier": {
+            "PURL": "pkg:cargo/openssl-probe@0.2.1",
+            "UID": "352ac342df9e6646"
+          },
+          "Version": "0.2.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 774,
+              "EndLine": 778
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "openssl-sys@0.9.114",
+          "Name": "openssl-sys",
+          "Identifier": {
+            "PURL": "pkg:cargo/openssl-sys@0.9.114",
+            "UID": "a3702c9196740f3"
+          },
+          "Version": "0.9.114",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "cc@1.2.61",
+            "libc@0.2.186",
+            "pkg-config@0.3.33",
+            "vcpkg@0.2.15"
+          ],
+          "Locations": [
+            {
+              "StartLine": 780,
+              "EndLine": 790
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "percent-encoding@2.3.2",
+          "Name": "percent-encoding",
+          "Identifier": {
+            "PURL": "pkg:cargo/percent-encoding@2.3.2",
+            "UID": "398e56a182f140d9"
+          },
+          "Version": "2.3.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 805,
+              "EndLine": 809
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "pin-project-lite@0.2.17",
+          "Name": "pin-project-lite",
+          "Identifier": {
+            "PURL": "pkg:cargo/pin-project-lite@0.2.17",
+            "UID": "3ed7f35a653a2a2d"
+          },
+          "Version": "0.2.17",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 811,
+              "EndLine": 815
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "pkg-config@0.3.33",
+          "Name": "pkg-config",
+          "Identifier": {
+            "PURL": "pkg:cargo/pkg-config@0.3.33",
+            "UID": "9417c83344ed248"
+          },
+          "Version": "0.3.33",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 817,
+              "EndLine": 821
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "potential_utf@0.1.5",
+          "Name": "potential_utf",
+          "Identifier": {
+            "PURL": "pkg:cargo/potential_utf@0.1.5",
+            "UID": "799232d4b3c16207"
+          },
+          "Version": "0.1.5",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "zerovec@0.11.6"
+          ],
+          "Locations": [
+            {
+              "StartLine": 823,
+              "EndLine": 830
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "powerfmt@0.2.0",
+          "Name": "powerfmt",
+          "Identifier": {
+            "PURL": "pkg:cargo/powerfmt@0.2.0",
+            "UID": "5dcee3554edc3c1f"
+          },
+          "Version": "0.2.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 832,
+              "EndLine": 836
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "ppv-lite86@0.2.21",
+          "Name": "ppv-lite86",
+          "Identifier": {
+            "PURL": "pkg:cargo/ppv-lite86@0.2.21",
+            "UID": "298985641a16b3f9"
+          },
+          "Version": "0.2.21",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "zerocopy@0.8.48"
+          ],
+          "Locations": [
+            {
+              "StartLine": 838,
+              "EndLine": 845
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "prettyplease@0.2.37",
+          "Name": "prettyplease",
+          "Identifier": {
+            "PURL": "pkg:cargo/prettyplease@0.2.37",
+            "UID": "6b42a76be58889dd"
+          },
+          "Version": "0.2.37",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "proc-macro2@1.0.106",
+            "syn@2.0.117"
+          ],
+          "Locations": [
+            {
+              "StartLine": 847,
+              "EndLine": 855
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "proc-macro2@1.0.106",
+          "Name": "proc-macro2",
+          "Identifier": {
+            "PURL": "pkg:cargo/proc-macro2@1.0.106",
+            "UID": "48b9739edf42a8f5"
+          },
+          "Version": "1.0.106",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "unicode-ident@1.0.24"
+          ],
+          "Locations": [
+            {
+              "StartLine": 857,
+              "EndLine": 864
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "quinn@0.11.9",
+          "Name": "quinn",
+          "Identifier": {
+            "PURL": "pkg:cargo/quinn@0.11.9",
+            "UID": "43698dae1651f31f"
+          },
+          "Version": "0.11.9",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "bytes@1.11.1",
+            "cfg_aliases@0.2.1",
+            "pin-project-lite@0.2.17",
+            "quinn-proto@0.11.14",
+            "quinn-udp@0.5.14",
+            "rustc-hash@2.1.2",
+            "rustls@0.23.39",
+            "socket2@0.6.3",
+            "thiserror@2.0.18",
+            "tokio@1.52.1",
+            "tracing@0.1.44",
+            "web-time@1.1.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 866,
+              "EndLine": 884
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "quinn-proto@0.11.14",
+          "Name": "quinn-proto",
+          "Identifier": {
+            "PURL": "pkg:cargo/quinn-proto@0.11.14",
+            "UID": "648f782762f3ddb1"
+          },
+          "Version": "0.11.14",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "bytes@1.11.1",
+            "getrandom@0.3.4",
+            "lru-slab@0.1.2",
+            "rand@0.9.4",
+            "ring@0.17.14",
+            "rustc-hash@2.1.2",
+            "rustls-pki-types@1.14.1",
+            "rustls@0.23.39",
+            "slab@0.4.12",
+            "thiserror@2.0.18",
+            "tinyvec@1.11.0",
+            "tracing@0.1.44",
+            "web-time@1.1.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 886,
+              "EndLine": 905
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "quinn-udp@0.5.14",
+          "Name": "quinn-udp",
+          "Identifier": {
+            "PURL": "pkg:cargo/quinn-udp@0.5.14",
+            "UID": "f1793c14fa29120e"
+          },
+          "Version": "0.5.14",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "cfg_aliases@0.2.1",
+            "libc@0.2.186",
+            "once_cell@1.21.4",
+            "socket2@0.6.3",
+            "tracing@0.1.44",
+            "windows-sys@0.60.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 907,
+              "EndLine": 919
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "quote@1.0.45",
+          "Name": "quote",
+          "Identifier": {
+            "PURL": "pkg:cargo/quote@1.0.45",
+            "UID": "f9340f172057836d"
+          },
+          "Version": "1.0.45",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "proc-macro2@1.0.106"
+          ],
+          "Locations": [
+            {
+              "StartLine": 921,
+              "EndLine": 928
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "r-efi@5.3.0",
+          "Name": "r-efi",
+          "Identifier": {
+            "PURL": "pkg:cargo/r-efi@5.3.0",
+            "UID": "8cbe3772bf085b74"
+          },
+          "Version": "5.3.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 930,
+              "EndLine": 934
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "r-efi@6.0.0",
+          "Name": "r-efi",
+          "Identifier": {
+            "PURL": "pkg:cargo/r-efi@6.0.0",
+            "UID": "c9ff0f44e783d6"
+          },
+          "Version": "6.0.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 936,
+              "EndLine": 940
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "rand@0.9.4",
+          "Name": "rand",
+          "Identifier": {
+            "PURL": "pkg:cargo/rand@0.9.4",
+            "UID": "7f2671f17dfa744e"
+          },
+          "Version": "0.9.4",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "rand_chacha@0.9.0",
+            "rand_core@0.9.5"
+          ],
+          "Locations": [
+            {
+              "StartLine": 942,
+              "EndLine": 950
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "rand_chacha@0.9.0",
+          "Name": "rand_chacha",
+          "Identifier": {
+            "PURL": "pkg:cargo/rand_chacha@0.9.0",
+            "UID": "7a0b77ba46f91d15"
+          },
+          "Version": "0.9.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "ppv-lite86@0.2.21",
+            "rand_core@0.9.5"
+          ],
+          "Locations": [
+            {
+              "StartLine": 952,
+              "EndLine": 960
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "rand_core@0.9.5",
+          "Name": "rand_core",
+          "Identifier": {
+            "PURL": "pkg:cargo/rand_core@0.9.5",
+            "UID": "25f7d987edb0b00f"
+          },
+          "Version": "0.9.5",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "getrandom@0.3.4"
+          ],
+          "Locations": [
+            {
+              "StartLine": 962,
+              "EndLine": 969
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "ref-cast@1.0.25",
+          "Name": "ref-cast",
+          "Identifier": {
+            "PURL": "pkg:cargo/ref-cast@1.0.25",
+            "UID": "15d6299a52f0ef6d"
+          },
+          "Version": "1.0.25",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "ref-cast-impl@1.0.25"
+          ],
+          "Locations": [
+            {
+              "StartLine": 971,
+              "EndLine": 978
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "ref-cast-impl@1.0.25",
+          "Name": "ref-cast-impl",
+          "Identifier": {
+            "PURL": "pkg:cargo/ref-cast-impl@1.0.25",
+            "UID": "14a296a5300bbed6"
+          },
+          "Version": "1.0.25",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117"
+          ],
+          "Locations": [
+            {
+              "StartLine": 980,
+              "EndLine": 989
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "ring@0.17.14",
+          "Name": "ring",
+          "Identifier": {
+            "PURL": "pkg:cargo/ring@0.17.14",
+            "UID": "7d8382c111f7c7c4"
+          },
+          "Version": "0.17.14",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "cc@1.2.61",
+            "cfg-if@1.0.4",
+            "getrandom@0.2.17",
+            "libc@0.2.186",
+            "untrusted@0.9.0",
+            "windows-sys@0.52.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1034,
+              "EndLine": 1046
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "rustc-hash@2.1.2",
+          "Name": "rustc-hash",
+          "Identifier": {
+            "PURL": "pkg:cargo/rustc-hash@2.1.2",
+            "UID": "e18f36c5f02cbed0"
+          },
+          "Version": "2.1.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1048,
+              "EndLine": 1052
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "rustix@1.1.4",
+          "Name": "rustix",
+          "Identifier": {
+            "PURL": "pkg:cargo/rustix@1.1.4",
+            "UID": "c897528930fd3e7c"
+          },
+          "Version": "1.1.4",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "bitflags@2.11.1",
+            "errno@0.3.14",
+            "libc@0.2.186",
+            "linux-raw-sys@0.12.1",
+            "windows-sys@0.61.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1054,
+              "EndLine": 1065
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "rustls@0.23.39",
+          "Name": "rustls",
+          "Identifier": {
+            "PURL": "pkg:cargo/rustls@0.23.39",
+            "UID": "e372acdee61956c1"
+          },
+          "Version": "0.23.39",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "once_cell@1.21.4",
+            "ring@0.17.14",
+            "rustls-pki-types@1.14.1",
+            "rustls-webpki@0.103.13",
+            "subtle@2.6.1",
+            "zeroize@1.8.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1067,
+              "EndLine": 1079
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "rustls-pki-types@1.14.1",
+          "Name": "rustls-pki-types",
+          "Identifier": {
+            "PURL": "pkg:cargo/rustls-pki-types@1.14.1",
+            "UID": "a3618b4e75aa56bf"
+          },
+          "Version": "1.14.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "web-time@1.1.0",
+            "zeroize@1.8.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1081,
+              "EndLine": 1089
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "rustls-webpki@0.103.13",
+          "Name": "rustls-webpki",
+          "Identifier": {
+            "PURL": "pkg:cargo/rustls-webpki@0.103.13",
+            "UID": "fc547276ede3e924"
+          },
+          "Version": "0.103.13",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "ring@0.17.14",
+            "rustls-pki-types@1.14.1",
+            "untrusted@0.9.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1091,
+              "EndLine": 1100
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "rustversion@1.0.22",
+          "Name": "rustversion",
+          "Identifier": {
+            "PURL": "pkg:cargo/rustversion@1.0.22",
+            "UID": "931605c3ccab7eea"
+          },
+          "Version": "1.0.22",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1102,
+              "EndLine": 1106
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "ryu@1.0.23",
+          "Name": "ryu",
+          "Identifier": {
+            "PURL": "pkg:cargo/ryu@1.0.23",
+            "UID": "b9111f945b27212d"
+          },
+          "Version": "1.0.23",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1108,
+              "EndLine": 1112
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "schannel@0.1.29",
+          "Name": "schannel",
+          "Identifier": {
+            "PURL": "pkg:cargo/schannel@0.1.29",
+            "UID": "38bc1af4b9bd3081"
+          },
+          "Version": "0.1.29",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "windows-sys@0.61.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1114,
+              "EndLine": 1121
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "schemars@0.9.0",
+          "Name": "schemars",
+          "Identifier": {
+            "PURL": "pkg:cargo/schemars@0.9.0",
+            "UID": "1ccfc67285ae195c"
+          },
+          "Version": "0.9.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "dyn-clone@1.0.20",
+            "ref-cast@1.0.25",
+            "serde@1.0.228",
+            "serde_json@1.0.149"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1123,
+              "EndLine": 1133
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "schemars@1.2.1",
+          "Name": "schemars",
+          "Identifier": {
+            "PURL": "pkg:cargo/schemars@1.2.1",
+            "UID": "86a84f4bfafd3e8b"
+          },
+          "Version": "1.2.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "dyn-clone@1.0.20",
+            "ref-cast@1.0.25",
+            "serde@1.0.228",
+            "serde_json@1.0.149"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1135,
+              "EndLine": 1145
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "security-framework@3.7.0",
+          "Name": "security-framework",
+          "Identifier": {
+            "PURL": "pkg:cargo/security-framework@3.7.0",
+            "UID": "da134a7131539e68"
+          },
+          "Version": "3.7.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "bitflags@2.11.1",
+            "core-foundation-sys@0.8.7",
+            "core-foundation@0.10.1",
+            "libc@0.2.186",
+            "security-framework-sys@2.17.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1147,
+              "EndLine": 1158
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "security-framework-sys@2.17.0",
+          "Name": "security-framework-sys",
+          "Identifier": {
+            "PURL": "pkg:cargo/security-framework-sys@2.17.0",
+            "UID": "24e562a57be7f9da"
+          },
+          "Version": "2.17.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "core-foundation-sys@0.8.7",
+            "libc@0.2.186"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1160,
+              "EndLine": 1168
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "semver@1.0.28",
+          "Name": "semver",
+          "Identifier": {
+            "PURL": "pkg:cargo/semver@1.0.28",
+            "UID": "3f7370344859b99d"
+          },
+          "Version": "1.0.28",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1170,
+              "EndLine": 1174
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "serde_core@1.0.228",
+          "Name": "serde_core",
+          "Identifier": {
+            "PURL": "pkg:cargo/serde_core@1.0.228",
+            "UID": "ea1eb643b9f9832a"
+          },
+          "Version": "1.0.228",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "serde_derive@1.0.228"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1186,
+              "EndLine": 1193
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "serde_derive@1.0.228",
+          "Name": "serde_derive",
+          "Identifier": {
+            "PURL": "pkg:cargo/serde_derive@1.0.228",
+            "UID": "e8499b5df096820"
+          },
+          "Version": "1.0.228",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1195,
+              "EndLine": 1204
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "serde_urlencoded@0.7.1",
+          "Name": "serde_urlencoded",
+          "Identifier": {
+            "PURL": "pkg:cargo/serde_urlencoded@0.7.1",
+            "UID": "f6d25e639f3fcbbd"
+          },
+          "Version": "0.7.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "form_urlencoded@1.2.2",
+            "itoa@1.0.18",
+            "ryu@1.0.23",
+            "serde@1.0.228"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1230,
+              "EndLine": 1240
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "serde_with_macros@3.18.0",
+          "Name": "serde_with_macros",
+          "Identifier": {
+            "PURL": "pkg:cargo/serde_with_macros@3.18.0",
+            "UID": "78af5c5fdb772a1e"
+          },
+          "Version": "3.18.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "darling@0.23.0",
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1261,
+              "EndLine": 1271
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "shlex@1.3.0",
+          "Name": "shlex",
+          "Identifier": {
+            "PURL": "pkg:cargo/shlex@1.3.0",
+            "UID": "3b6ffdcad5afdf1e"
+          },
+          "Version": "1.3.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1273,
+              "EndLine": 1277
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "slab@0.4.12",
+          "Name": "slab",
+          "Identifier": {
+            "PURL": "pkg:cargo/slab@0.4.12",
+            "UID": "f020709eeafe8b12"
+          },
+          "Version": "0.4.12",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1279,
+              "EndLine": 1283
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "smallvec@1.15.1",
+          "Name": "smallvec",
+          "Identifier": {
+            "PURL": "pkg:cargo/smallvec@1.15.1",
+            "UID": "49b31be020dd01fa"
+          },
+          "Version": "1.15.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1285,
+              "EndLine": 1289
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "socket2@0.6.3",
+          "Name": "socket2",
+          "Identifier": {
+            "PURL": "pkg:cargo/socket2@0.6.3",
+            "UID": "27be2210a3d6af8f"
+          },
+          "Version": "0.6.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "libc@0.2.186",
+            "windows-sys@0.61.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1291,
+              "EndLine": 1299
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "stable_deref_trait@1.2.1",
+          "Name": "stable_deref_trait",
+          "Identifier": {
+            "PURL": "pkg:cargo/stable_deref_trait@1.2.1",
+            "UID": "edf1180ebd9f3a3b"
+          },
+          "Version": "1.2.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1301,
+              "EndLine": 1305
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "strsim@0.11.1",
+          "Name": "strsim",
+          "Identifier": {
+            "PURL": "pkg:cargo/strsim@0.11.1",
+            "UID": "f52cbc39f4a22c8a"
+          },
+          "Version": "0.11.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1307,
+              "EndLine": 1311
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "subtle@2.6.1",
+          "Name": "subtle",
+          "Identifier": {
+            "PURL": "pkg:cargo/subtle@2.6.1",
+            "UID": "8d45a33f8b696a5c"
+          },
+          "Version": "2.6.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1313,
+              "EndLine": 1317
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "syn@2.0.117",
+          "Name": "syn",
+          "Identifier": {
+            "PURL": "pkg:cargo/syn@2.0.117",
+            "UID": "24d18445bb8a0b80"
+          },
+          "Version": "2.0.117",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "unicode-ident@1.0.24"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1319,
+              "EndLine": 1328
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "sync_wrapper@1.0.2",
+          "Name": "sync_wrapper",
+          "Identifier": {
+            "PURL": "pkg:cargo/sync_wrapper@1.0.2",
+            "UID": "3329787b6c7625c"
+          },
+          "Version": "1.0.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "futures-core@0.3.32"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1330,
+              "EndLine": 1337
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "synstructure@0.13.2",
+          "Name": "synstructure",
+          "Identifier": {
+            "PURL": "pkg:cargo/synstructure@0.13.2",
+            "UID": "598f4d95038ea778"
+          },
+          "Version": "0.13.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1339,
+              "EndLine": 1348
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "tempfile@3.27.0",
+          "Name": "tempfile",
+          "Identifier": {
+            "PURL": "pkg:cargo/tempfile@3.27.0",
+            "UID": "7bcc63e32b344672"
+          },
+          "Version": "3.27.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "fastrand@2.4.1",
+            "getrandom@0.4.2",
+            "once_cell@1.21.4",
+            "rustix@1.1.4",
+            "windows-sys@0.61.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1350,
+              "EndLine": 1361
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "thiserror@2.0.18",
+          "Name": "thiserror",
+          "Identifier": {
+            "PURL": "pkg:cargo/thiserror@2.0.18",
+            "UID": "ee045f1784110dd2"
+          },
+          "Version": "2.0.18",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "thiserror-impl@2.0.18"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1363,
+              "EndLine": 1370
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "thiserror-impl@2.0.18",
+          "Name": "thiserror-impl",
+          "Identifier": {
+            "PURL": "pkg:cargo/thiserror-impl@2.0.18",
+            "UID": "792af70005b4eded"
+          },
+          "Version": "2.0.18",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1372,
+              "EndLine": 1381
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "time@0.3.47",
+          "Name": "time",
+          "Identifier": {
+            "PURL": "pkg:cargo/time@0.3.47",
+            "UID": "8be7b1bbbd7e9967"
+          },
+          "Version": "0.3.47",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "deranged@0.5.8",
+            "itoa@1.0.18",
+            "num-conv@0.2.1",
+            "powerfmt@0.2.0",
+            "serde_core@1.0.228",
+            "time-core@0.1.8",
+            "time-macros@0.2.27"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1383,
+              "EndLine": 1396
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "time-core@0.1.8",
+          "Name": "time-core",
+          "Identifier": {
+            "PURL": "pkg:cargo/time-core@0.1.8",
+            "UID": "bf3a9c0fe37f24b2"
+          },
+          "Version": "0.1.8",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1398,
+              "EndLine": 1402
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "time-macros@0.2.27",
+          "Name": "time-macros",
+          "Identifier": {
+            "PURL": "pkg:cargo/time-macros@0.2.27",
+            "UID": "16aedaea65e64a29"
+          },
+          "Version": "0.2.27",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "num-conv@0.2.1",
+            "time-core@0.1.8"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1404,
+              "EndLine": 1412
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "tinystr@0.8.3",
+          "Name": "tinystr",
+          "Identifier": {
+            "PURL": "pkg:cargo/tinystr@0.8.3",
+            "UID": "961b887563e683eb"
+          },
+          "Version": "0.8.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "displaydoc@0.2.5",
+            "zerovec@0.11.6"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1414,
+              "EndLine": 1422
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "tinyvec@1.11.0",
+          "Name": "tinyvec",
+          "Identifier": {
+            "PURL": "pkg:cargo/tinyvec@1.11.0",
+            "UID": "e2ae6fffcbca7d21"
+          },
+          "Version": "1.11.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "tinyvec_macros@0.1.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1424,
+              "EndLine": 1431
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "tinyvec_macros@0.1.1",
+          "Name": "tinyvec_macros",
+          "Identifier": {
+            "PURL": "pkg:cargo/tinyvec_macros@0.1.1",
+            "UID": "46e8cd93ccf0c554"
+          },
+          "Version": "0.1.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1433,
+              "EndLine": 1437
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "tokio@1.52.1",
+          "Name": "tokio",
+          "Identifier": {
+            "PURL": "pkg:cargo/tokio@1.52.1",
+            "UID": "d4af1595fb171dec"
+          },
+          "Version": "1.52.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "bytes@1.11.1",
+            "libc@0.2.186",
+            "mio@1.2.0",
+            "pin-project-lite@0.2.17",
+            "socket2@0.6.3",
+            "windows-sys@0.61.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1439,
+              "EndLine": 1451
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "tokio-native-tls@0.3.1",
+          "Name": "tokio-native-tls",
+          "Identifier": {
+            "PURL": "pkg:cargo/tokio-native-tls@0.3.1",
+            "UID": "3e01fc30e478ff47"
+          },
+          "Version": "0.3.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "native-tls@0.2.18",
+            "tokio@1.52.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1453,
+              "EndLine": 1461
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "tokio-rustls@0.26.4",
+          "Name": "tokio-rustls",
+          "Identifier": {
+            "PURL": "pkg:cargo/tokio-rustls@0.26.4",
+            "UID": "b6c8862d1c5916e8"
+          },
+          "Version": "0.26.4",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "rustls@0.23.39",
+            "tokio@1.52.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1463,
+              "EndLine": 1471
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "tower@0.5.3",
+          "Name": "tower",
+          "Identifier": {
+            "PURL": "pkg:cargo/tower@0.5.3",
+            "UID": "ae5bb445b9cab9df"
+          },
+          "Version": "0.5.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "futures-core@0.3.32",
+            "futures-util@0.3.32",
+            "pin-project-lite@0.2.17",
+            "sync_wrapper@1.0.2",
+            "tokio@1.52.1",
+            "tower-layer@0.3.3",
+            "tower-service@0.3.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1473,
+              "EndLine": 1486
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "tower-http@0.6.8",
+          "Name": "tower-http",
+          "Identifier": {
+            "PURL": "pkg:cargo/tower-http@0.6.8",
+            "UID": "324290670175da28"
+          },
+          "Version": "0.6.8",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "bitflags@2.11.1",
+            "bytes@1.11.1",
+            "futures-util@0.3.32",
+            "http-body@1.0.1",
+            "http@1.4.0",
+            "iri-string@0.7.12",
+            "pin-project-lite@0.2.17",
+            "tower-layer@0.3.3",
+            "tower-service@0.3.3",
+            "tower@0.5.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1488,
+              "EndLine": 1504
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "tower-layer@0.3.3",
+          "Name": "tower-layer",
+          "Identifier": {
+            "PURL": "pkg:cargo/tower-layer@0.3.3",
+            "UID": "c629efc91ab333db"
+          },
+          "Version": "0.3.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1506,
+              "EndLine": 1510
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "tower-service@0.3.3",
+          "Name": "tower-service",
+          "Identifier": {
+            "PURL": "pkg:cargo/tower-service@0.3.3",
+            "UID": "6552a897a02ba02d"
+          },
+          "Version": "0.3.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1512,
+              "EndLine": 1516
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "tracing@0.1.44",
+          "Name": "tracing",
+          "Identifier": {
+            "PURL": "pkg:cargo/tracing@0.1.44",
+            "UID": "de83cecccc623bd4"
+          },
+          "Version": "0.1.44",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "pin-project-lite@0.2.17",
+            "tracing-core@0.1.36"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1518,
+              "EndLine": 1526
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "tracing-core@0.1.36",
+          "Name": "tracing-core",
+          "Identifier": {
+            "PURL": "pkg:cargo/tracing-core@0.1.36",
+            "UID": "859955a22237a2f8"
+          },
+          "Version": "0.1.36",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "once_cell@1.21.4"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1528,
+              "EndLine": 1535
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "try-lock@0.2.5",
+          "Name": "try-lock",
+          "Identifier": {
+            "PURL": "pkg:cargo/try-lock@0.2.5",
+            "UID": "b7f3be382540806a"
+          },
+          "Version": "0.2.5",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1537,
+              "EndLine": 1541
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "unicase@2.9.0",
+          "Name": "unicase",
+          "Identifier": {
+            "PURL": "pkg:cargo/unicase@2.9.0",
+            "UID": "51b4663ae18d3efd"
+          },
+          "Version": "2.9.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1543,
+              "EndLine": 1547
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "unicode-ident@1.0.24",
+          "Name": "unicode-ident",
+          "Identifier": {
+            "PURL": "pkg:cargo/unicode-ident@1.0.24",
+            "UID": "fa4dd7459ab3eca6"
+          },
+          "Version": "1.0.24",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1549,
+              "EndLine": 1553
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "unicode-xid@0.2.6",
+          "Name": "unicode-xid",
+          "Identifier": {
+            "PURL": "pkg:cargo/unicode-xid@0.2.6",
+            "UID": "74cdff9e4ef4e40a"
+          },
+          "Version": "0.2.6",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1555,
+              "EndLine": 1559
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "untrusted@0.9.0",
+          "Name": "untrusted",
+          "Identifier": {
+            "PURL": "pkg:cargo/untrusted@0.9.0",
+            "UID": "b0f9bb9dca15b73b"
+          },
+          "Version": "0.9.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1561,
+              "EndLine": 1565
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "utf8_iter@1.0.4",
+          "Name": "utf8_iter",
+          "Identifier": {
+            "PURL": "pkg:cargo/utf8_iter@1.0.4",
+            "UID": "31fe8c1b971c203a"
+          },
+          "Version": "1.0.4",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1579,
+              "EndLine": 1583
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "vcpkg@0.2.15",
+          "Name": "vcpkg",
+          "Identifier": {
+            "PURL": "pkg:cargo/vcpkg@0.2.15",
+            "UID": "300089d444166567"
+          },
+          "Version": "0.2.15",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1597,
+              "EndLine": 1601
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "want@0.3.1",
+          "Name": "want",
+          "Identifier": {
+            "PURL": "pkg:cargo/want@0.3.1",
+            "UID": "28d4e6321d3132be"
+          },
+          "Version": "0.3.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "try-lock@0.2.5"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1603,
+              "EndLine": 1610
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wasi@0.11.1+wasi-snapshot-preview1",
+          "Name": "wasi",
+          "Identifier": {
+            "PURL": "pkg:cargo/wasi@0.11.1%2Bwasi-snapshot-preview1",
+            "UID": "4faafa8c4351f41"
+          },
+          "Version": "0.11.1+wasi-snapshot-preview1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1612,
+              "EndLine": 1616
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wasip2@1.0.3+wasi-0.2.9",
+          "Name": "wasip2",
+          "Identifier": {
+            "PURL": "pkg:cargo/wasip2@1.0.3%2Bwasi-0.2.9",
+            "UID": "f6252f5b69dd9299"
+          },
+          "Version": "1.0.3+wasi-0.2.9",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "wit-bindgen@0.57.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1618,
+              "EndLine": 1625
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wasip3@0.4.0+wasi-0.3.0-rc-2026-01-06",
+          "Name": "wasip3",
+          "Identifier": {
+            "PURL": "pkg:cargo/wasip3@0.4.0%2Bwasi-0.3.0-rc-2026-01-06",
+            "UID": "333cee5f85ed3338"
+          },
+          "Version": "0.4.0+wasi-0.3.0-rc-2026-01-06",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "wit-bindgen@0.51.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1627,
+              "EndLine": 1634
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wasm-bindgen@0.2.118",
+          "Name": "wasm-bindgen",
+          "Identifier": {
+            "PURL": "pkg:cargo/wasm-bindgen@0.2.118",
+            "UID": "3d3d3d793a984232"
+          },
+          "Version": "0.2.118",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "cfg-if@1.0.4",
+            "once_cell@1.21.4",
+            "rustversion@1.0.22",
+            "wasm-bindgen-macro@0.2.118",
+            "wasm-bindgen-shared@0.2.118"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1636,
+              "EndLine": 1647
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wasm-bindgen-futures@0.4.68",
+          "Name": "wasm-bindgen-futures",
+          "Identifier": {
+            "PURL": "pkg:cargo/wasm-bindgen-futures@0.4.68",
+            "UID": "6c14c8616d28b3ba"
+          },
+          "Version": "0.4.68",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "js-sys@0.3.95",
+            "wasm-bindgen@0.2.118"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1649,
+              "EndLine": 1657
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wasm-bindgen-macro@0.2.118",
+          "Name": "wasm-bindgen-macro",
+          "Identifier": {
+            "PURL": "pkg:cargo/wasm-bindgen-macro@0.2.118",
+            "UID": "a23d61362c47eb27"
+          },
+          "Version": "0.2.118",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "quote@1.0.45",
+            "wasm-bindgen-macro-support@0.2.118"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1659,
+              "EndLine": 1667
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wasm-bindgen-macro-support@0.2.118",
+          "Name": "wasm-bindgen-macro-support",
+          "Identifier": {
+            "PURL": "pkg:cargo/wasm-bindgen-macro-support@0.2.118",
+            "UID": "b835707ee6c21304"
+          },
+          "Version": "0.2.118",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "bumpalo@3.20.2",
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117",
+            "wasm-bindgen-shared@0.2.118"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1669,
+              "EndLine": 1680
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wasm-bindgen-shared@0.2.118",
+          "Name": "wasm-bindgen-shared",
+          "Identifier": {
+            "PURL": "pkg:cargo/wasm-bindgen-shared@0.2.118",
+            "UID": "8d1e53d7201dc879"
+          },
+          "Version": "0.2.118",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "unicode-ident@1.0.24"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1682,
+              "EndLine": 1689
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wasm-encoder@0.244.0",
+          "Name": "wasm-encoder",
+          "Identifier": {
+            "PURL": "pkg:cargo/wasm-encoder@0.244.0",
+            "UID": "9a05cb7dc6f6e269"
+          },
+          "Version": "0.244.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "leb128fmt@0.1.0",
+            "wasmparser@0.244.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1691,
+              "EndLine": 1699
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wasm-metadata@0.244.0",
+          "Name": "wasm-metadata",
+          "Identifier": {
+            "PURL": "pkg:cargo/wasm-metadata@0.244.0",
+            "UID": "1280d2ea4b6e6f19"
+          },
+          "Version": "0.244.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "anyhow@1.0.102",
+            "indexmap@2.14.0",
+            "wasm-encoder@0.244.0",
+            "wasmparser@0.244.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1701,
+              "EndLine": 1711
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wasmparser@0.244.0",
+          "Name": "wasmparser",
+          "Identifier": {
+            "PURL": "pkg:cargo/wasmparser@0.244.0",
+            "UID": "1bf77e65cbda7f90"
+          },
+          "Version": "0.244.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "bitflags@2.11.1",
+            "hashbrown@0.15.5",
+            "indexmap@2.14.0",
+            "semver@1.0.28"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1713,
+              "EndLine": 1723
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "web-sys@0.3.95",
+          "Name": "web-sys",
+          "Identifier": {
+            "PURL": "pkg:cargo/web-sys@0.3.95",
+            "UID": "31e17d096a0d529d"
+          },
+          "Version": "0.3.95",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "js-sys@0.3.95",
+            "wasm-bindgen@0.2.118"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1725,
+              "EndLine": 1733
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "web-time@1.1.0",
+          "Name": "web-time",
+          "Identifier": {
+            "PURL": "pkg:cargo/web-time@1.1.0",
+            "UID": "859f9aff478960e6"
+          },
+          "Version": "1.1.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "js-sys@0.3.95",
+            "wasm-bindgen@0.2.118"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1735,
+              "EndLine": 1743
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "webpki-roots@1.0.7",
+          "Name": "webpki-roots",
+          "Identifier": {
+            "PURL": "pkg:cargo/webpki-roots@1.0.7",
+            "UID": "d02a371204d1b76d"
+          },
+          "Version": "1.0.7",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "rustls-pki-types@1.14.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1745,
+              "EndLine": 1752
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows-core@0.62.2",
+          "Name": "windows-core",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows-core@0.62.2",
+            "UID": "3e39e19b7b300e16"
+          },
+          "Version": "0.62.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "windows-implement@0.60.2",
+            "windows-interface@0.59.3",
+            "windows-link@0.2.1",
+            "windows-result@0.4.1",
+            "windows-strings@0.5.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1754,
+              "EndLine": 1765
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows-implement@0.60.2",
+          "Name": "windows-implement",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows-implement@0.60.2",
+            "UID": "105e8d88d408dc4c"
+          },
+          "Version": "0.60.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1767,
+              "EndLine": 1776
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows-interface@0.59.3",
+          "Name": "windows-interface",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows-interface@0.59.3",
+            "UID": "d0fb3b8de2ca14ea"
+          },
+          "Version": "0.59.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1778,
+              "EndLine": 1787
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows-link@0.2.1",
+          "Name": "windows-link",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows-link@0.2.1",
+            "UID": "744061f71b004ccc"
+          },
+          "Version": "0.2.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1789,
+              "EndLine": 1793
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows-result@0.4.1",
+          "Name": "windows-result",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows-result@0.4.1",
+            "UID": "b2a72cc0d9122a6"
+          },
+          "Version": "0.4.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "windows-link@0.2.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1795,
+              "EndLine": 1802
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows-strings@0.5.1",
+          "Name": "windows-strings",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows-strings@0.5.1",
+            "UID": "e93e38d98134f731"
+          },
+          "Version": "0.5.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "windows-link@0.2.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1804,
+              "EndLine": 1811
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows-sys@0.52.0",
+          "Name": "windows-sys",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows-sys@0.52.0",
+            "UID": "cfd2deaecc39d3c2"
+          },
+          "Version": "0.52.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "windows-targets@0.52.6"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1813,
+              "EndLine": 1820
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows-sys@0.60.2",
+          "Name": "windows-sys",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows-sys@0.60.2",
+            "UID": "75b98fc77b07a5e8"
+          },
+          "Version": "0.60.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "windows-targets@0.53.5"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1822,
+              "EndLine": 1829
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows-sys@0.61.2",
+          "Name": "windows-sys",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows-sys@0.61.2",
+            "UID": "f7b1fee78862f944"
+          },
+          "Version": "0.61.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "windows-link@0.2.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1831,
+              "EndLine": 1838
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows-targets@0.52.6",
+          "Name": "windows-targets",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows-targets@0.52.6",
+            "UID": "9c27ef034308cd16"
+          },
+          "Version": "0.52.6",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "windows_aarch64_gnullvm@0.52.6",
+            "windows_aarch64_msvc@0.52.6",
+            "windows_i686_gnu@0.52.6",
+            "windows_i686_gnullvm@0.52.6",
+            "windows_i686_msvc@0.52.6",
+            "windows_x86_64_gnu@0.52.6",
+            "windows_x86_64_gnullvm@0.52.6",
+            "windows_x86_64_msvc@0.52.6"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1840,
+              "EndLine": 1854
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows-targets@0.53.5",
+          "Name": "windows-targets",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows-targets@0.53.5",
+            "UID": "f20c74d3ebdeec22"
+          },
+          "Version": "0.53.5",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "windows-link@0.2.1",
+            "windows_aarch64_gnullvm@0.53.1",
+            "windows_aarch64_msvc@0.53.1",
+            "windows_i686_gnu@0.53.1",
+            "windows_i686_gnullvm@0.53.1",
+            "windows_i686_msvc@0.53.1",
+            "windows_x86_64_gnu@0.53.1",
+            "windows_x86_64_gnullvm@0.53.1",
+            "windows_x86_64_msvc@0.53.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1856,
+              "EndLine": 1871
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_aarch64_gnullvm@0.52.6",
+          "Name": "windows_aarch64_gnullvm",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_aarch64_gnullvm@0.52.6",
+            "UID": "5350e816f5803df7"
+          },
+          "Version": "0.52.6",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1873,
+              "EndLine": 1877
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_aarch64_gnullvm@0.53.1",
+          "Name": "windows_aarch64_gnullvm",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_aarch64_gnullvm@0.53.1",
+            "UID": "c71c32aebc9219c6"
+          },
+          "Version": "0.53.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1879,
+              "EndLine": 1883
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_aarch64_msvc@0.52.6",
+          "Name": "windows_aarch64_msvc",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_aarch64_msvc@0.52.6",
+            "UID": "deee7a4803642857"
+          },
+          "Version": "0.52.6",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1885,
+              "EndLine": 1889
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_aarch64_msvc@0.53.1",
+          "Name": "windows_aarch64_msvc",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_aarch64_msvc@0.53.1",
+            "UID": "33d16d1b0a10ec31"
+          },
+          "Version": "0.53.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1891,
+              "EndLine": 1895
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_i686_gnu@0.52.6",
+          "Name": "windows_i686_gnu",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_i686_gnu@0.52.6",
+            "UID": "9b83fb40e647b11e"
+          },
+          "Version": "0.52.6",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1897,
+              "EndLine": 1901
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_i686_gnu@0.53.1",
+          "Name": "windows_i686_gnu",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_i686_gnu@0.53.1",
+            "UID": "be17ff6da3026d02"
+          },
+          "Version": "0.53.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1903,
+              "EndLine": 1907
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_i686_gnullvm@0.52.6",
+          "Name": "windows_i686_gnullvm",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_i686_gnullvm@0.52.6",
+            "UID": "f632e77aca21547f"
+          },
+          "Version": "0.52.6",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1909,
+              "EndLine": 1913
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_i686_gnullvm@0.53.1",
+          "Name": "windows_i686_gnullvm",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_i686_gnullvm@0.53.1",
+            "UID": "fa68a3561288f22b"
+          },
+          "Version": "0.53.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1915,
+              "EndLine": 1919
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_i686_msvc@0.52.6",
+          "Name": "windows_i686_msvc",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_i686_msvc@0.52.6",
+            "UID": "337ec46ae7aca22e"
+          },
+          "Version": "0.52.6",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1921,
+              "EndLine": 1925
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_i686_msvc@0.53.1",
+          "Name": "windows_i686_msvc",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_i686_msvc@0.53.1",
+            "UID": "29879b920fe81f33"
+          },
+          "Version": "0.53.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1927,
+              "EndLine": 1931
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_x86_64_gnu@0.52.6",
+          "Name": "windows_x86_64_gnu",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_x86_64_gnu@0.52.6",
+            "UID": "2f212bb6217478a9"
+          },
+          "Version": "0.52.6",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1933,
+              "EndLine": 1937
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_x86_64_gnu@0.53.1",
+          "Name": "windows_x86_64_gnu",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_x86_64_gnu@0.53.1",
+            "UID": "f4bbf895cdb16b0"
+          },
+          "Version": "0.53.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1939,
+              "EndLine": 1943
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_x86_64_gnullvm@0.52.6",
+          "Name": "windows_x86_64_gnullvm",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_x86_64_gnullvm@0.52.6",
+            "UID": "dfea565d60911b6c"
+          },
+          "Version": "0.52.6",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1945,
+              "EndLine": 1949
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_x86_64_gnullvm@0.53.1",
+          "Name": "windows_x86_64_gnullvm",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_x86_64_gnullvm@0.53.1",
+            "UID": "5007fafccc77421d"
+          },
+          "Version": "0.53.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1951,
+              "EndLine": 1955
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_x86_64_msvc@0.52.6",
+          "Name": "windows_x86_64_msvc",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_x86_64_msvc@0.52.6",
+            "UID": "20ea9087b34e03a1"
+          },
+          "Version": "0.52.6",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1957,
+              "EndLine": 1961
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "windows_x86_64_msvc@0.53.1",
+          "Name": "windows_x86_64_msvc",
+          "Identifier": {
+            "PURL": "pkg:cargo/windows_x86_64_msvc@0.53.1",
+            "UID": "7b2bb7f6eb04976e"
+          },
+          "Version": "0.53.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1963,
+              "EndLine": 1967
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wit-bindgen@0.51.0",
+          "Name": "wit-bindgen",
+          "Identifier": {
+            "PURL": "pkg:cargo/wit-bindgen@0.51.0",
+            "UID": "77236c5234d3e506"
+          },
+          "Version": "0.51.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "wit-bindgen-rust-macro@0.51.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1969,
+              "EndLine": 1976
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wit-bindgen@0.57.1",
+          "Name": "wit-bindgen",
+          "Identifier": {
+            "PURL": "pkg:cargo/wit-bindgen@0.57.1",
+            "UID": "f09b1e863c9533eb"
+          },
+          "Version": "0.57.1",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 1978,
+              "EndLine": 1982
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wit-bindgen-core@0.51.0",
+          "Name": "wit-bindgen-core",
+          "Identifier": {
+            "PURL": "pkg:cargo/wit-bindgen-core@0.51.0",
+            "UID": "df9180a056c47bd3"
+          },
+          "Version": "0.51.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "anyhow@1.0.102",
+            "heck@0.5.0",
+            "wit-parser@0.244.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1984,
+              "EndLine": 1993
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wit-bindgen-rust@0.51.0",
+          "Name": "wit-bindgen-rust",
+          "Identifier": {
+            "PURL": "pkg:cargo/wit-bindgen-rust@0.51.0",
+            "UID": "96f684e7a8bb4526"
+          },
+          "Version": "0.51.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "anyhow@1.0.102",
+            "heck@0.5.0",
+            "indexmap@2.14.0",
+            "prettyplease@0.2.37",
+            "syn@2.0.117",
+            "wasm-metadata@0.244.0",
+            "wit-bindgen-core@0.51.0",
+            "wit-component@0.244.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 1995,
+              "EndLine": 2009
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wit-bindgen-rust-macro@0.51.0",
+          "Name": "wit-bindgen-rust-macro",
+          "Identifier": {
+            "PURL": "pkg:cargo/wit-bindgen-rust-macro@0.51.0",
+            "UID": "139ffbf0a8226d80"
+          },
+          "Version": "0.51.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "anyhow@1.0.102",
+            "prettyplease@0.2.37",
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117",
+            "wit-bindgen-core@0.51.0",
+            "wit-bindgen-rust@0.51.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 2011,
+              "EndLine": 2024
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wit-component@0.244.0",
+          "Name": "wit-component",
+          "Identifier": {
+            "PURL": "pkg:cargo/wit-component@0.244.0",
+            "UID": "c44ae763698e5c2e"
+          },
+          "Version": "0.244.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "anyhow@1.0.102",
+            "bitflags@2.11.1",
+            "indexmap@2.14.0",
+            "log@0.4.29",
+            "serde@1.0.228",
+            "serde_derive@1.0.228",
+            "serde_json@1.0.149",
+            "wasm-encoder@0.244.0",
+            "wasm-metadata@0.244.0",
+            "wasmparser@0.244.0",
+            "wit-parser@0.244.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 2026,
+              "EndLine": 2043
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "wit-parser@0.244.0",
+          "Name": "wit-parser",
+          "Identifier": {
+            "PURL": "pkg:cargo/wit-parser@0.244.0",
+            "UID": "440e8eb285766006"
+          },
+          "Version": "0.244.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "anyhow@1.0.102",
+            "id-arena@2.3.0",
+            "indexmap@2.14.0",
+            "log@0.4.29",
+            "semver@1.0.28",
+            "serde@1.0.228",
+            "serde_derive@1.0.228",
+            "serde_json@1.0.149",
+            "unicode-xid@0.2.6",
+            "wasmparser@0.244.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 2045,
+              "EndLine": 2061
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "writeable@0.6.3",
+          "Name": "writeable",
+          "Identifier": {
+            "PURL": "pkg:cargo/writeable@0.6.3",
+            "UID": "defcd0f45d1af366"
+          },
+          "Version": "0.6.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2063,
+              "EndLine": 2067
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "yoke@0.8.2",
+          "Name": "yoke",
+          "Identifier": {
+            "PURL": "pkg:cargo/yoke@0.8.2",
+            "UID": "a98934a04af33ebe"
+          },
+          "Version": "0.8.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "stable_deref_trait@1.2.1",
+            "yoke-derive@0.8.2",
+            "zerofrom@0.1.7"
+          ],
+          "Locations": [
+            {
+              "StartLine": 2069,
+              "EndLine": 2078
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "yoke-derive@0.8.2",
+          "Name": "yoke-derive",
+          "Identifier": {
+            "PURL": "pkg:cargo/yoke-derive@0.8.2",
+            "UID": "700652e66996cd7e"
+          },
+          "Version": "0.8.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117",
+            "synstructure@0.13.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 2080,
+              "EndLine": 2090
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "zerocopy@0.8.48",
+          "Name": "zerocopy",
+          "Identifier": {
+            "PURL": "pkg:cargo/zerocopy@0.8.48",
+            "UID": "85e1c68460807b89"
+          },
+          "Version": "0.8.48",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "zerocopy-derive@0.8.48"
+          ],
+          "Locations": [
+            {
+              "StartLine": 2092,
+              "EndLine": 2099
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "zerocopy-derive@0.8.48",
+          "Name": "zerocopy-derive",
+          "Identifier": {
+            "PURL": "pkg:cargo/zerocopy-derive@0.8.48",
+            "UID": "9ff238a1e8162891"
+          },
+          "Version": "0.8.48",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117"
+          ],
+          "Locations": [
+            {
+              "StartLine": 2101,
+              "EndLine": 2110
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "zerofrom@0.1.7",
+          "Name": "zerofrom",
+          "Identifier": {
+            "PURL": "pkg:cargo/zerofrom@0.1.7",
+            "UID": "7fff4c5385e99cf6"
+          },
+          "Version": "0.1.7",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "zerofrom-derive@0.1.7"
+          ],
+          "Locations": [
+            {
+              "StartLine": 2112,
+              "EndLine": 2119
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "zerofrom-derive@0.1.7",
+          "Name": "zerofrom-derive",
+          "Identifier": {
+            "PURL": "pkg:cargo/zerofrom-derive@0.1.7",
+            "UID": "77e6eee03c3af3bf"
+          },
+          "Version": "0.1.7",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117",
+            "synstructure@0.13.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 2121,
+              "EndLine": 2131
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "zeroize@1.8.2",
+          "Name": "zeroize",
+          "Identifier": {
+            "PURL": "pkg:cargo/zeroize@1.8.2",
+            "UID": "7757aa3224a25440"
+          },
+          "Version": "1.8.2",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2133,
+              "EndLine": 2137
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "zerotrie@0.2.4",
+          "Name": "zerotrie",
+          "Identifier": {
+            "PURL": "pkg:cargo/zerotrie@0.2.4",
+            "UID": "ccf4880a841fde54"
+          },
+          "Version": "0.2.4",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "displaydoc@0.2.5",
+            "yoke@0.8.2",
+            "zerofrom@0.1.7"
+          ],
+          "Locations": [
+            {
+              "StartLine": 2139,
+              "EndLine": 2148
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "zerovec@0.11.6",
+          "Name": "zerovec",
+          "Identifier": {
+            "PURL": "pkg:cargo/zerovec@0.11.6",
+            "UID": "fc8f874e55f78649"
+          },
+          "Version": "0.11.6",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "yoke@0.8.2",
+            "zerofrom@0.1.7",
+            "zerovec-derive@0.11.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 2150,
+              "EndLine": 2159
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "zerovec-derive@0.11.3",
+          "Name": "zerovec-derive",
+          "Identifier": {
+            "PURL": "pkg:cargo/zerovec-derive@0.11.3",
+            "UID": "3c1fad35228b37d6"
+          },
+          "Version": "0.11.3",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "proc-macro2@1.0.106",
+            "quote@1.0.45",
+            "syn@2.0.117"
+          ],
+          "Locations": [
+            {
+              "StartLine": 2161,
+              "EndLine": 2170
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        },
+        {
+          "ID": "zmij@1.0.21",
+          "Name": "zmij",
+          "Identifier": {
+            "PURL": "pkg:cargo/zmij@1.0.21",
+            "UID": "9b6e2c869b237c23"
+          },
+          "Version": "1.0.21",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2172,
+              "EndLine": 2176
+            }
+          ],
+          "AnalyzedBy": "cargo"
+        }
+      ]
+    }
+  ]
+}

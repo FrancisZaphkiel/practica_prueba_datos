@@ -1,0 +1,1287 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.70.0"
+  },
+  "ReportID": "019dd7d2-1bce-7071-a2de-ce05f860aa1f",
+  "CreatedAt": "2026-04-29T01:59:24.366030526-04:00",
+  "ArtifactID": "sha256:22d1c2c6698832eaf0df7dd57215b855c9885370ce718c771fa22f7ef33a472c",
+  "ArtifactName": "/home/francisco/Documentos/practica_prueba/cloned_repos/lumen",
+  "ArtifactType": "repository",
+  "Metadata": {
+    "RepoURL": "https://github.com/ory/lumen.git",
+    "Branch": "main",
+    "Commit": "835e0a06ab2194373acc28aca0cbe8d89e436b41",
+    "CommitMsg": "fix(index): skip files that fail to chunk instead of aborting the run (#139)\n\nA single un-parseable file (e.g. a docs code-example snippet without\na `package` declaration) used to abort the entire indexing run. Treat\nchunker errors as per-file skips, mirroring the existing permission-denied\nand binary-file handling. Persist the file's real content hash so that\nre-runs are no-ops until the source actually changes.\n\nSurfaces a \"skipped N files (parse errors — see debug log)\" line in the\nCLI summary and a `files_skipped` field in the structured log.\n\nCo-authored-by: Claude Opus 4.7 \u003cnoreply@anthropic.com\u003e",
+    "Author": "hackerman \u003c3372410+aeneasr@users.noreply.github.com\u003e",
+    "Committer": "GitHub \u003cnoreply@github.com\u003e"
+  },
+  "Results": [
+    {
+      "Target": "bench-swe/go.mod",
+      "Class": "lang-pkgs",
+      "Type": "gomod",
+      "Packages": [
+        {
+          "ID": "github.com/aeneasr/lumen/bench-swe",
+          "Name": "github.com/aeneasr/lumen/bench-swe",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/aeneasr/lumen/bench-swe",
+            "UID": "1743b83135d94b1c"
+          },
+          "Relationship": "root",
+          "DependsOn": [
+            "github.com/pterm/pterm@v0.12.83",
+            "github.com/spf13/cobra@v1.9.1",
+            "golang.org/x/sync@v0.19.0",
+            "golang.org/x/term@v0.41.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/pterm/pterm@v0.12.83",
+          "Name": "github.com/pterm/pterm",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/pterm/pterm@v0.12.83",
+            "UID": "ac9b363819a84408"
+          },
+          "Version": "v0.12.83",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "atomicgo.dev/cursor@v0.2.0",
+            "atomicgo.dev/keyboard@v0.2.9",
+            "atomicgo.dev/schedule@v0.1.0",
+            "github.com/gookit/color@v1.6.0",
+            "github.com/lithammer/fuzzysearch@v1.1.8",
+            "github.com/mattn/go-runewidth@v0.0.20",
+            "golang.org/x/term@v0.41.0",
+            "golang.org/x/text@v0.34.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/spf13/cobra@v1.9.1",
+          "Name": "github.com/spf13/cobra",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/spf13/cobra@v1.9.1",
+            "UID": "d4f46c93d7fc1668"
+          },
+          "Version": "v1.9.1",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/inconshreveable/mousetrap@v1.1.0",
+            "github.com/spf13/pflag@v1.0.6"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/sync@v0.19.0",
+          "Name": "golang.org/x/sync",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/sync@v0.19.0",
+            "UID": "852d81a5342c0c73"
+          },
+          "Version": "v0.19.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Relationship": "direct",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/term@v0.41.0",
+          "Name": "golang.org/x/term",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/term@v0.41.0",
+            "UID": "e79adf818bd54b7b"
+          },
+          "Version": "v0.41.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "golang.org/x/sys@v0.42.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "atomicgo.dev/cursor@v0.2.0",
+          "Name": "atomicgo.dev/cursor",
+          "Identifier": {
+            "PURL": "pkg:golang/atomicgo.dev/cursor@v0.2.0",
+            "UID": "f44b6b819b77415f"
+          },
+          "Version": "v0.2.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "atomicgo.dev/keyboard@v0.2.9",
+          "Name": "atomicgo.dev/keyboard",
+          "Identifier": {
+            "PURL": "pkg:golang/atomicgo.dev/keyboard@v0.2.9",
+            "UID": "51974104d45e47ab"
+          },
+          "Version": "v0.2.9",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/containerd/console@v1.0.5"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "atomicgo.dev/schedule@v0.1.0",
+          "Name": "atomicgo.dev/schedule",
+          "Identifier": {
+            "PURL": "pkg:golang/atomicgo.dev/schedule@v0.1.0",
+            "UID": "3d76ae7cee1fda58"
+          },
+          "Version": "v0.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/clipperhouse/uax29/v2@v2.7.0",
+          "Name": "github.com/clipperhouse/uax29/v2",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/clipperhouse/uax29/v2@v2.7.0",
+            "UID": "33b4c6d60721b4b5"
+          },
+          "Version": "v2.7.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/containerd/console@v1.0.5",
+          "Name": "github.com/containerd/console",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/containerd/console@v1.0.5",
+            "UID": "925d80b74638ad8f"
+          },
+          "Version": "v1.0.5",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "golang.org/x/sys@v0.42.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/gookit/color@v1.6.0",
+          "Name": "github.com/gookit/color",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/gookit/color@v1.6.0",
+            "UID": "591000eacbfb4459"
+          },
+          "Version": "v1.6.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/xo/terminfo@v0.0.0-20220910002029-abceb7e1c41e",
+            "golang.org/x/sys@v0.42.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/inconshreveable/mousetrap@v1.1.0",
+          "Name": "github.com/inconshreveable/mousetrap",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/inconshreveable/mousetrap@v1.1.0",
+            "UID": "d6bd6ddbc8f5f19f"
+          },
+          "Version": "v1.1.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/lithammer/fuzzysearch@v1.1.8",
+          "Name": "github.com/lithammer/fuzzysearch",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/lithammer/fuzzysearch@v1.1.8",
+            "UID": "7e2c57cff56f392f"
+          },
+          "Version": "v1.1.8",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "golang.org/x/text@v0.34.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/mattn/go-runewidth@v0.0.20",
+          "Name": "github.com/mattn/go-runewidth",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/mattn/go-runewidth@v0.0.20",
+            "UID": "39ad6b89bd516f04"
+          },
+          "Version": "v0.0.20",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/clipperhouse/uax29/v2@v2.7.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/spf13/pflag@v1.0.6",
+          "Name": "github.com/spf13/pflag",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/spf13/pflag@v1.0.6",
+            "UID": "24229111ef94395b"
+          },
+          "Version": "v1.0.6",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/xo/terminfo@v0.0.0-20220910002029-abceb7e1c41e",
+          "Name": "github.com/xo/terminfo",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/xo/terminfo@v0.0.0-20220910002029-abceb7e1c41e",
+            "UID": "3bf9202e92e517bd"
+          },
+          "Version": "v0.0.0-20220910002029-abceb7e1c41e",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/sys@v0.42.0",
+          "Name": "golang.org/x/sys",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/sys@v0.42.0",
+            "UID": "38c6677ca5b9d963"
+          },
+          "Version": "v0.42.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/text@v0.34.0",
+          "Name": "golang.org/x/text",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/text@v0.34.0",
+            "UID": "1f1e33644d99519e"
+          },
+          "Version": "v0.34.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        }
+      ]
+    },
+    {
+      "Target": "go.mod",
+      "Class": "lang-pkgs",
+      "Type": "gomod",
+      "Packages": [
+        {
+          "ID": "github.com/ory/lumen",
+          "Name": "github.com/ory/lumen",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/ory/lumen",
+            "UID": "eaa07b065379735c"
+          },
+          "Relationship": "root",
+          "DependsOn": [
+            "github.com/alexaandru/go-sitter-forest/dart@v1.9.4",
+            "github.com/asg017/sqlite-vec-go-bindings@v0.1.6",
+            "github.com/bradleyjkemp/cupaloy/v2@v2.8.0",
+            "github.com/fsnotify/fsnotify@v1.9.0",
+            "github.com/gofrs/flock@v0.13.0",
+            "github.com/knadh/koanf/parsers/yaml@v1.1.0",
+            "github.com/knadh/koanf/providers/confmap@v1.0.0",
+            "github.com/knadh/koanf/providers/file@v1.2.1",
+            "github.com/knadh/koanf/v2@v2.3.4",
+            "github.com/mattn/go-sqlite3@v1.14.34",
+            "github.com/modelcontextprotocol/go-sdk@v1.3.1",
+            "github.com/pterm/pterm@v0.12.83",
+            "github.com/sabhiram/go-gitignore@v0.0.0-20210923224102-525f6e181f06",
+            "github.com/sethvargo/go-retry@v0.3.0",
+            "github.com/smacker/go-tree-sitter@v0.0.0-20240827094217-dd81d9e9be82",
+            "github.com/spf13/cobra@v1.10.2",
+            "github.com/stretchr/testify@v1.11.1",
+            "golang.org/x/term@v0.40.0",
+            "gopkg.in/yaml.v3@v3.0.1",
+            "github.com/alexaandru/go-sitter-forest/svelte@v1.9.2",
+            "github.com/rogpeppe/go-internal@v1.14.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/alexaandru/go-sitter-forest/dart@v1.9.4",
+          "Name": "github.com/alexaandru/go-sitter-forest/dart",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/alexaandru/go-sitter-forest/dart@v1.9.4",
+            "UID": "69a2f2e5969f24e2"
+          },
+          "Version": "v1.9.4",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/asg017/sqlite-vec-go-bindings@v0.1.6",
+          "Name": "github.com/asg017/sqlite-vec-go-bindings",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/asg017/sqlite-vec-go-bindings@v0.1.6",
+            "UID": "bdef9a021fd59795"
+          },
+          "Version": "v0.1.6",
+          "Relationship": "direct",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/bradleyjkemp/cupaloy/v2@v2.8.0",
+          "Name": "github.com/bradleyjkemp/cupaloy/v2",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/bradleyjkemp/cupaloy/v2@v2.8.0",
+            "UID": "a07af353f904e5d1"
+          },
+          "Version": "v2.8.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/davecgh/go-spew@v1.1.1",
+            "github.com/pmezard/go-difflib@v1.0.0",
+            "github.com/stretchr/testify@v1.11.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/fsnotify/fsnotify@v1.9.0",
+          "Name": "github.com/fsnotify/fsnotify",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/fsnotify/fsnotify@v1.9.0",
+            "UID": "3423f3fcc78672ee"
+          },
+          "Version": "v1.9.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "golang.org/x/sys@v0.41.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/gofrs/flock@v0.13.0",
+          "Name": "github.com/gofrs/flock",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/gofrs/flock@v0.13.0",
+            "UID": "4ca7615016c67aac"
+          },
+          "Version": "v0.13.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/stretchr/testify@v1.11.1",
+            "golang.org/x/sys@v0.41.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/knadh/koanf/parsers/yaml@v1.1.0",
+          "Name": "github.com/knadh/koanf/parsers/yaml",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/knadh/koanf/parsers/yaml@v1.1.0",
+            "UID": "b10ed48a85c4007e"
+          },
+          "Version": "v1.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/stretchr/testify@v1.11.1",
+            "go.yaml.in/yaml/v3@v3.0.4"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/knadh/koanf/providers/confmap@v1.0.0",
+          "Name": "github.com/knadh/koanf/providers/confmap",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/knadh/koanf/providers/confmap@v1.0.0",
+            "UID": "935d1215d2be88e3"
+          },
+          "Version": "v1.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/knadh/koanf/maps@v0.1.2"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/knadh/koanf/providers/file@v1.2.1",
+          "Name": "github.com/knadh/koanf/providers/file",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/knadh/koanf/providers/file@v1.2.1",
+            "UID": "c8171ee2c81de18b"
+          },
+          "Version": "v1.2.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/fsnotify/fsnotify@v1.9.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/knadh/koanf/v2@v2.3.4",
+          "Name": "github.com/knadh/koanf/v2",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/knadh/koanf/v2@v2.3.4",
+            "UID": "54f4b0a3897fc38e"
+          },
+          "Version": "v2.3.4",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/go-viper/mapstructure/v2@v2.4.0",
+            "github.com/knadh/koanf/maps@v0.1.2",
+            "github.com/mitchellh/copystructure@v1.2.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/mattn/go-sqlite3@v1.14.34",
+          "Name": "github.com/mattn/go-sqlite3",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/mattn/go-sqlite3@v1.14.34",
+            "UID": "730f4d0aa878894e"
+          },
+          "Version": "v1.14.34",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/modelcontextprotocol/go-sdk@v1.3.1",
+          "Name": "github.com/modelcontextprotocol/go-sdk",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/modelcontextprotocol/go-sdk@v1.3.1",
+            "UID": "b6ebc8b0deeb65f3"
+          },
+          "Version": "v1.3.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/google/jsonschema-go@v0.4.2",
+            "github.com/segmentio/encoding@v0.5.3",
+            "github.com/yosida95/uritemplate/v3@v3.0.2",
+            "golang.org/x/oauth2@v0.30.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/pterm/pterm@v0.12.83",
+          "Name": "github.com/pterm/pterm",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/pterm/pterm@v0.12.83",
+            "UID": "8d93994c3ce28758"
+          },
+          "Version": "v0.12.83",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "atomicgo.dev/cursor@v0.2.0",
+            "atomicgo.dev/keyboard@v0.2.9",
+            "atomicgo.dev/schedule@v0.1.0",
+            "github.com/gookit/color@v1.6.0",
+            "github.com/lithammer/fuzzysearch@v1.1.8",
+            "github.com/mattn/go-runewidth@v0.0.20",
+            "golang.org/x/term@v0.40.0",
+            "golang.org/x/text@v0.34.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/sabhiram/go-gitignore@v0.0.0-20210923224102-525f6e181f06",
+          "Name": "github.com/sabhiram/go-gitignore",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/sabhiram/go-gitignore@v0.0.0-20210923224102-525f6e181f06",
+            "UID": "2e12d057d863ca04"
+          },
+          "Version": "v0.0.0-20210923224102-525f6e181f06",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/stretchr/testify@v1.11.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/sethvargo/go-retry@v0.3.0",
+          "Name": "github.com/sethvargo/go-retry",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/sethvargo/go-retry@v0.3.0",
+            "UID": "4a8a414034e66537"
+          },
+          "Version": "v0.3.0",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Relationship": "direct",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/smacker/go-tree-sitter@v0.0.0-20240827094217-dd81d9e9be82",
+          "Name": "github.com/smacker/go-tree-sitter",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/smacker/go-tree-sitter@v0.0.0-20240827094217-dd81d9e9be82",
+            "UID": "fca45fcae2d25a39"
+          },
+          "Version": "v0.0.0-20240827094217-dd81d9e9be82",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/stretchr/testify@v1.11.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/spf13/cobra@v1.10.2",
+          "Name": "github.com/spf13/cobra",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/spf13/cobra@v1.10.2",
+            "UID": "ee9ff57f31e616de"
+          },
+          "Version": "v1.10.2",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/inconshreveable/mousetrap@v1.1.0",
+            "github.com/spf13/pflag@v1.0.9",
+            "go.yaml.in/yaml/v3@v3.0.4"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/stretchr/testify@v1.11.1",
+          "Name": "github.com/stretchr/testify",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/stretchr/testify@v1.11.1",
+            "UID": "a1b1cc2d6effa894"
+          },
+          "Version": "v1.11.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/davecgh/go-spew@v1.1.1",
+            "github.com/pmezard/go-difflib@v1.0.0",
+            "gopkg.in/yaml.v3@v3.0.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/term@v0.40.0",
+          "Name": "golang.org/x/term",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/term@v0.40.0",
+            "UID": "e14aa641a22f7342"
+          },
+          "Version": "v0.40.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "golang.org/x/sys@v0.41.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "gopkg.in/yaml.v3@v3.0.1",
+          "Name": "gopkg.in/yaml.v3",
+          "Identifier": {
+            "PURL": "pkg:golang/gopkg.in/yaml.v3@v3.0.1",
+            "UID": "ccaf474fd2f28f8"
+          },
+          "Version": "v3.0.1",
+          "Licenses": [
+            "Apache-2.0",
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "atomicgo.dev/cursor@v0.2.0",
+          "Name": "atomicgo.dev/cursor",
+          "Identifier": {
+            "PURL": "pkg:golang/atomicgo.dev/cursor@v0.2.0",
+            "UID": "982cf7be1f58967c"
+          },
+          "Version": "v0.2.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "atomicgo.dev/keyboard@v0.2.9",
+          "Name": "atomicgo.dev/keyboard",
+          "Identifier": {
+            "PURL": "pkg:golang/atomicgo.dev/keyboard@v0.2.9",
+            "UID": "4c2151112d825874"
+          },
+          "Version": "v0.2.9",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/containerd/console@v1.0.5"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "atomicgo.dev/schedule@v0.1.0",
+          "Name": "atomicgo.dev/schedule",
+          "Identifier": {
+            "PURL": "pkg:golang/atomicgo.dev/schedule@v0.1.0",
+            "UID": "43f7b89eda4547"
+          },
+          "Version": "v0.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/alexaandru/go-sitter-forest/svelte@v1.9.2",
+          "Name": "github.com/alexaandru/go-sitter-forest/svelte",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/alexaandru/go-sitter-forest/svelte@v1.9.2",
+            "UID": "75b81cb4538f27fc"
+          },
+          "Version": "v1.9.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/clipperhouse/uax29/v2@v2.7.0",
+          "Name": "github.com/clipperhouse/uax29/v2",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/clipperhouse/uax29/v2@v2.7.0",
+            "UID": "3a1b0fb20263ceca"
+          },
+          "Version": "v2.7.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/containerd/console@v1.0.5",
+          "Name": "github.com/containerd/console",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/containerd/console@v1.0.5",
+            "UID": "5821c84d14fe2108"
+          },
+          "Version": "v1.0.5",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "golang.org/x/sys@v0.41.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/davecgh/go-spew@v1.1.1",
+          "Name": "github.com/davecgh/go-spew",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/davecgh/go-spew@v1.1.1",
+            "UID": "6c9c0153ac303c60"
+          },
+          "Version": "v1.1.1",
+          "Licenses": [
+            "ISC"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/go-viper/mapstructure/v2@v2.4.0",
+          "Name": "github.com/go-viper/mapstructure/v2",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/go-viper/mapstructure/v2@v2.4.0",
+            "UID": "9d3f35d544580c0d"
+          },
+          "Version": "v2.4.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/google/jsonschema-go@v0.4.2",
+          "Name": "github.com/google/jsonschema-go",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/google/jsonschema-go@v0.4.2",
+            "UID": "4c57b7779c179a9"
+          },
+          "Version": "v0.4.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/gookit/color@v1.6.0",
+          "Name": "github.com/gookit/color",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/gookit/color@v1.6.0",
+            "UID": "cd6e09b2ea055002"
+          },
+          "Version": "v1.6.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/xo/terminfo@v0.0.0-20220910002029-abceb7e1c41e",
+            "golang.org/x/sys@v0.41.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/inconshreveable/mousetrap@v1.1.0",
+          "Name": "github.com/inconshreveable/mousetrap",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/inconshreveable/mousetrap@v1.1.0",
+            "UID": "2311535f04cabe1c"
+          },
+          "Version": "v1.1.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/knadh/koanf/maps@v0.1.2",
+          "Name": "github.com/knadh/koanf/maps",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/knadh/koanf/maps@v0.1.2",
+            "UID": "f1b176514afb9207"
+          },
+          "Version": "v0.1.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/mitchellh/copystructure@v1.2.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/lithammer/fuzzysearch@v1.1.8",
+          "Name": "github.com/lithammer/fuzzysearch",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/lithammer/fuzzysearch@v1.1.8",
+            "UID": "7b2f8ebfce89088c"
+          },
+          "Version": "v1.1.8",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "golang.org/x/text@v0.34.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/mattn/go-runewidth@v0.0.20",
+          "Name": "github.com/mattn/go-runewidth",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/mattn/go-runewidth@v0.0.20",
+            "UID": "ca883b5ea36cd8bf"
+          },
+          "Version": "v0.0.20",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/clipperhouse/uax29/v2@v2.7.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/mitchellh/copystructure@v1.2.0",
+          "Name": "github.com/mitchellh/copystructure",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/mitchellh/copystructure@v1.2.0",
+            "UID": "62719f9c27a8a118"
+          },
+          "Version": "v1.2.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/mitchellh/reflectwalk@v1.0.2"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/mitchellh/reflectwalk@v1.0.2",
+          "Name": "github.com/mitchellh/reflectwalk",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/mitchellh/reflectwalk@v1.0.2",
+            "UID": "d4546d6978490d57"
+          },
+          "Version": "v1.0.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/pmezard/go-difflib@v1.0.0",
+          "Name": "github.com/pmezard/go-difflib",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/pmezard/go-difflib@v1.0.0",
+            "UID": "c263706b9c7c390a"
+          },
+          "Version": "v1.0.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/rogpeppe/go-internal@v1.14.1",
+          "Name": "github.com/rogpeppe/go-internal",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/rogpeppe/go-internal@v1.14.1",
+            "UID": "536840e39b3636a4"
+          },
+          "Version": "v1.14.1",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "golang.org/x/sys@v0.41.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/segmentio/asm@v1.1.3",
+          "Name": "github.com/segmentio/asm",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/segmentio/asm@v1.1.3",
+            "UID": "5973126a35812961"
+          },
+          "Version": "v1.1.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "golang.org/x/sys@v0.41.0"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/segmentio/encoding@v0.5.3",
+          "Name": "github.com/segmentio/encoding",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/segmentio/encoding@v0.5.3",
+            "UID": "67962accee861789"
+          },
+          "Version": "v0.5.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/segmentio/asm@v1.1.3"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/spf13/pflag@v1.0.9",
+          "Name": "github.com/spf13/pflag",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/spf13/pflag@v1.0.9",
+            "UID": "a3ec1e00ac10bace"
+          },
+          "Version": "v1.0.9",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/xo/terminfo@v0.0.0-20220910002029-abceb7e1c41e",
+          "Name": "github.com/xo/terminfo",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/xo/terminfo@v0.0.0-20220910002029-abceb7e1c41e",
+            "UID": "9fbcd5e7e43a6dfa"
+          },
+          "Version": "v0.0.0-20220910002029-abceb7e1c41e",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/yosida95/uritemplate/v3@v3.0.2",
+          "Name": "github.com/yosida95/uritemplate/v3",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/yosida95/uritemplate/v3@v3.0.2",
+            "UID": "f438dc51c78469c"
+          },
+          "Version": "v3.0.2",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "go.yaml.in/yaml/v3@v3.0.4",
+          "Name": "go.yaml.in/yaml/v3",
+          "Identifier": {
+            "PURL": "pkg:golang/go.yaml.in/yaml/v3@v3.0.4",
+            "UID": "46ea9ab0159dfd3e"
+          },
+          "Version": "v3.0.4",
+          "Licenses": [
+            "Apache-2.0",
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/oauth2@v0.30.0",
+          "Name": "golang.org/x/oauth2",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/oauth2@v0.30.0",
+            "UID": "cf571549cd45afa3"
+          },
+          "Version": "v0.30.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/sys@v0.41.0",
+          "Name": "golang.org/x/sys",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/sys@v0.41.0",
+            "UID": "c37973fe46641f44"
+          },
+          "Version": "v0.41.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "golang.org/x/text@v0.34.0",
+          "Name": "golang.org/x/text",
+          "Identifier": {
+            "PURL": "pkg:golang/golang.org/x/text@v0.34.0",
+            "UID": "41955ab91be36615"
+          },
+          "Version": "v0.34.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-33252",
+          "VendorIDs": [
+            "GHSA-89xv-2j6f-qhc8"
+          ],
+          "PkgID": "github.com/modelcontextprotocol/go-sdk@v1.3.1",
+          "PkgName": "github.com/modelcontextprotocol/go-sdk",
+          "PkgIdentifier": {
+            "PURL": "pkg:golang/github.com/modelcontextprotocol/go-sdk@v1.3.1",
+            "UID": "b6ebc8b0deeb65f3"
+          },
+          "InstalledVersion": "v1.3.1",
+          "FixedVersion": "1.4.1",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-33252",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory Go",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago"
+          },
+          "Fingerprint": "sha256:d40ab5f2c5f0fa98878b98669e3bdcdb3494e8e64a250317f8bdfd5ab8adcd63",
+          "Title": "encoding/json: golang: github.com/modelcontextprotocol/go-sdk: Go MCP SDK: Remote tool execution via cross-site request forgery",
+          "Description": "The Go MCP SDK used Go's standard encoding/json. Prior to version 1.4.1, the Go SDK's Streamable HTTP transport accepted browser-generated cross-site `POST` requests without validating the `Origin` header and without requiring `Content-Type: application/json`. In deployments without Authorization, especially stateless or sessionless configurations, this allows an arbitrary website to send MCP requests to a local server and potentially trigger tool execution. Version 1.4.1 contains a patch for the issue.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-352"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "nvd": 2,
+            "redhat": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:L",
+              "V3Score": 7.1
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:N",
+              "V3Score": 6.5
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:H/A:L",
+              "V3Score": 7.1
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-33252",
+            "https://github.com/modelcontextprotocol/go-sdk",
+            "https://github.com/modelcontextprotocol/go-sdk/commit/a433a831d6e5d5ac3b9e625a8095aa8eaa040dfc",
+            "https://github.com/modelcontextprotocol/go-sdk/security/advisories/GHSA-89xv-2j6f-qhc8",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-33252",
+            "https://www.cve.org/CVERecord?id=CVE-2026-33252"
+          ],
+          "PublishedDate": "2026-03-24T00:16:30.017Z",
+          "LastModifiedDate": "2026-04-15T16:33:12.457Z"
+        },
+        {
+          "VulnerabilityID": "CVE-2026-34742",
+          "VendorIDs": [
+            "GHSA-xw59-hvm2-8pj6"
+          ],
+          "PkgID": "github.com/modelcontextprotocol/go-sdk@v1.3.1",
+          "PkgName": "github.com/modelcontextprotocol/go-sdk",
+          "PkgIdentifier": {
+            "PURL": "pkg:golang/github.com/modelcontextprotocol/go-sdk@v1.3.1",
+            "UID": "b6ebc8b0deeb65f3"
+          },
+          "InstalledVersion": "v1.3.1",
+          "FixedVersion": "1.4.0",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-34742",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory Go",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago"
+          },
+          "Fingerprint": "sha256:d816b2b7061060b78f42793fefa6cdfb3d4708039a3ec7e676985a061114308b",
+          "Title": "github.com/modelcontextprotocol/go-sdk: Model Context Protocol (MCP) Go SDK: DNS rebinding vulnerability allows unauthorized access",
+          "Description": "The Go MCP SDK used Go's standard encoding/json. Prior to version 1.4.0, the Model Context Protocol (MCP) Go SDK does not enable DNS rebinding protection by default for HTTP-based servers. When an HTTP-based MCP server is run on localhost without authentication with StreamableHTTPHandler or SSEHandler, a malicious website could exploit DNS rebinding to bypass same-origin policy restrictions and send requests to the local MCP server. This could allow an attacker to invoke tools or access resources exposed by the MCP server on behalf of the user in those limited circumstances. This issue has been patched in version 1.4.0.",
+          "Severity": "HIGH",
+          "CweIDs": [
+            "CWE-1188"
+          ],
+          "VendorSeverity": {
+            "ghsa": 3,
+            "nvd": 3,
+            "redhat": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+              "V3Score": 8.1,
+              "V40Score": 7.6
+            },
+            "nvd": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:N",
+              "V3Score": 8.1
+            },
+            "redhat": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:N",
+              "V3Score": 8
+            }
+          },
+          "References": [
+            "https://access.redhat.com/security/cve/CVE-2026-34742",
+            "https://github.com/modelcontextprotocol/go-sdk",
+            "https://github.com/modelcontextprotocol/go-sdk/commit/67bd3f2e2b53ce11a16db8d976cdb8ff1e986b6d",
+            "https://github.com/modelcontextprotocol/go-sdk/pull/760",
+            "https://github.com/modelcontextprotocol/go-sdk/releases/tag/v1.4.0",
+            "https://github.com/modelcontextprotocol/go-sdk/security/advisories/GHSA-xw59-hvm2-8pj6",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-34742",
+            "https://www.cve.org/CVERecord?id=CVE-2026-34742"
+          ],
+          "PublishedDate": "2026-04-02T19:21:33.023Z",
+          "LastModifiedDate": "2026-04-03T19:48:25.627Z"
+        },
+        {
+          "VulnerabilityID": "GHSA-q382-vc8q-7jhj",
+          "PkgID": "github.com/modelcontextprotocol/go-sdk@v1.3.1",
+          "PkgName": "github.com/modelcontextprotocol/go-sdk",
+          "PkgIdentifier": {
+            "PURL": "pkg:golang/github.com/modelcontextprotocol/go-sdk@v1.3.1",
+            "UID": "b6ebc8b0deeb65f3"
+          },
+          "InstalledVersion": "v1.3.1",
+          "FixedVersion": "1.4.1",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://github.com/advisories/GHSA-q382-vc8q-7jhj",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory Go",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago"
+          },
+          "Fingerprint": "sha256:b52dd1e4cb368c063e097cf4d5b85925a342dc1f697ad22669cce5c04b78d946",
+          "Title": "Improper handling of null Unicode character when parsing JSON in github.com/modelcontextprotocol/go-sdk",
+          "Description": "The Go SDK recently transitioned to the `segmentio/encoding` library for JSON parsing in version 1.3.1. While this change addressed both case-insensitivity and ASCII folding issues, the new parser implemented aggressive key matching that treated keys with `null` Unicode characters appended at the end as equivalent to their base strings.\n\n#### Impact\n\nWhen combined with duplicate keys, the described behavior leads to a \"last key wins\" resolution that could override the intended MCP message. This had the potential for:\n  - **Bypassing intermediary inspection:** Proxies or policy layers that matched on exact field names may have failed to detect or filter these messages.\n  - **Cross-implementation inconsistency:** Other MCP SDKs (TypeScript, Python) use case-sensitive parsing and would reject the same messages, creating potential security-boundary confusion.\n\n####  Fix:\n\nThe `segmentio/encoding` package was patched with a fix in https://github.com/segmentio/encoding/commit/7d5a25dbc5da13aed3cb047a127e4d0e96f536fb and a new version of the package was released (`v0.5.4`). The SDK switched to the patched version of the dependency in 724dd47aa. Users are advised to update to v1.4.1 to resolve this issue.\n\n#### Credits:\nThank you to Francesco Lacerenza (Doyensec) for reporting this issue.",
+          "Severity": "HIGH",
+          "VendorSeverity": {
+            "ghsa": 3
+          },
+          "CVSS": {
+            "ghsa": {
+              "V40Vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:L/SA:N",
+              "V40Score": 8.2
+            }
+          },
+          "References": [
+            "https://github.com/modelcontextprotocol/go-sdk",
+            "https://github.com/modelcontextprotocol/go-sdk/commit/724dd47aa3431b9d4cf9ac2eebbf7b38a629afca",
+            "https://github.com/modelcontextprotocol/go-sdk/security/advisories/GHSA-q382-vc8q-7jhj",
+            "https://github.com/segmentio/encoding/commit/7d5a25dbc5da13aed3cb047a127e4d0e96f536fb"
+          ],
+          "PublishedDate": "2026-03-19T12:44:07Z",
+          "LastModifiedDate": "2026-03-19T12:44:07Z"
+        }
+      ]
+    }
+  ]
+}

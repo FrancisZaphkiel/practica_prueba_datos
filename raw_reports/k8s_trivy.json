@@ -1,0 +1,19 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.70.0"
+  },
+  "ReportID": "019dd7d1-ca26-742a-b63b-c2b3cbce982e",
+  "CreatedAt": "2026-04-29T01:59:03.462274665-04:00",
+  "ArtifactID": "sha256:03b78da3f9ce4c69e352144e0437971a50f2fa9cfc24ae31f56231d987970669",
+  "ArtifactName": "/home/francisco/Documentos/practica_prueba/cloned_repos/k8s",
+  "ArtifactType": "repository",
+  "Metadata": {
+    "RepoURL": "https://github.com/ory/k8s.git",
+    "Branch": "master",
+    "Commit": "bd5cdce49441ffbc72418547463dce13b6e5c518",
+    "CommitMsg": "Release v0.61.1\n\n[skip ci]",
+    "Author": "ory-bot \u003c60093411+ory-bot@users.noreply.github.com\u003e",
+    "Committer": "ory-bot \u003c60093411+ory-bot@users.noreply.github.com\u003e"
+  }
+}

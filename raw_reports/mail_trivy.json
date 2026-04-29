@@ -1,0 +1,187 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.70.0"
+  },
+  "ReportID": "019dd7d2-abe6-7aa2-a441-5b8ba32e1f32",
+  "CreatedAt": "2026-04-29T02:00:01.254698-04:00",
+  "ArtifactID": "sha256:1377494f2b00add5ea2869d0565433bf20c590ad51676ead713e17003da61619",
+  "ArtifactName": "/home/francisco/Documentos/practica_prueba/cloned_repos/mail",
+  "ArtifactType": "repository",
+  "Metadata": {
+    "RepoURL": "https://github.com/ory/mail.git",
+    "Branch": "master",
+    "Commit": "e762925f059d9e74a38b510f89e9d9cb9316f33f",
+    "CommitMsg": "Merge pull request #6 from ory/alnr/dialfunc\n\nfeat: add DialFunc field to mail.Dialer",
+    "Author": "Arne Luenser \u003carne.luenser@ory.sh\u003e",
+    "Committer": "GitHub \u003cnoreply@github.com\u003e"
+  },
+  "Results": [
+    {
+      "Target": "go.mod",
+      "Class": "lang-pkgs",
+      "Type": "gomod",
+      "Packages": [
+        {
+          "ID": "github.com/ory/mail/v3",
+          "Name": "github.com/ory/mail/v3",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/ory/mail/v3",
+            "UID": "f75d872f28ed239"
+          },
+          "Relationship": "root",
+          "DependsOn": [
+            "github.com/pkg/errors@v0.9.1",
+            "github.com/stretchr/testify@v1.11.1",
+            "gopkg.in/alexcesaro/quotedprintable.v3@v3.0.0-20150716171945-2caba252f4dc"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/pkg/errors@v0.9.1",
+          "Name": "github.com/pkg/errors",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/pkg/errors@v0.9.1",
+            "UID": "de31f18d9fe4891b"
+          },
+          "Version": "v0.9.1",
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "Relationship": "direct",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/stretchr/testify@v1.11.1",
+          "Name": "github.com/stretchr/testify",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/stretchr/testify@v1.11.1",
+            "UID": "a1b1cc2d6effa894"
+          },
+          "Version": "v1.11.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "github.com/davecgh/go-spew@v1.1.1",
+            "github.com/pmezard/go-difflib@v1.0.0",
+            "gopkg.in/yaml.v3@v3.0.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "gopkg.in/alexcesaro/quotedprintable.v3@v3.0.0-20150716171945-2caba252f4dc",
+          "Name": "gopkg.in/alexcesaro/quotedprintable.v3",
+          "Identifier": {
+            "PURL": "pkg:golang/gopkg.in/alexcesaro/quotedprintable.v3@v3.0.0-20150716171945-2caba252f4dc",
+            "UID": "fef6a074047c2537"
+          },
+          "Version": "v3.0.0-20150716171945-2caba252f4dc",
+          "Relationship": "direct",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/davecgh/go-spew@v1.1.1",
+          "Name": "github.com/davecgh/go-spew",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/davecgh/go-spew@v1.1.1",
+            "UID": "6c9c0153ac303c60"
+          },
+          "Version": "v1.1.1",
+          "Licenses": [
+            "ISC"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/kr/pretty@v0.3.1",
+          "Name": "github.com/kr/pretty",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/kr/pretty@v0.3.1",
+            "UID": "68a7876ab97f7097"
+          },
+          "Version": "v0.3.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/rogpeppe/go-internal@v1.13.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/pmezard/go-difflib@v1.0.0",
+          "Name": "github.com/pmezard/go-difflib",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/pmezard/go-difflib@v1.0.0",
+            "UID": "c263706b9c7c390a"
+          },
+          "Version": "v1.0.0",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "github.com/rogpeppe/go-internal@v1.13.1",
+          "Name": "github.com/rogpeppe/go-internal",
+          "Identifier": {
+            "PURL": "pkg:golang/github.com/rogpeppe/go-internal@v1.13.1",
+            "UID": "876e0d7cc0843345"
+          },
+          "Version": "v1.13.1",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "gopkg.in/check.v1@v1.0.0-20201130134442-10cb98267c6c",
+          "Name": "gopkg.in/check.v1",
+          "Identifier": {
+            "PURL": "pkg:golang/gopkg.in/check.v1@v1.0.0-20201130134442-10cb98267c6c",
+            "UID": "81d5ac043718ea25"
+          },
+          "Version": "v1.0.0-20201130134442-10cb98267c6c",
+          "Licenses": [
+            "BSD-2-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "github.com/kr/pretty@v0.3.1"
+          ],
+          "AnalyzedBy": "gomod"
+        },
+        {
+          "ID": "gopkg.in/yaml.v3@v3.0.1",
+          "Name": "gopkg.in/yaml.v3",
+          "Identifier": {
+            "PURL": "pkg:golang/gopkg.in/yaml.v3@v3.0.1",
+            "UID": "e09e1b8de134820"
+          },
+          "Version": "v3.0.1",
+          "Licenses": [
+            "Apache-2.0",
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "gopkg.in/check.v1@v1.0.0-20201130134442-10cb98267c6c"
+          ],
+          "AnalyzedBy": "gomod"
+        }
+      ]
+    }
+  ]
+}

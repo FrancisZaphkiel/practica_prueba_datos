@@ -1,0 +1,4253 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.70.0"
+  },
+  "ReportID": "019dd7d2-14cb-7a3b-b54e-51a74f2dd1ea",
+  "CreatedAt": "2026-04-29T01:59:22.571672139-04:00",
+  "ArtifactID": "sha256:855ed6b4b01bb9a0cc56fef34ee46c10714a7130bc71c114ca6d44b3e3d12e4e",
+  "ArtifactName": "/home/francisco/Documentos/practica_prueba/cloned_repos/elements",
+  "ArtifactType": "repository",
+  "Metadata": {
+    "RepoURL": "https://github.com/ory/elements.git",
+    "Branch": "main",
+    "Commit": "a6bbdbcd40180075896dff815c844df0efe773e8",
+    "CommitMsg": "feat: hide Ory branding on qualifying plans\n\nGitOrigin-RevId: bff5672da6df152437347b39a7202fcfbc193ef5",
+    "Author": "Jonas Hungershausen \u003cjonas.hungershausen@ory.sh\u003e",
+    "Committer": "ory-bot \u003c60093411+ory-bot@users.noreply.github.com\u003e"
+  },
+  "Results": [
+    {
+      "Target": "package-lock.json",
+      "Class": "lang-pkgs",
+      "Type": "npm",
+      "Packages": [
+        {
+          "ID": "@ory/elements-react@0.0.0-unused",
+          "Name": "@ory/elements-react",
+          "Identifier": {
+            "PURL": "pkg:npm/%40ory/elements-react@0.0.0-unused",
+            "UID": "c862ed63cb8fe6bc"
+          },
+          "Version": "0.0.0-unused",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "@marsidev/react-turnstile@1.5.0",
+            "@ory/client-fetch@1.22.22",
+            "@radix-ui/react-dropdown-menu@2.1.14",
+            "@radix-ui/react-password-toggle-field@0.1.3",
+            "@radix-ui/react-switch@1.2.4",
+            "class-variance-authority@0.7.1",
+            "clsx@2.1.1",
+            "input-otp@1.4.2",
+            "react-dom@18.3.1",
+            "react-hook-form@7.56.4",
+            "react-intl@7.1.13",
+            "react@18.3.1",
+            "sonner@2.0.7",
+            "tailwind-merge@3.3.0",
+            "usehooks-ts@3.1.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 34980,
+              "EndLine": 35019
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@ory/nextjs@0.0.0-unused",
+          "Name": "@ory/nextjs",
+          "Identifier": {
+            "PURL": "pkg:npm/%40ory/nextjs@0.0.0-unused",
+            "UID": "d75c459a1f8575ab"
+          },
+          "Version": "0.0.0-unused",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "@ory/client-fetch@1.22.22",
+            "cookie@1.1.1",
+            "next@15.5.15",
+            "psl@1.15.0",
+            "react@18.3.1",
+            "set-cookie-parser@2.7.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 35274,
+              "EndLine": 35295
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@types/react@18.3.21",
+          "Name": "@types/react",
+          "Identifier": {
+            "PURL": "pkg:npm/%40types/react@18.3.21",
+            "UID": "90101d1db4fe3a5e"
+          },
+          "Version": "18.3.21",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "@types/prop-types@15.7.15",
+            "csstype@3.2.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 13079,
+              "EndLine": 13088
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lodash@4.18.1",
+          "Name": "lodash",
+          "Identifier": {
+            "PURL": "pkg:npm/lodash@4.18.1",
+            "UID": "670930f094c21fe0"
+          },
+          "Version": "4.18.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "Locations": [
+            {
+              "StartLine": 27682,
+              "EndLine": 27687
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "next@15.5.15",
+          "Name": "next",
+          "Identifier": {
+            "PURL": "pkg:npm/next@15.5.15",
+            "UID": "aabdc75db1585518"
+          },
+          "Version": "15.5.15",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "@next/env@15.5.15",
+            "@next/swc-darwin-arm64@15.5.15",
+            "@next/swc-darwin-x64@15.5.15",
+            "@next/swc-linux-arm64-gnu@15.5.15",
+            "@next/swc-linux-arm64-musl@15.5.15",
+            "@next/swc-linux-x64-gnu@15.5.15",
+            "@next/swc-linux-x64-musl@15.5.15",
+            "@next/swc-win32-arm64-msvc@15.5.15",
+            "@next/swc-win32-x64-msvc@15.5.15",
+            "@swc/helpers@0.5.15",
+            "caniuse-lite@1.0.30001788",
+            "postcss@8.4.31",
+            "react-dom@18.3.1",
+            "react@18.3.1",
+            "sharp@0.34.5",
+            "styled-jsx@5.1.6"
+          ],
+          "Locations": [
+            {
+              "StartLine": 28268,
+              "EndLine": 28319
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "nextjs-app-router-example@0.1.0",
+          "Name": "nextjs-app-router-example",
+          "Identifier": {
+            "PURL": "pkg:npm/nextjs-app-router-example@0.1.0",
+            "UID": "56d1a1d13398617b"
+          },
+          "Version": "0.1.0",
+          "Relationship": "direct",
+          "DependsOn": [
+            "@ory/elements-react@0.0.0-unused",
+            "@ory/nextjs@0.0.0-unused",
+            "next@15.5.15",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 89,
+              "EndLine": 108
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "nextjs-app-router-matomo-example@0.1.0",
+          "Name": "nextjs-app-router-matomo-example",
+          "Identifier": {
+            "PURL": "pkg:npm/nextjs-app-router-matomo-example@0.1.0",
+            "UID": "6a8c9e204132406d"
+          },
+          "Version": "0.1.0",
+          "Relationship": "direct",
+          "DependsOn": [
+            "@ory/elements-react@0.0.0-unused",
+            "@ory/nextjs@0.0.0-unused",
+            "next@15.5.15",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 169,
+              "EndLine": 188
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "nextjs-pages-router@0.1.0",
+          "Name": "nextjs-pages-router",
+          "Identifier": {
+            "PURL": "pkg:npm/nextjs-pages-router@0.1.0",
+            "UID": "5943a2fc52e1319f"
+          },
+          "Version": "0.1.0",
+          "Relationship": "direct",
+          "DependsOn": [
+            "@ory/elements-react@0.0.0-unused",
+            "@ory/nextjs@0.0.0-unused",
+            "next@15.5.15",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 189,
+              "EndLine": 207
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "react@18.3.1",
+          "Name": "react",
+          "Identifier": {
+            "PURL": "pkg:npm/react@18.3.1",
+            "UID": "a354ac6302fe1ac9"
+          },
+          "Version": "18.3.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "loose-envify@1.4.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 30402,
+              "EndLine": 30413
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "react-dom@18.3.1",
+          "Name": "react-dom",
+          "Identifier": {
+            "PURL": "pkg:npm/react-dom@18.3.1",
+            "UID": "d397b051604b5fcf"
+          },
+          "Version": "18.3.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "loose-envify@1.4.0",
+            "react@18.3.1",
+            "scheduler@0.23.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 30459,
+              "EndLine": 30471
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tsx@4.20.2",
+          "Name": "tsx",
+          "Identifier": {
+            "PURL": "pkg:npm/tsx@4.20.2",
+            "UID": "4f9ce59e12606424"
+          },
+          "Version": "4.20.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Relationship": "direct",
+          "DependsOn": [
+            "esbuild@0.25.5",
+            "fsevents@2.3.3",
+            "get-tsconfig@4.14.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 33404,
+              "EndLine": 33422
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@emnapi/runtime@1.10.0",
+          "Name": "@emnapi/runtime",
+          "Identifier": {
+            "PURL": "pkg:npm/%40emnapi/runtime@1.10.0",
+            "UID": "e6a4f8d374e801ff"
+          },
+          "Version": "1.10.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "tslib@2.8.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 2368,
+              "EndLine": 2377
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/aix-ppc64@0.25.5",
+          "Name": "@esbuild/aix-ppc64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/aix-ppc64@0.25.5",
+            "UID": "d69c7e90f42089c4"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2554,
+              "EndLine": 2569
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/android-arm@0.25.5",
+          "Name": "@esbuild/android-arm",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/android-arm@0.25.5",
+            "UID": "bfdb350d2de51953"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2570,
+              "EndLine": 2585
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/android-arm64@0.25.5",
+          "Name": "@esbuild/android-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/android-arm64@0.25.5",
+            "UID": "51bda6354ac42b1a"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2586,
+              "EndLine": 2601
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/android-x64@0.25.5",
+          "Name": "@esbuild/android-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/android-x64@0.25.5",
+            "UID": "2fba0dfd17a50901"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2602,
+              "EndLine": 2617
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/darwin-arm64@0.25.5",
+          "Name": "@esbuild/darwin-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/darwin-arm64@0.25.5",
+            "UID": "de3963e421a8353d"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2618,
+              "EndLine": 2633
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/darwin-x64@0.25.5",
+          "Name": "@esbuild/darwin-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/darwin-x64@0.25.5",
+            "UID": "845b994dd542e8d1"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2634,
+              "EndLine": 2649
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/freebsd-arm64@0.25.5",
+          "Name": "@esbuild/freebsd-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/freebsd-arm64@0.25.5",
+            "UID": "a2e82aaf21bb949"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2650,
+              "EndLine": 2665
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/freebsd-x64@0.25.5",
+          "Name": "@esbuild/freebsd-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/freebsd-x64@0.25.5",
+            "UID": "49c9aa5e20d69b7f"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2666,
+              "EndLine": 2681
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/linux-arm@0.25.5",
+          "Name": "@esbuild/linux-arm",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/linux-arm@0.25.5",
+            "UID": "b2e70e85a23292bb"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2682,
+              "EndLine": 2697
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/linux-arm64@0.25.5",
+          "Name": "@esbuild/linux-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/linux-arm64@0.25.5",
+            "UID": "2a0f80d88315e33b"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2698,
+              "EndLine": 2713
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/linux-ia32@0.25.5",
+          "Name": "@esbuild/linux-ia32",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/linux-ia32@0.25.5",
+            "UID": "4515df857df1af16"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2714,
+              "EndLine": 2729
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/linux-loong64@0.25.5",
+          "Name": "@esbuild/linux-loong64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/linux-loong64@0.25.5",
+            "UID": "a3eacda481946812"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2730,
+              "EndLine": 2745
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/linux-mips64el@0.25.5",
+          "Name": "@esbuild/linux-mips64el",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/linux-mips64el@0.25.5",
+            "UID": "83dcf0088ae5b330"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2746,
+              "EndLine": 2761
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/linux-ppc64@0.25.5",
+          "Name": "@esbuild/linux-ppc64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/linux-ppc64@0.25.5",
+            "UID": "f2c35e4442645133"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2762,
+              "EndLine": 2777
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/linux-riscv64@0.25.5",
+          "Name": "@esbuild/linux-riscv64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/linux-riscv64@0.25.5",
+            "UID": "3155f19e6c19dacb"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2778,
+              "EndLine": 2793
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/linux-s390x@0.25.5",
+          "Name": "@esbuild/linux-s390x",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/linux-s390x@0.25.5",
+            "UID": "aaa85ea9fbab59bc"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2794,
+              "EndLine": 2809
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/linux-x64@0.25.5",
+          "Name": "@esbuild/linux-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/linux-x64@0.25.5",
+            "UID": "cb9f993f5840e499"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2810,
+              "EndLine": 2825
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/netbsd-arm64@0.25.5",
+          "Name": "@esbuild/netbsd-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/netbsd-arm64@0.25.5",
+            "UID": "9c820be363422e60"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2826,
+              "EndLine": 2841
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/netbsd-x64@0.25.5",
+          "Name": "@esbuild/netbsd-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/netbsd-x64@0.25.5",
+            "UID": "43b17b55b6b329e6"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2842,
+              "EndLine": 2857
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/openbsd-arm64@0.25.5",
+          "Name": "@esbuild/openbsd-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/openbsd-arm64@0.25.5",
+            "UID": "a5a73257defaeee0"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2858,
+              "EndLine": 2873
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/openbsd-x64@0.25.5",
+          "Name": "@esbuild/openbsd-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/openbsd-x64@0.25.5",
+            "UID": "a75283c61a134f70"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2874,
+              "EndLine": 2889
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/sunos-x64@0.25.5",
+          "Name": "@esbuild/sunos-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/sunos-x64@0.25.5",
+            "UID": "b8c300ef967d2297"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2890,
+              "EndLine": 2905
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/win32-arm64@0.25.5",
+          "Name": "@esbuild/win32-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/win32-arm64@0.25.5",
+            "UID": "6d1f19246727b706"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2906,
+              "EndLine": 2921
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/win32-ia32@0.25.5",
+          "Name": "@esbuild/win32-ia32",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/win32-ia32@0.25.5",
+            "UID": "5fe4914a297fc4fd"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2922,
+              "EndLine": 2937
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@esbuild/win32-x64@0.25.5",
+          "Name": "@esbuild/win32-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40esbuild/win32-x64@0.25.5",
+            "UID": "51355f84093645ae"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 2938,
+              "EndLine": 2953
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@floating-ui/core@1.7.5",
+          "Name": "@floating-ui/core",
+          "Identifier": {
+            "PURL": "pkg:npm/%40floating-ui/core@1.7.5",
+            "UID": "401b64675fe4f894"
+          },
+          "Version": "1.7.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@floating-ui/utils@0.2.11"
+          ],
+          "Locations": [
+            {
+              "StartLine": 3192,
+              "EndLine": 3200
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@floating-ui/dom@1.7.6",
+          "Name": "@floating-ui/dom",
+          "Identifier": {
+            "PURL": "pkg:npm/%40floating-ui/dom@1.7.6",
+            "UID": "bd65e4a5ef1ac6b"
+          },
+          "Version": "1.7.6",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@floating-ui/core@1.7.5",
+            "@floating-ui/utils@0.2.11"
+          ],
+          "Locations": [
+            {
+              "StartLine": 3201,
+              "EndLine": 3210
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@floating-ui/react-dom@2.1.8",
+          "Name": "@floating-ui/react-dom",
+          "Identifier": {
+            "PURL": "pkg:npm/%40floating-ui/react-dom@2.1.8",
+            "UID": "fa6f89d4247f41b6"
+          },
+          "Version": "2.1.8",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@floating-ui/dom@1.7.6",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 3211,
+              "EndLine": 3223
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@floating-ui/utils@0.2.11",
+          "Name": "@floating-ui/utils",
+          "Identifier": {
+            "PURL": "pkg:npm/%40floating-ui/utils@0.2.11",
+            "UID": "9d0c12215124c8e2"
+          },
+          "Version": "0.2.11",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 3224,
+              "EndLine": 3229
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@formatjs/ecma402-abstract@2.3.5",
+          "Name": "@formatjs/ecma402-abstract",
+          "Identifier": {
+            "PURL": "pkg:npm/%40formatjs/ecma402-abstract@2.3.5",
+            "UID": "43aa5d151096faf"
+          },
+          "Version": "2.3.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@formatjs/fast-memoize@2.2.7",
+            "@formatjs/intl-localematcher@0.6.2",
+            "decimal.js@10.6.0",
+            "tslib@2.8.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 35020,
+              "EndLine": 35031
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@formatjs/fast-memoize@2.2.7",
+          "Name": "@formatjs/fast-memoize",
+          "Identifier": {
+            "PURL": "pkg:npm/%40formatjs/fast-memoize@2.2.7",
+            "UID": "2eb3d87c31383c06"
+          },
+          "Version": "2.2.7",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "tslib@2.8.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 3243,
+              "EndLine": 3251
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@formatjs/icu-messageformat-parser@2.11.3",
+          "Name": "@formatjs/icu-messageformat-parser",
+          "Identifier": {
+            "PURL": "pkg:npm/%40formatjs/icu-messageformat-parser@2.11.3",
+            "UID": "a1e40f799ae6cfe4"
+          },
+          "Version": "2.11.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@formatjs/ecma402-abstract@2.3.5",
+            "@formatjs/icu-skeleton-parser@1.8.15",
+            "tslib@2.8.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 35032,
+              "EndLine": 35042
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@formatjs/icu-skeleton-parser@1.8.15",
+          "Name": "@formatjs/icu-skeleton-parser",
+          "Identifier": {
+            "PURL": "pkg:npm/%40formatjs/icu-skeleton-parser@1.8.15",
+            "UID": "1768adf30d68b7e1"
+          },
+          "Version": "1.8.15",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@formatjs/ecma402-abstract@2.3.5",
+            "tslib@2.8.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 35043,
+              "EndLine": 35052
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@formatjs/intl@3.1.7",
+          "Name": "@formatjs/intl",
+          "Identifier": {
+            "PURL": "pkg:npm/%40formatjs/intl@3.1.7",
+            "UID": "d3d7e9def1572045"
+          },
+          "Version": "3.1.7",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@formatjs/ecma402-abstract@2.3.5",
+            "@formatjs/fast-memoize@2.2.7",
+            "@formatjs/icu-messageformat-parser@2.11.3",
+            "intl-messageformat@10.7.17",
+            "tslib@2.8.1",
+            "typescript@5.8.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 35053,
+              "EndLine": 35073
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@formatjs/intl-localematcher@0.6.2",
+          "Name": "@formatjs/intl-localematcher",
+          "Identifier": {
+            "PURL": "pkg:npm/%40formatjs/intl-localematcher@0.6.2",
+            "UID": "d7fff514a912eece"
+          },
+          "Version": "0.6.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "tslib@2.8.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 35074,
+              "EndLine": 35082
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/colour@1.1.0",
+          "Name": "@img/colour",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/colour@1.1.0",
+            "UID": "c430a2c51c993a70"
+          },
+          "Version": "1.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 3594,
+              "EndLine": 3603
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-darwin-arm64@0.34.5",
+          "Name": "@img/sharp-darwin-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-darwin-arm64@0.34.5",
+            "UID": "550abe7ab6164801"
+          },
+          "Version": "0.34.5",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@img/sharp-libvips-darwin-arm64@1.2.4"
+          ],
+          "Locations": [
+            {
+              "StartLine": 3604,
+              "EndLine": 3625
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-darwin-x64@0.34.5",
+          "Name": "@img/sharp-darwin-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-darwin-x64@0.34.5",
+            "UID": "39aef055cc232075"
+          },
+          "Version": "0.34.5",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@img/sharp-libvips-darwin-x64@1.2.4"
+          ],
+          "Locations": [
+            {
+              "StartLine": 3626,
+              "EndLine": 3647
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-libvips-darwin-arm64@1.2.4",
+          "Name": "@img/sharp-libvips-darwin-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-libvips-darwin-arm64@1.2.4",
+            "UID": "5a67c294d2258ca3"
+          },
+          "Version": "1.2.4",
+          "Licenses": [
+            "LGPL-3.0-or-later"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 3648,
+              "EndLine": 3663
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-libvips-darwin-x64@1.2.4",
+          "Name": "@img/sharp-libvips-darwin-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-libvips-darwin-x64@1.2.4",
+            "UID": "90029cfebb12e719"
+          },
+          "Version": "1.2.4",
+          "Licenses": [
+            "LGPL-3.0-or-later"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 3664,
+              "EndLine": 3679
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-libvips-linux-arm@1.2.4",
+          "Name": "@img/sharp-libvips-linux-arm",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-libvips-linux-arm@1.2.4",
+            "UID": "a07dbb2758228109"
+          },
+          "Version": "1.2.4",
+          "Licenses": [
+            "LGPL-3.0-or-later"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 3680,
+              "EndLine": 3695
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-libvips-linux-arm64@1.2.4",
+          "Name": "@img/sharp-libvips-linux-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-libvips-linux-arm64@1.2.4",
+            "UID": "c8f0ef5197644a7d"
+          },
+          "Version": "1.2.4",
+          "Licenses": [
+            "LGPL-3.0-or-later"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 3696,
+              "EndLine": 3711
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-libvips-linux-ppc64@1.2.4",
+          "Name": "@img/sharp-libvips-linux-ppc64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-libvips-linux-ppc64@1.2.4",
+            "UID": "4acdef55adc4ba2c"
+          },
+          "Version": "1.2.4",
+          "Licenses": [
+            "LGPL-3.0-or-later"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 3712,
+              "EndLine": 3727
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-libvips-linux-riscv64@1.2.4",
+          "Name": "@img/sharp-libvips-linux-riscv64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-libvips-linux-riscv64@1.2.4",
+            "UID": "f17fc49992d9958c"
+          },
+          "Version": "1.2.4",
+          "Licenses": [
+            "LGPL-3.0-or-later"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 3728,
+              "EndLine": 3743
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-libvips-linux-s390x@1.2.4",
+          "Name": "@img/sharp-libvips-linux-s390x",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-libvips-linux-s390x@1.2.4",
+            "UID": "8423a49ad198f6d"
+          },
+          "Version": "1.2.4",
+          "Licenses": [
+            "LGPL-3.0-or-later"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 3744,
+              "EndLine": 3759
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-libvips-linux-x64@1.2.4",
+          "Name": "@img/sharp-libvips-linux-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-libvips-linux-x64@1.2.4",
+            "UID": "f6ddcad058f016f6"
+          },
+          "Version": "1.2.4",
+          "Licenses": [
+            "LGPL-3.0-or-later"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 3760,
+              "EndLine": 3775
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-libvips-linuxmusl-arm64@1.2.4",
+          "Name": "@img/sharp-libvips-linuxmusl-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-libvips-linuxmusl-arm64@1.2.4",
+            "UID": "b7df54237efbd017"
+          },
+          "Version": "1.2.4",
+          "Licenses": [
+            "LGPL-3.0-or-later"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 3776,
+              "EndLine": 3791
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-libvips-linuxmusl-x64@1.2.4",
+          "Name": "@img/sharp-libvips-linuxmusl-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-libvips-linuxmusl-x64@1.2.4",
+            "UID": "8b757e3550605957"
+          },
+          "Version": "1.2.4",
+          "Licenses": [
+            "LGPL-3.0-or-later"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 3792,
+              "EndLine": 3807
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-linux-arm@0.34.5",
+          "Name": "@img/sharp-linux-arm",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-linux-arm@0.34.5",
+            "UID": "e80825c26d4acd6d"
+          },
+          "Version": "0.34.5",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@img/sharp-libvips-linux-arm@1.2.4"
+          ],
+          "Locations": [
+            {
+              "StartLine": 3808,
+              "EndLine": 3829
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-linux-arm64@0.34.5",
+          "Name": "@img/sharp-linux-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-linux-arm64@0.34.5",
+            "UID": "d59db3fdac4f4211"
+          },
+          "Version": "0.34.5",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@img/sharp-libvips-linux-arm64@1.2.4"
+          ],
+          "Locations": [
+            {
+              "StartLine": 3830,
+              "EndLine": 3851
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-linux-ppc64@0.34.5",
+          "Name": "@img/sharp-linux-ppc64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-linux-ppc64@0.34.5",
+            "UID": "a38012f05a459cba"
+          },
+          "Version": "0.34.5",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@img/sharp-libvips-linux-ppc64@1.2.4"
+          ],
+          "Locations": [
+            {
+              "StartLine": 3852,
+              "EndLine": 3873
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-linux-riscv64@0.34.5",
+          "Name": "@img/sharp-linux-riscv64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-linux-riscv64@0.34.5",
+            "UID": "60736eb8bc54fc5c"
+          },
+          "Version": "0.34.5",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@img/sharp-libvips-linux-riscv64@1.2.4"
+          ],
+          "Locations": [
+            {
+              "StartLine": 3874,
+              "EndLine": 3895
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-linux-s390x@0.34.5",
+          "Name": "@img/sharp-linux-s390x",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-linux-s390x@0.34.5",
+            "UID": "9711e482ce107de4"
+          },
+          "Version": "0.34.5",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@img/sharp-libvips-linux-s390x@1.2.4"
+          ],
+          "Locations": [
+            {
+              "StartLine": 3896,
+              "EndLine": 3917
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-linux-x64@0.34.5",
+          "Name": "@img/sharp-linux-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-linux-x64@0.34.5",
+            "UID": "87709ce53cca1014"
+          },
+          "Version": "0.34.5",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@img/sharp-libvips-linux-x64@1.2.4"
+          ],
+          "Locations": [
+            {
+              "StartLine": 3918,
+              "EndLine": 3939
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-linuxmusl-arm64@0.34.5",
+          "Name": "@img/sharp-linuxmusl-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-linuxmusl-arm64@0.34.5",
+            "UID": "cb4f40d463550c2b"
+          },
+          "Version": "0.34.5",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@img/sharp-libvips-linuxmusl-arm64@1.2.4"
+          ],
+          "Locations": [
+            {
+              "StartLine": 3940,
+              "EndLine": 3961
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-linuxmusl-x64@0.34.5",
+          "Name": "@img/sharp-linuxmusl-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-linuxmusl-x64@0.34.5",
+            "UID": "92818c261e6741f6"
+          },
+          "Version": "0.34.5",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@img/sharp-libvips-linuxmusl-x64@1.2.4"
+          ],
+          "Locations": [
+            {
+              "StartLine": 3962,
+              "EndLine": 3983
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-wasm32@0.34.5",
+          "Name": "@img/sharp-wasm32",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-wasm32@0.34.5",
+            "UID": "f8e392a74eda032b"
+          },
+          "Version": "0.34.5",
+          "Licenses": [
+            "Apache-2.0 AND LGPL-3.0-or-later AND MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@emnapi/runtime@1.10.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 3984,
+              "EndLine": 4002
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-win32-arm64@0.34.5",
+          "Name": "@img/sharp-win32-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-win32-arm64@0.34.5",
+            "UID": "923e6b6441bc8162"
+          },
+          "Version": "0.34.5",
+          "Licenses": [
+            "Apache-2.0 AND LGPL-3.0-or-later"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 4003,
+              "EndLine": 4021
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-win32-ia32@0.34.5",
+          "Name": "@img/sharp-win32-ia32",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-win32-ia32@0.34.5",
+            "UID": "ea5a4f49b7f1799e"
+          },
+          "Version": "0.34.5",
+          "Licenses": [
+            "Apache-2.0 AND LGPL-3.0-or-later"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 4022,
+              "EndLine": 4040
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@img/sharp-win32-x64@0.34.5",
+          "Name": "@img/sharp-win32-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40img/sharp-win32-x64@0.34.5",
+            "UID": "eb0e8cd42fd22b2e"
+          },
+          "Version": "0.34.5",
+          "Licenses": [
+            "Apache-2.0 AND LGPL-3.0-or-later"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 4041,
+              "EndLine": 4059
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@marsidev/react-turnstile@1.5.0",
+          "Name": "@marsidev/react-turnstile",
+          "Identifier": {
+            "PURL": "pkg:npm/%40marsidev/react-turnstile@1.5.0",
+            "UID": "a3492fefef511a8e"
+          },
+          "Version": "1.5.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 6380,
+              "EndLine": 6389
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@next/env@15.5.15",
+          "Name": "@next/env",
+          "Identifier": {
+            "PURL": "pkg:npm/%40next/env@15.5.15",
+            "UID": "4d9fa73243d85de1"
+          },
+          "Version": "15.5.15",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 7322,
+              "EndLine": 7327
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@next/swc-darwin-arm64@15.5.15",
+          "Name": "@next/swc-darwin-arm64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40next/swc-darwin-arm64@15.5.15",
+            "UID": "1cf3605561681ab2"
+          },
+          "Version": "15.5.15",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 7368,
+              "EndLine": 7383
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@next/swc-darwin-x64@15.5.15",
+          "Name": "@next/swc-darwin-x64",
+          "Identifier": {
+            "PURL": "pkg:npm/%40next/swc-darwin-x64@15.5.15",
+            "UID": "d7d96c53b509405"
+          },
+          "Version": "15.5.15",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 7384,
+              "EndLine": 7399
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@next/swc-linux-arm64-gnu@15.5.15",
+          "Name": "@next/swc-linux-arm64-gnu",
+          "Identifier": {
+            "PURL": "pkg:npm/%40next/swc-linux-arm64-gnu@15.5.15",
+            "UID": "bb247f4dee8b608f"
+          },
+          "Version": "15.5.15",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 7400,
+              "EndLine": 7415
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@next/swc-linux-arm64-musl@15.5.15",
+          "Name": "@next/swc-linux-arm64-musl",
+          "Identifier": {
+            "PURL": "pkg:npm/%40next/swc-linux-arm64-musl@15.5.15",
+            "UID": "3f6cda181d8fb452"
+          },
+          "Version": "15.5.15",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 7416,
+              "EndLine": 7431
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@next/swc-linux-x64-gnu@15.5.15",
+          "Name": "@next/swc-linux-x64-gnu",
+          "Identifier": {
+            "PURL": "pkg:npm/%40next/swc-linux-x64-gnu@15.5.15",
+            "UID": "9d3bd065f37c61f2"
+          },
+          "Version": "15.5.15",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 7432,
+              "EndLine": 7447
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@next/swc-linux-x64-musl@15.5.15",
+          "Name": "@next/swc-linux-x64-musl",
+          "Identifier": {
+            "PURL": "pkg:npm/%40next/swc-linux-x64-musl@15.5.15",
+            "UID": "cef97850b1d6c173"
+          },
+          "Version": "15.5.15",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 7448,
+              "EndLine": 7463
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@next/swc-win32-arm64-msvc@15.5.15",
+          "Name": "@next/swc-win32-arm64-msvc",
+          "Identifier": {
+            "PURL": "pkg:npm/%40next/swc-win32-arm64-msvc@15.5.15",
+            "UID": "c12db6eec7fc0141"
+          },
+          "Version": "15.5.15",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 7464,
+              "EndLine": 7479
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@next/swc-win32-x64-msvc@15.5.15",
+          "Name": "@next/swc-win32-x64-msvc",
+          "Identifier": {
+            "PURL": "pkg:npm/%40next/swc-win32-x64-msvc@15.5.15",
+            "UID": "debfe4ddad955658"
+          },
+          "Version": "15.5.15",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 7480,
+              "EndLine": 7495
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@ory/client-fetch@1.22.22",
+          "Name": "@ory/client-fetch",
+          "Identifier": {
+            "PURL": "pkg:npm/%40ory/client-fetch@1.22.22",
+            "UID": "5b761ef733a46785"
+          },
+          "Version": "1.22.22",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 8163,
+              "EndLine": 8168
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/primitive@1.1.2",
+          "Name": "@radix-ui/primitive",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/primitive@1.1.2",
+            "UID": "3488ed2567c3d88b"
+          },
+          "Version": "1.1.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 8214,
+              "EndLine": 8219
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/primitive@1.1.3",
+          "Name": "@radix-ui/primitive",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/primitive@1.1.3",
+            "UID": "32899c45b508ac47"
+          },
+          "Version": "1.1.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 8498,
+              "EndLine": 8503
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-arrow@1.1.6",
+          "Name": "@radix-ui/react-arrow",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-arrow@1.1.6",
+            "UID": "aa728290a289d064"
+          },
+          "Version": "1.1.6",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/react-primitive@2.1.2",
+            "@types/react-dom@18.3.7",
+            "@types/react@18.3.21",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8220,
+              "EndLine": 8242
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-collection@1.1.6",
+          "Name": "@radix-ui/react-collection",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-collection@1.1.6",
+            "UID": "7002d5bed36edcba"
+          },
+          "Version": "1.1.6",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/react-compose-refs@1.1.2",
+            "@radix-ui/react-context@1.1.2",
+            "@radix-ui/react-primitive@2.1.2",
+            "@radix-ui/react-slot@1.2.2",
+            "@types/react-dom@18.3.7",
+            "@types/react@18.3.21",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8243,
+              "EndLine": 8268
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-compose-refs@1.1.2",
+          "Name": "@radix-ui/react-compose-refs",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-compose-refs@1.1.2",
+            "UID": "fef7581067ec3136"
+          },
+          "Version": "1.1.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/react@18.3.21",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8269,
+              "EndLine": 8283
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-context@1.1.2",
+          "Name": "@radix-ui/react-context",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-context@1.1.2",
+            "UID": "671f85e9755d1867"
+          },
+          "Version": "1.1.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/react@18.3.21",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8284,
+              "EndLine": 8298
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-direction@1.1.1",
+          "Name": "@radix-ui/react-direction",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-direction@1.1.1",
+            "UID": "95877ad85b355876"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/react@18.3.21",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8299,
+              "EndLine": 8313
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-dismissable-layer@1.1.9",
+          "Name": "@radix-ui/react-dismissable-layer",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-dismissable-layer@1.1.9",
+            "UID": "d00eaeb8161fb883"
+          },
+          "Version": "1.1.9",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/primitive@1.1.2",
+            "@radix-ui/react-compose-refs@1.1.2",
+            "@radix-ui/react-primitive@2.1.2",
+            "@radix-ui/react-use-callback-ref@1.1.1",
+            "@radix-ui/react-use-escape-keydown@1.1.1",
+            "@types/react-dom@18.3.7",
+            "@types/react@18.3.21",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8314,
+              "EndLine": 8340
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-dropdown-menu@2.1.14",
+          "Name": "@radix-ui/react-dropdown-menu",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-dropdown-menu@2.1.14",
+            "UID": "a7275982fd04eca1"
+          },
+          "Version": "2.1.14",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/primitive@1.1.2",
+            "@radix-ui/react-compose-refs@1.1.2",
+            "@radix-ui/react-context@1.1.2",
+            "@radix-ui/react-id@1.1.1",
+            "@radix-ui/react-menu@2.1.14",
+            "@radix-ui/react-primitive@2.1.2",
+            "@radix-ui/react-use-controllable-state@1.2.2",
+            "@types/react-dom@18.3.7",
+            "@types/react@18.3.21",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8341,
+              "EndLine": 8369
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-focus-guards@1.1.2",
+          "Name": "@radix-ui/react-focus-guards",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-focus-guards@1.1.2",
+            "UID": "cef904ae1f0e5f2a"
+          },
+          "Version": "1.1.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/react@18.3.21",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8370,
+              "EndLine": 8384
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-focus-scope@1.1.6",
+          "Name": "@radix-ui/react-focus-scope",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-focus-scope@1.1.6",
+            "UID": "e8f0f1707c0af551"
+          },
+          "Version": "1.1.6",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/react-compose-refs@1.1.2",
+            "@radix-ui/react-primitive@2.1.2",
+            "@radix-ui/react-use-callback-ref@1.1.1",
+            "@types/react-dom@18.3.7",
+            "@types/react@18.3.21",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8385,
+              "EndLine": 8409
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-id@1.1.1",
+          "Name": "@radix-ui/react-id",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-id@1.1.1",
+            "UID": "48063a92ef6a266b"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/react-use-layout-effect@1.1.1",
+            "@types/react@18.3.21",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8410,
+              "EndLine": 8427
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-menu@2.1.14",
+          "Name": "@radix-ui/react-menu",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-menu@2.1.14",
+            "UID": "48f2d5e29af6f1c"
+          },
+          "Version": "2.1.14",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/primitive@1.1.2",
+            "@radix-ui/react-collection@1.1.6",
+            "@radix-ui/react-compose-refs@1.1.2",
+            "@radix-ui/react-context@1.1.2",
+            "@radix-ui/react-direction@1.1.1",
+            "@radix-ui/react-dismissable-layer@1.1.9",
+            "@radix-ui/react-focus-guards@1.1.2",
+            "@radix-ui/react-focus-scope@1.1.6",
+            "@radix-ui/react-id@1.1.1",
+            "@radix-ui/react-popper@1.2.6",
+            "@radix-ui/react-portal@1.1.8",
+            "@radix-ui/react-presence@1.1.4",
+            "@radix-ui/react-primitive@2.1.2",
+            "@radix-ui/react-roving-focus@1.1.9",
+            "@radix-ui/react-slot@1.2.2",
+            "@radix-ui/react-use-callback-ref@1.1.1",
+            "@types/react-dom@18.3.7",
+            "@types/react@18.3.21",
+            "aria-hidden@1.2.6",
+            "react-dom@18.3.1",
+            "react-remove-scroll@2.7.2",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8428,
+              "EndLine": 8467
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-password-toggle-field@0.1.3",
+          "Name": "@radix-ui/react-password-toggle-field",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-password-toggle-field@0.1.3",
+            "UID": "e0a72e9f2dfc9d35"
+          },
+          "Version": "0.1.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/primitive@1.1.3",
+            "@radix-ui/react-compose-refs@1.1.2",
+            "@radix-ui/react-context@1.1.2",
+            "@radix-ui/react-id@1.1.1",
+            "@radix-ui/react-primitive@2.1.3",
+            "@radix-ui/react-use-controllable-state@1.2.2",
+            "@radix-ui/react-use-effect-event@0.0.2",
+            "@radix-ui/react-use-is-hydrated@0.1.0",
+            "@types/react-dom@18.3.7",
+            "@types/react@18.3.21",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8468,
+              "EndLine": 8497
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-popper@1.2.6",
+          "Name": "@radix-ui/react-popper",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-popper@1.2.6",
+            "UID": "8077fdcbe5f30cf2"
+          },
+          "Version": "1.2.6",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@floating-ui/react-dom@2.1.8",
+            "@radix-ui/react-arrow@1.1.6",
+            "@radix-ui/react-compose-refs@1.1.2",
+            "@radix-ui/react-context@1.1.2",
+            "@radix-ui/react-primitive@2.1.2",
+            "@radix-ui/react-use-callback-ref@1.1.1",
+            "@radix-ui/react-use-layout-effect@1.1.1",
+            "@radix-ui/react-use-rect@1.1.1",
+            "@radix-ui/react-use-size@1.1.1",
+            "@radix-ui/rect@1.1.1",
+            "@types/react-dom@18.3.7",
+            "@types/react@18.3.21",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8545,
+              "EndLine": 8576
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-portal@1.1.8",
+          "Name": "@radix-ui/react-portal",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-portal@1.1.8",
+            "UID": "c5a238019c0c2ca7"
+          },
+          "Version": "1.1.8",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/react-primitive@2.1.2",
+            "@radix-ui/react-use-layout-effect@1.1.1",
+            "@types/react-dom@18.3.7",
+            "@types/react@18.3.21",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8577,
+              "EndLine": 8600
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-presence@1.1.4",
+          "Name": "@radix-ui/react-presence",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-presence@1.1.4",
+            "UID": "9ec6c0cc2d23f39"
+          },
+          "Version": "1.1.4",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/react-compose-refs@1.1.2",
+            "@radix-ui/react-use-layout-effect@1.1.1",
+            "@types/react-dom@18.3.7",
+            "@types/react@18.3.21",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8601,
+              "EndLine": 8624
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-primitive@2.1.2",
+          "Name": "@radix-ui/react-primitive",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-primitive@2.1.2",
+            "UID": "fde9e9fca21eb69d"
+          },
+          "Version": "2.1.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/react-slot@1.2.2",
+            "@types/react-dom@18.3.7",
+            "@types/react@18.3.21",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8625,
+              "EndLine": 8647
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-primitive@2.1.3",
+          "Name": "@radix-ui/react-primitive",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-primitive@2.1.3",
+            "UID": "f6648ea865abb069"
+          },
+          "Version": "2.1.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/react-slot@1.2.3",
+            "@types/react-dom@18.3.7",
+            "@types/react@18.3.21",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8504,
+              "EndLine": 8526
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-roving-focus@1.1.9",
+          "Name": "@radix-ui/react-roving-focus",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-roving-focus@1.1.9",
+            "UID": "cd1cbe5b66ee2463"
+          },
+          "Version": "1.1.9",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/primitive@1.1.2",
+            "@radix-ui/react-collection@1.1.6",
+            "@radix-ui/react-compose-refs@1.1.2",
+            "@radix-ui/react-context@1.1.2",
+            "@radix-ui/react-direction@1.1.1",
+            "@radix-ui/react-id@1.1.1",
+            "@radix-ui/react-primitive@2.1.2",
+            "@radix-ui/react-use-callback-ref@1.1.1",
+            "@radix-ui/react-use-controllable-state@1.2.2",
+            "@types/react-dom@18.3.7",
+            "@types/react@18.3.21",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8648,
+              "EndLine": 8678
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-slot@1.2.2",
+          "Name": "@radix-ui/react-slot",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-slot@1.2.2",
+            "UID": "70e988c1351ae97b"
+          },
+          "Version": "1.2.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/react-compose-refs@1.1.2",
+            "@types/react@18.3.21",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8679,
+              "EndLine": 8696
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-slot@1.2.3",
+          "Name": "@radix-ui/react-slot",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-slot@1.2.3",
+            "UID": "b4b1002a9d601659"
+          },
+          "Version": "1.2.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/react-compose-refs@1.1.2",
+            "@types/react@18.3.21",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8527,
+              "EndLine": 8544
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-switch@1.2.4",
+          "Name": "@radix-ui/react-switch",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-switch@1.2.4",
+            "UID": "c0239af2501282b1"
+          },
+          "Version": "1.2.4",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/primitive@1.1.2",
+            "@radix-ui/react-compose-refs@1.1.2",
+            "@radix-ui/react-context@1.1.2",
+            "@radix-ui/react-primitive@2.1.2",
+            "@radix-ui/react-use-controllable-state@1.2.2",
+            "@radix-ui/react-use-previous@1.1.1",
+            "@radix-ui/react-use-size@1.1.1",
+            "@types/react-dom@18.3.7",
+            "@types/react@18.3.21",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8697,
+              "EndLine": 8725
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-use-callback-ref@1.1.1",
+          "Name": "@radix-ui/react-use-callback-ref",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-use-callback-ref@1.1.1",
+            "UID": "654aa9e275c5ca72"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/react@18.3.21",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8726,
+              "EndLine": 8740
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-use-controllable-state@1.2.2",
+          "Name": "@radix-ui/react-use-controllable-state",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-use-controllable-state@1.2.2",
+            "UID": "a561c879f3974f36"
+          },
+          "Version": "1.2.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/react-use-effect-event@0.0.2",
+            "@radix-ui/react-use-layout-effect@1.1.1",
+            "@types/react@18.3.21",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8741,
+              "EndLine": 8759
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-use-effect-event@0.0.2",
+          "Name": "@radix-ui/react-use-effect-event",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-use-effect-event@0.0.2",
+            "UID": "3ef726e1e6e35d64"
+          },
+          "Version": "0.0.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/react-use-layout-effect@1.1.1",
+            "@types/react@18.3.21",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8760,
+              "EndLine": 8777
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-use-escape-keydown@1.1.1",
+          "Name": "@radix-ui/react-use-escape-keydown",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-use-escape-keydown@1.1.1",
+            "UID": "733db820428355"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/react-use-callback-ref@1.1.1",
+            "@types/react@18.3.21",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8778,
+              "EndLine": 8795
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-use-is-hydrated@0.1.0",
+          "Name": "@radix-ui/react-use-is-hydrated",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-use-is-hydrated@0.1.0",
+            "UID": "9fc563dc26bd73a4"
+          },
+          "Version": "0.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/react@18.3.21",
+            "react@18.3.1",
+            "use-sync-external-store@1.6.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8796,
+              "EndLine": 8813
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-use-layout-effect@1.1.1",
+          "Name": "@radix-ui/react-use-layout-effect",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-use-layout-effect@1.1.1",
+            "UID": "1b1686ff4bbab28f"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/react@18.3.21",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8814,
+              "EndLine": 8828
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-use-previous@1.1.1",
+          "Name": "@radix-ui/react-use-previous",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-use-previous@1.1.1",
+            "UID": "f2a758023fd27472"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/react@18.3.21",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8829,
+              "EndLine": 8843
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-use-rect@1.1.1",
+          "Name": "@radix-ui/react-use-rect",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-use-rect@1.1.1",
+            "UID": "6584ddbb6982deb8"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/rect@1.1.1",
+            "@types/react@18.3.21",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8844,
+              "EndLine": 8861
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/react-use-size@1.1.1",
+          "Name": "@radix-ui/react-use-size",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/react-use-size@1.1.1",
+            "UID": "5f1f2f30f6530b91"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@radix-ui/react-use-layout-effect@1.1.1",
+            "@types/react@18.3.21",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 8862,
+              "EndLine": 8879
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@radix-ui/rect@1.1.1",
+          "Name": "@radix-ui/rect",
+          "Identifier": {
+            "PURL": "pkg:npm/%40radix-ui/rect@1.1.1",
+            "UID": "aacf57a5f298f404"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 8880,
+              "EndLine": 8885
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@swc/helpers@0.5.15",
+          "Name": "@swc/helpers",
+          "Identifier": {
+            "PURL": "pkg:npm/%40swc/helpers@0.5.15",
+            "UID": "7f59464654967669"
+          },
+          "Version": "0.5.15",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "tslib@2.8.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 28320,
+              "EndLine": 28328
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@tabler/icons@3.34.1",
+          "Name": "@tabler/icons",
+          "Identifier": {
+            "PURL": "pkg:npm/%40tabler/icons@3.34.1",
+            "UID": "d2d5d459f398425c"
+          },
+          "Version": "3.34.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 12255,
+              "EndLine": 12264
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@tabler/icons-react@3.34.1",
+          "Name": "@tabler/icons-react",
+          "Identifier": {
+            "PURL": "pkg:npm/%40tabler/icons-react@3.34.1",
+            "UID": "bec6ba1d06ffe54c"
+          },
+          "Version": "3.34.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@tabler/icons@3.34.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 12265,
+              "EndLine": 12280
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@types/hoist-non-react-statics@3.3.7",
+          "Name": "@types/hoist-non-react-statics",
+          "Identifier": {
+            "PURL": "pkg:npm/%40types/hoist-non-react-statics@3.3.7",
+            "UID": "bc7674e67588a529"
+          },
+          "Version": "3.3.7",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/react@18.3.21",
+            "hoist-non-react-statics@3.3.2"
+          ],
+          "Locations": [
+            {
+              "StartLine": 12877,
+              "EndLine": 12888
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "@types/prop-types@15.7.15",
+          "Name": "@types/prop-types",
+          "Identifier": {
+            "PURL": "pkg:npm/%40types/prop-types@15.7.15",
+            "UID": "8b240282bb1da4d3"
+          },
+          "Version": "15.7.15",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 13073,
+              "EndLine": 13078
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "aria-hidden@1.2.6",
+          "Name": "aria-hidden",
+          "Identifier": {
+            "PURL": "pkg:npm/aria-hidden@1.2.6",
+            "UID": "3d420fb447a54a80"
+          },
+          "Version": "1.2.6",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "tslib@2.8.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 14778,
+              "EndLine": 14789
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "caniuse-lite@1.0.30001788",
+          "Name": "caniuse-lite",
+          "Identifier": {
+            "PURL": "pkg:npm/caniuse-lite@1.0.30001788",
+            "UID": "1626d4ad1bcab81d"
+          },
+          "Version": "1.0.30001788",
+          "Licenses": [
+            "CC-BY-4.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 16039,
+              "EndLine": 16058
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "class-variance-authority@0.7.1",
+          "Name": "class-variance-authority",
+          "Identifier": {
+            "PURL": "pkg:npm/class-variance-authority@0.7.1",
+            "UID": "8a9b225a93fd0ca"
+          },
+          "Version": "0.7.1",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "clsx@2.1.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 16207,
+              "EndLine": 16218
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "client-only@0.0.1",
+          "Name": "client-only",
+          "Identifier": {
+            "PURL": "pkg:npm/client-only@0.0.1",
+            "UID": "c8c1b762757c4a0a"
+          },
+          "Version": "0.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 16255,
+              "EndLine": 16260
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "clsx@2.1.1",
+          "Name": "clsx",
+          "Identifier": {
+            "PURL": "pkg:npm/clsx@2.1.1",
+            "UID": "866397e7add92eec"
+          },
+          "Version": "2.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 16326,
+              "EndLine": 16334
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "cookie@1.1.1",
+          "Name": "cookie",
+          "Identifier": {
+            "PURL": "pkg:npm/cookie@1.1.1",
+            "UID": "7cb54875bb0825f2"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 35296,
+              "EndLine": 35308
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "csstype@3.2.3",
+          "Name": "csstype",
+          "Identifier": {
+            "PURL": "pkg:npm/csstype@3.2.3",
+            "UID": "8c570acd1d81984"
+          },
+          "Version": "3.2.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 17180,
+              "EndLine": 17185
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "decimal.js@10.6.0",
+          "Name": "decimal.js",
+          "Identifier": {
+            "PURL": "pkg:npm/decimal.js@10.6.0",
+            "UID": "9010d4815737559e"
+          },
+          "Version": "10.6.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 17431,
+              "EndLine": 17436
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "detect-libc@2.1.2",
+          "Name": "detect-libc",
+          "Identifier": {
+            "PURL": "pkg:npm/detect-libc@2.1.2",
+            "UID": "c61b34801a74ee27"
+          },
+          "Version": "2.1.2",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 17609,
+              "EndLine": 17618
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "detect-node-es@1.1.0",
+          "Name": "detect-node-es",
+          "Identifier": {
+            "PURL": "pkg:npm/detect-node-es@1.1.0",
+            "UID": "80353807e8b841b5"
+          },
+          "Version": "1.1.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 17629,
+              "EndLine": 17634
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "esbuild@0.25.5",
+          "Name": "esbuild",
+          "Identifier": {
+            "PURL": "pkg:npm/esbuild@0.25.5",
+            "UID": "cf1669ef5da40e47"
+          },
+          "Version": "0.25.5",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@esbuild/aix-ppc64@0.25.5",
+            "@esbuild/android-arm64@0.25.5",
+            "@esbuild/android-arm@0.25.5",
+            "@esbuild/android-x64@0.25.5",
+            "@esbuild/darwin-arm64@0.25.5",
+            "@esbuild/darwin-x64@0.25.5",
+            "@esbuild/freebsd-arm64@0.25.5",
+            "@esbuild/freebsd-x64@0.25.5",
+            "@esbuild/linux-arm64@0.25.5",
+            "@esbuild/linux-arm@0.25.5",
+            "@esbuild/linux-ia32@0.25.5",
+            "@esbuild/linux-loong64@0.25.5",
+            "@esbuild/linux-mips64el@0.25.5",
+            "@esbuild/linux-ppc64@0.25.5",
+            "@esbuild/linux-riscv64@0.25.5",
+            "@esbuild/linux-s390x@0.25.5",
+            "@esbuild/linux-x64@0.25.5",
+            "@esbuild/netbsd-arm64@0.25.5",
+            "@esbuild/netbsd-x64@0.25.5",
+            "@esbuild/openbsd-arm64@0.25.5",
+            "@esbuild/openbsd-x64@0.25.5",
+            "@esbuild/sunos-x64@0.25.5",
+            "@esbuild/win32-arm64@0.25.5",
+            "@esbuild/win32-ia32@0.25.5",
+            "@esbuild/win32-x64@0.25.5"
+          ],
+          "Locations": [
+            {
+              "StartLine": 18214,
+              "EndLine": 18253
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "fsevents@2.3.3",
+          "Name": "fsevents",
+          "Identifier": {
+            "PURL": "pkg:npm/fsevents@2.3.3",
+            "UID": "dbc6556e92cdf71b"
+          },
+          "Version": "2.3.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 19969,
+              "EndLine": 19982
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "get-nonce@1.0.1",
+          "Name": "get-nonce",
+          "Identifier": {
+            "PURL": "pkg:npm/get-nonce@1.0.1",
+            "UID": "1647677bbb452320"
+          },
+          "Version": "1.0.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 20079,
+              "EndLine": 20087
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "get-tsconfig@4.14.0",
+          "Name": "get-tsconfig",
+          "Identifier": {
+            "PURL": "pkg:npm/get-tsconfig@4.14.0",
+            "UID": "67a0e488d0cb315a"
+          },
+          "Version": "4.14.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "resolve-pkg-maps@1.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 20143,
+              "EndLine": 20154
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "hoist-non-react-statics@3.3.2",
+          "Name": "hoist-non-react-statics",
+          "Identifier": {
+            "PURL": "pkg:npm/hoist-non-react-statics@3.3.2",
+            "UID": "c2a9a7003e172be6"
+          },
+          "Version": "3.3.2",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "react-is@16.13.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 20502,
+              "EndLine": 20510
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "input-otp@1.4.2",
+          "Name": "input-otp",
+          "Identifier": {
+            "PURL": "pkg:npm/input-otp@1.4.2",
+            "UID": "23bfb61f1e10d6fe"
+          },
+          "Version": "1.4.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 20917,
+              "EndLine": 20926
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "intl-messageformat@10.7.17",
+          "Name": "intl-messageformat",
+          "Identifier": {
+            "PURL": "pkg:npm/intl-messageformat@10.7.17",
+            "UID": "93458afbf7b7aacf"
+          },
+          "Version": "10.7.17",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@formatjs/ecma402-abstract@2.3.5",
+            "@formatjs/fast-memoize@2.2.7",
+            "@formatjs/icu-messageformat-parser@2.11.3",
+            "tslib@2.8.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 35099,
+              "EndLine": 35110
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "js-tokens@4.0.0",
+          "Name": "js-tokens",
+          "Identifier": {
+            "PURL": "pkg:npm/js-tokens@4.0.0",
+            "UID": "ac42f4c458f9994b"
+          },
+          "Version": "4.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 26765,
+              "EndLine": 26770
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "lodash.debounce@4.0.8",
+          "Name": "lodash.debounce",
+          "Identifier": {
+            "PURL": "pkg:npm/lodash.debounce@4.0.8",
+            "UID": "1039a884c4630cf2"
+          },
+          "Version": "4.0.8",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 27695,
+              "EndLine": 27700
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "loose-envify@1.4.0",
+          "Name": "loose-envify",
+          "Identifier": {
+            "PURL": "pkg:npm/loose-envify@1.4.0",
+            "UID": "7077e7bdac3b0ddf"
+          },
+          "Version": "1.4.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "js-tokens@4.0.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 27784,
+              "EndLine": 27795
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "nanoid@3.3.11",
+          "Name": "nanoid",
+          "Identifier": {
+            "PURL": "pkg:npm/nanoid@3.3.11",
+            "UID": "e7ae87f7a82b647"
+          },
+          "Version": "3.3.11",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 28210,
+              "EndLine": 28227
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "nextjs-app-router-custom-components",
+          "Name": "nextjs-app-router-custom-components",
+          "Identifier": {
+            "PURL": "pkg:npm/nextjs-app-router-custom-components",
+            "UID": "9b206c4dc68fd351"
+          },
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 28357,
+              "EndLine": 28360
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "nextjs-app-router-example-custom-components@0.1.0",
+          "Name": "nextjs-app-router-example-custom-components",
+          "Identifier": {
+            "PURL": "pkg:npm/nextjs-app-router-example-custom-components@0.1.0",
+            "UID": "e207c7459b4593e1"
+          },
+          "Version": "0.1.0",
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@ory/client-fetch@1.22.22",
+            "@ory/elements-react@0.0.0-unused",
+            "@ory/nextjs@0.0.0-unused",
+            "@tabler/icons-react@3.34.1",
+            "next@15.5.15",
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 109,
+              "EndLine": 130
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "picocolors@1.1.1",
+          "Name": "picocolors",
+          "Identifier": {
+            "PURL": "pkg:npm/picocolors@1.1.1",
+            "UID": "5ea4b41c3a88e093"
+          },
+          "Version": "1.1.1",
+          "Licenses": [
+            "ISC"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 29735,
+              "EndLine": 29740
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "postcss@8.4.31",
+          "Name": "postcss",
+          "Identifier": {
+            "PURL": "pkg:npm/postcss@8.4.31",
+            "UID": "2f12a43f44a135ab"
+          },
+          "Version": "8.4.31",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "nanoid@3.3.11",
+            "picocolors@1.1.1",
+            "source-map-js@1.2.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 28329,
+              "EndLine": 28356
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "psl@1.15.0",
+          "Name": "psl",
+          "Identifier": {
+            "PURL": "pkg:npm/psl@1.15.0",
+            "UID": "60e99def2824c7c8"
+          },
+          "Version": "1.15.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "punycode@2.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 30271,
+              "EndLine": 30282
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "punycode@2.3.1",
+          "Name": "punycode",
+          "Identifier": {
+            "PURL": "pkg:npm/punycode@2.3.1",
+            "UID": "284b9ddec8812b20"
+          },
+          "Version": "2.3.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 30283,
+              "EndLine": 30291
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "react-hook-form@7.56.4",
+          "Name": "react-hook-form",
+          "Identifier": {
+            "PURL": "pkg:npm/react-hook-form@7.56.4",
+            "UID": "841e35c020fcc989"
+          },
+          "Version": "7.56.4",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 30472,
+              "EndLine": 30487
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "react-intl@7.1.13",
+          "Name": "react-intl",
+          "Identifier": {
+            "PURL": "pkg:npm/react-intl@7.1.13",
+            "UID": "3777fd30b7d25e24"
+          },
+          "Version": "7.1.13",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@formatjs/ecma402-abstract@2.3.5",
+            "@formatjs/icu-messageformat-parser@2.11.3",
+            "@formatjs/intl@3.1.7",
+            "@types/hoist-non-react-statics@3.3.7",
+            "@types/react@18.3.21",
+            "hoist-non-react-statics@3.3.2",
+            "intl-messageformat@10.7.17",
+            "react@18.3.1",
+            "tslib@2.8.1",
+            "typescript@5.8.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 35140,
+              "EndLine": 35164
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "react-is@16.13.1",
+          "Name": "react-is",
+          "Identifier": {
+            "PURL": "pkg:npm/react-is@16.13.1",
+            "UID": "bd5086968802aece"
+          },
+          "Version": "16.13.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 30571,
+              "EndLine": 30576
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "react-remove-scroll@2.7.2",
+          "Name": "react-remove-scroll",
+          "Identifier": {
+            "PURL": "pkg:npm/react-remove-scroll@2.7.2",
+            "UID": "c8bf71356b478c9e"
+          },
+          "Version": "2.7.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/react@18.3.21",
+            "react-remove-scroll-bar@2.3.8",
+            "react-style-singleton@2.2.3",
+            "react@18.3.1",
+            "tslib@2.8.1",
+            "use-callback-ref@1.3.3",
+            "use-sidecar@1.1.3"
+          ],
+          "Locations": [
+            {
+              "StartLine": 30577,
+              "EndLine": 30601
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "react-remove-scroll-bar@2.3.8",
+          "Name": "react-remove-scroll-bar",
+          "Identifier": {
+            "PURL": "pkg:npm/react-remove-scroll-bar@2.3.8",
+            "UID": "4f7e6c6ebd1445bc"
+          },
+          "Version": "2.3.8",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/react@18.3.21",
+            "react-style-singleton@2.2.3",
+            "react@18.3.1",
+            "tslib@2.8.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 30602,
+              "EndLine": 30623
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "react-style-singleton@2.2.3",
+          "Name": "react-style-singleton",
+          "Identifier": {
+            "PURL": "pkg:npm/react-style-singleton@2.2.3",
+            "UID": "26ec9b561fd8a0e0"
+          },
+          "Version": "2.2.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/react@18.3.21",
+            "get-nonce@1.0.1",
+            "react@18.3.1",
+            "tslib@2.8.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 30634,
+              "EndLine": 30655
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "resolve-pkg-maps@1.0.0",
+          "Name": "resolve-pkg-maps",
+          "Identifier": {
+            "PURL": "pkg:npm/resolve-pkg-maps@1.0.0",
+            "UID": "295a0c942ebcb10"
+          },
+          "Version": "1.0.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 31061,
+              "EndLine": 31069
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "scheduler@0.23.2",
+          "Name": "scheduler",
+          "Identifier": {
+            "PURL": "pkg:npm/scheduler@0.23.2",
+            "UID": "7f6a3bd5aa40ce4"
+          },
+          "Version": "0.23.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "loose-envify@1.4.0"
+          ],
+          "Locations": [
+            {
+              "StartLine": 31370,
+              "EndLine": 31378
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "semver@7.7.4",
+          "Name": "semver",
+          "Identifier": {
+            "PURL": "pkg:npm/semver@7.7.4",
+            "UID": "163553da7968512b"
+          },
+          "Version": "7.7.4",
+          "Licenses": [
+            "ISC"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 5615,
+              "EndLine": 5627
+            },
+            {
+              "StartLine": 7569,
+              "EndLine": 7581
+            },
+            {
+              "StartLine": 7628,
+              "EndLine": 7640
+            },
+            {
+              "StartLine": 7693,
+              "EndLine": 7705
+            },
+            {
+              "StartLine": 7706,
+              "EndLine": 7718
+            },
+            {
+              "StartLine": 7769,
+              "EndLine": 7781
+            },
+            {
+              "StartLine": 7828,
+              "EndLine": 7840
+            },
+            {
+              "StartLine": 8051,
+              "EndLine": 8063
+            },
+            {
+              "StartLine": 8083,
+              "EndLine": 8095
+            },
+            {
+              "StartLine": 8118,
+              "EndLine": 8130
+            },
+            {
+              "StartLine": 10178,
+              "EndLine": 10190
+            },
+            {
+              "StartLine": 11351,
+              "EndLine": 11363
+            },
+            {
+              "StartLine": 13499,
+              "EndLine": 13511
+            },
+            {
+              "StartLine": 13579,
+              "EndLine": 13591
+            },
+            {
+              "StartLine": 13746,
+              "EndLine": 13758
+            },
+            {
+              "StartLine": 21138,
+              "EndLine": 21150
+            },
+            {
+              "StartLine": 21655,
+              "EndLine": 21667
+            },
+            {
+              "StartLine": 22287,
+              "EndLine": 22299
+            },
+            {
+              "StartLine": 23659,
+              "EndLine": 23671
+            },
+            {
+              "StartLine": 25125,
+              "EndLine": 25137
+            },
+            {
+              "StartLine": 25902,
+              "EndLine": 25914
+            },
+            {
+              "StartLine": 26973,
+              "EndLine": 26985
+            },
+            {
+              "StartLine": 27876,
+              "EndLine": 27888
+            },
+            {
+              "StartLine": 28585,
+              "EndLine": 28597
+            },
+            {
+              "StartLine": 28820,
+              "EndLine": 28832
+            },
+            {
+              "StartLine": 31606,
+              "EndLine": 31618
+            },
+            {
+              "StartLine": 33144,
+              "EndLine": 33156
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "set-cookie-parser@2.7.2",
+          "Name": "set-cookie-parser",
+          "Identifier": {
+            "PURL": "pkg:npm/set-cookie-parser@2.7.2",
+            "UID": "5dc1dd2a4728871b"
+          },
+          "Version": "2.7.2",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 31499,
+              "EndLine": 31504
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "sharp@0.34.5",
+          "Name": "sharp",
+          "Identifier": {
+            "PURL": "pkg:npm/sharp@0.34.5",
+            "UID": "aa52a0018e0adb8c"
+          },
+          "Version": "0.34.5",
+          "Licenses": [
+            "Apache-2.0"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@img/colour@1.1.0",
+            "@img/sharp-darwin-arm64@0.34.5",
+            "@img/sharp-darwin-x64@0.34.5",
+            "@img/sharp-libvips-darwin-arm64@1.2.4",
+            "@img/sharp-libvips-darwin-x64@1.2.4",
+            "@img/sharp-libvips-linux-arm64@1.2.4",
+            "@img/sharp-libvips-linux-arm@1.2.4",
+            "@img/sharp-libvips-linux-ppc64@1.2.4",
+            "@img/sharp-libvips-linux-riscv64@1.2.4",
+            "@img/sharp-libvips-linux-s390x@1.2.4",
+            "@img/sharp-libvips-linux-x64@1.2.4",
+            "@img/sharp-libvips-linuxmusl-arm64@1.2.4",
+            "@img/sharp-libvips-linuxmusl-x64@1.2.4",
+            "@img/sharp-linux-arm64@0.34.5",
+            "@img/sharp-linux-arm@0.34.5",
+            "@img/sharp-linux-ppc64@0.34.5",
+            "@img/sharp-linux-riscv64@0.34.5",
+            "@img/sharp-linux-s390x@0.34.5",
+            "@img/sharp-linux-x64@0.34.5",
+            "@img/sharp-linuxmusl-arm64@0.34.5",
+            "@img/sharp-linuxmusl-x64@0.34.5",
+            "@img/sharp-wasm32@0.34.5",
+            "@img/sharp-win32-arm64@0.34.5",
+            "@img/sharp-win32-ia32@0.34.5",
+            "@img/sharp-win32-x64@0.34.5",
+            "detect-libc@2.1.2",
+            "semver@7.7.4"
+          ],
+          "Locations": [
+            {
+              "StartLine": 31561,
+              "EndLine": 31605
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "sonner@2.0.7",
+          "Name": "sonner",
+          "Identifier": {
+            "PURL": "pkg:npm/sonner@2.0.7",
+            "UID": "4dd317a2d4843ac3"
+          },
+          "Version": "2.0.7",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "react-dom@18.3.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 31769,
+              "EndLine": 31778
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "source-map-js@1.2.1",
+          "Name": "source-map-js",
+          "Identifier": {
+            "PURL": "pkg:npm/source-map-js@1.2.1",
+            "UID": "cfb3ba67806397f9"
+          },
+          "Version": "1.2.1",
+          "Licenses": [
+            "BSD-3-Clause"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 31796,
+              "EndLine": 31804
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "styled-jsx@5.1.6",
+          "Name": "styled-jsx",
+          "Identifier": {
+            "PURL": "pkg:npm/styled-jsx@5.1.6",
+            "UID": "b36b47a0514cd8f8"
+          },
+          "Version": "5.1.6",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "client-only@0.0.1",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 32450,
+              "EndLine": 32472
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tailwind-merge@3.3.0",
+          "Name": "tailwind-merge",
+          "Identifier": {
+            "PURL": "pkg:npm/tailwind-merge@3.3.0",
+            "UID": "84fdefc95c3df3b4"
+          },
+          "Version": "3.3.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 32637,
+              "EndLine": 32646
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "tslib@2.8.1",
+          "Name": "tslib",
+          "Identifier": {
+            "PURL": "pkg:npm/tslib@2.8.1",
+            "UID": "b7daa1dc15765405"
+          },
+          "Version": "2.8.1",
+          "Licenses": [
+            "0BSD"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "Locations": [
+            {
+              "StartLine": 33262,
+              "EndLine": 33267
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "use-callback-ref@1.3.3",
+          "Name": "use-callback-ref",
+          "Identifier": {
+            "PURL": "pkg:npm/use-callback-ref@1.3.3",
+            "UID": "73d923d170941538"
+          },
+          "Version": "1.3.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/react@18.3.21",
+            "react@18.3.1",
+            "tslib@2.8.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 33930,
+              "EndLine": 33950
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "use-sidecar@1.1.3",
+          "Name": "use-sidecar",
+          "Identifier": {
+            "PURL": "pkg:npm/use-sidecar@1.1.3",
+            "UID": "33f8b3a07830d97b"
+          },
+          "Version": "1.1.3",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "@types/react@18.3.21",
+            "detect-node-es@1.1.0",
+            "react@18.3.1",
+            "tslib@2.8.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 33969,
+              "EndLine": 33990
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "use-sync-external-store@1.6.0",
+          "Name": "use-sync-external-store",
+          "Identifier": {
+            "PURL": "pkg:npm/use-sync-external-store@1.6.0",
+            "UID": "8c0150495330da66"
+          },
+          "Version": "1.6.0",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 33991,
+              "EndLine": 33999
+            }
+          ],
+          "AnalyzedBy": "npm"
+        },
+        {
+          "ID": "usehooks-ts@3.1.1",
+          "Name": "usehooks-ts",
+          "Identifier": {
+            "PURL": "pkg:npm/usehooks-ts@3.1.1",
+            "UID": "adcc35225dfedf3f"
+          },
+          "Version": "3.1.1",
+          "Licenses": [
+            "MIT"
+          ],
+          "Indirect": true,
+          "Relationship": "indirect",
+          "DependsOn": [
+            "lodash.debounce@4.0.8",
+            "react@18.3.1"
+          ],
+          "Locations": [
+            {
+              "StartLine": 34000,
+              "EndLine": 34014
+            }
+          ],
+          "AnalyzedBy": "npm"
+        }
+      ],
+      "Vulnerabilities": [
+        {
+          "VulnerabilityID": "CVE-2026-41305",
+          "VendorIDs": [
+            "GHSA-qx2v-qp2m-jg93"
+          ],
+          "PkgID": "postcss@8.4.31",
+          "PkgName": "postcss",
+          "PkgIdentifier": {
+            "PURL": "pkg:npm/postcss@8.4.31",
+            "UID": "2f12a43f44a135ab"
+          },
+          "InstalledVersion": "8.4.31",
+          "FixedVersion": "8.5.10",
+          "Status": "fixed",
+          "SeveritySource": "ghsa",
+          "PrimaryURL": "https://avd.aquasec.com/nvd/cve-2026-41305",
+          "DataSource": {
+            "ID": "ghsa",
+            "Name": "GitHub Security Advisory npm",
+            "URL": "https://github.com/advisories?query=type%3Areviewed+ecosystem%3Anpm"
+          },
+          "Fingerprint": "sha256:9204e01f82f5b581f1d9544fa486f254771b2431900e27b4cec1658cad1a9000",
+          "Title": "PostCSS has XSS via Unescaped \u003c/style\u003e in its CSS Stringify Output",
+          "Description": "PostCSS takes a CSS file and provides an API to analyze and modify its rules by transforming the rules into an Abstract Syntax Tree. Versions prior to 8.5.10 do not escape `\u003c/style\u003e` sequences when stringifying CSS ASTs. When user-submitted CSS is parsed and re-stringified for embedding in HTML `\u003cstyle\u003e` tags, `\u003c/style\u003e` in CSS values breaks out of the style context, enabling XSS. Version 8.5.10 fixes the issue.",
+          "Severity": "MEDIUM",
+          "CweIDs": [
+            "CWE-79"
+          ],
+          "VendorSeverity": {
+            "ghsa": 2
+          },
+          "CVSS": {
+            "ghsa": {
+              "V3Vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+              "V3Score": 6.1
+            }
+          },
+          "References": [
+            "https://github.com/postcss/postcss",
+            "https://github.com/postcss/postcss/releases/tag/8.5.10",
+            "https://github.com/postcss/postcss/security/advisories/GHSA-qx2v-qp2m-jg93",
+            "https://nvd.nist.gov/vuln/detail/CVE-2026-41305"
+          ],
+          "PublishedDate": "2026-04-24T03:16:11.547Z",
+          "LastModifiedDate": "2026-04-24T17:16:21.5Z"
+        }
+      ]
+    }
+  ]
+}
