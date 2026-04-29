@@ -1,4 +1,8 @@
-pandas
-matplotlib
-seaborn
-jupyter
+# Fase 1: Extraccion Inteligente
+requests==2.31.0 # Permite interactuar con la API REST de GitHub para obtener metadatos de los repositorios
+
+# Fase 4: Analisis Cuantitativo
+pandas # Utilizado para la estructuracion, aplanamiento y transformacion de los datos (JSON a CSV)
+matplotlib # Utilizado como motor base para la visualizacion de datos estaticos
+seaborn # Permite generar graficos estadisticos avanzados para los reportes
+jupyter # Entorno de desarrollo para ejecutar y documentar el analisis interactivo
