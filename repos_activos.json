@@ -1,0 +1,212 @@
+[
+    {
+        "name": "hydra",
+        "clone_url": "https://github.com/ory/hydra.git",
+        "stars": 17099,
+        "language": "Go"
+    },
+    {
+        "name": "kratos",
+        "clone_url": "https://github.com/ory/kratos.git",
+        "stars": 13605,
+        "language": "Go"
+    },
+    {
+        "name": "keto",
+        "clone_url": "https://github.com/ory/keto.git",
+        "stars": 5322,
+        "language": "Go"
+    },
+    {
+        "name": "dockertest",
+        "clone_url": "https://github.com/ory/dockertest.git",
+        "stars": 4511,
+        "language": "Go"
+    },
+    {
+        "name": "oathkeeper",
+        "clone_url": "https://github.com/ory/oathkeeper.git",
+        "stars": 3552,
+        "language": "Go"
+    },
+    {
+        "name": "polis",
+        "clone_url": "https://github.com/ory/polis.git",
+        "stars": 2230,
+        "language": "TypeScript"
+    },
+    {
+        "name": "k8s",
+        "clone_url": "https://github.com/ory/k8s.git",
+        "stars": 379,
+        "language": "Mustache"
+    },
+    {
+        "name": "kratos-selfservice-ui-node",
+        "clone_url": "https://github.com/ory/kratos-selfservice-ui-node.git",
+        "stars": 365,
+        "language": "TypeScript"
+    },
+    {
+        "name": "hydra-login-consent-node",
+        "clone_url": "https://github.com/ory/hydra-login-consent-node.git",
+        "stars": 328,
+        "language": "TypeScript"
+    },
+    {
+        "name": "sdk",
+        "clone_url": "https://github.com/ory/sdk.git",
+        "stars": 179,
+        "language": "PHP"
+    },
+    {
+        "name": "elements",
+        "clone_url": "https://github.com/ory/elements.git",
+        "stars": 172,
+        "language": "TypeScript"
+    },
+    {
+        "name": "lumen",
+        "clone_url": "https://github.com/ory/lumen.git",
+        "stars": 171,
+        "language": "Go"
+    },
+    {
+        "name": "docs",
+        "clone_url": "https://github.com/ory/docs.git",
+        "stars": 162,
+        "language": "TypeScript"
+    },
+    {
+        "name": "kratos-selfservice-ui-react-nextjs",
+        "clone_url": "https://github.com/ory/kratos-selfservice-ui-react-nextjs.git",
+        "stars": 161,
+        "language": "TypeScript"
+    },
+    {
+        "name": "mocksaml",
+        "clone_url": "https://github.com/ory/mocksaml.git",
+        "stars": 160,
+        "language": "TypeScript"
+    },
+    {
+        "name": "herodot",
+        "clone_url": "https://github.com/ory/herodot.git",
+        "stars": 129,
+        "language": "Go"
+    },
+    {
+        "name": "x",
+        "clone_url": "https://github.com/ory/x.git",
+        "stars": 113,
+        "language": "Go"
+    },
+    {
+        "name": "kratos-selfservice-ui-react-native",
+        "clone_url": "https://github.com/ory/kratos-selfservice-ui-react-native.git",
+        "stars": 107,
+        "language": "TypeScript"
+    },
+    {
+        "name": "cli",
+        "clone_url": "https://github.com/ory/cli.git",
+        "stars": 46,
+        "language": "Go"
+    },
+    {
+        "name": "hydra-maester",
+        "clone_url": "https://github.com/ory/hydra-maester.git",
+        "stars": 44,
+        "language": "Go"
+    },
+    {
+        "name": "oathkeeper-maester",
+        "clone_url": "https://github.com/ory/oathkeeper-maester.git",
+        "stars": 36,
+        "language": "Go"
+    },
+    {
+        "name": "client-go",
+        "clone_url": "https://github.com/ory/client-go.git",
+        "stars": 31,
+        "language": "Shell"
+    },
+    {
+        "name": "terraform-provider-ory",
+        "clone_url": "https://github.com/ory/terraform-provider-ory.git",
+        "stars": 18,
+        "language": "Go"
+    },
+    {
+        "name": "mail",
+        "clone_url": "https://github.com/ory/mail.git",
+        "stars": 17,
+        "language": "Go"
+    },
+    {
+        "name": "saml20",
+        "clone_url": "https://github.com/ory/saml20.git",
+        "stars": 15,
+        "language": "TypeScript"
+    },
+    {
+        "name": "client-php",
+        "clone_url": "https://github.com/ory/client-php.git",
+        "stars": 7,
+        "language": "PHP"
+    },
+    {
+        "name": "client-java",
+        "clone_url": "https://github.com/ory/client-java.git",
+        "stars": 6,
+        "language": "Java"
+    },
+    {
+        "name": "client-python",
+        "clone_url": "https://github.com/ory/client-python.git",
+        "stars": 6,
+        "language": "Python"
+    },
+    {
+        "name": "client-js",
+        "clone_url": "https://github.com/ory/client-js.git",
+        "stars": 6,
+        "language": "Shell"
+    },
+    {
+        "name": "client-ruby",
+        "clone_url": "https://github.com/ory/client-ruby.git",
+        "stars": 5,
+        "language": "Ruby"
+    },
+    {
+        "name": "client-typescript-fetch",
+        "clone_url": "https://github.com/ory/client-typescript-fetch.git",
+        "stars": 5,
+        "language": "TypeScript"
+    },
+    {
+        "name": "client-rust",
+        "clone_url": "https://github.com/ory/client-rust.git",
+        "stars": 4,
+        "language": "Rust"
+    },
+    {
+        "name": "keto-playground",
+        "clone_url": "https://github.com/ory/keto-playground.git",
+        "stars": 3,
+        "language": "JavaScript"
+    },
+    {
+        "name": "pop",
+        "clone_url": "https://github.com/ory/pop.git",
+        "stars": 2,
+        "language": "Go"
+    },
+    {
+        "name": "claude-plugins",
+        "clone_url": "https://github.com/ory/claude-plugins.git",
+        "stars": 2,
+        "language": "Shell"
+    }
+]
